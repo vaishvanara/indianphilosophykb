@@ -12,8 +12,8 @@ A structured digital garden and knowledge base on Indian philosophy built with A
 ```md
 indianphilosophykb/
 ├── public/                         <-- Static assets (site logo, favicon, images)
-│   ├── favicon.svg
-│   └── logo.svg                    <-- Site logo for Top Header
+│   ├── pranava.ico
+│   └── logo.png                    <-- Site logo for Top Header
 ├── src/
 │   ├── assets/                     <-- Optimized assets (site logo, graphics, fonts)
 │   │   └── logo.svg
@@ -30,7 +30,7 @@ indianphilosophykb/
 │   ├── content/
 │   │   ├── kb/
 │   │   │   └── indianphilosophykb.md <-- Master file (renders Homepage & feeds Category Map)
-│   │   └── terms/                  <-- 500+ individual term .md files 
+│   │   └── terms/                  <-- 550 individual term .md files 
 │   │       ├── abheda-darsana.md
 │   │       ├── brahman.md
 │   │       └── ...
