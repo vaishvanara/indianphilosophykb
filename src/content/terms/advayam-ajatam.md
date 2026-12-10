@@ -8,9 +8,9 @@ aliases:
 lastUpdated: "10-22-26"
 ---
 
-## Meaning
-
 Meaning: "one non-coming-into-being; the birthless nondual (Reality); unoriginated, secondless ultimate truth."
+
+---
 
 ## Definition
 
