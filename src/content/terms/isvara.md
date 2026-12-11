@@ -86,7 +86,7 @@ Classical commentators debate the status of *Prājña* in verse 6. While *Prāj�
 - [Brahman (ब्रह्मन्)](brahman.md)
 - [Māyā (माया)](maya.md)
 - [Prājña (प्राज्ञ)](prajna.md)
-- Saguṇa Brahman (सगुणब्रह्मन्)
+- Saguṇa Brahman (सगुण ब्रह्मन्)
 - [Sarvajña - सर्वज्ञ](sarvajna.md)
 - [Sarveśvaraḥ - सर्वेश्वरः](sarvesvarah.md)
 - [Suṣupti (सुषुप्ति)](susupti.md)
