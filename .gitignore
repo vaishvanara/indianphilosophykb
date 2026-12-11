@@ -10,7 +10,7 @@ dev.json
 .astro/
 
 # Internal project notes
-.internal/
+internal/
 
 # Obsidian configuration
 .obsidian/
