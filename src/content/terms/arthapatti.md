@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Arthāpatti (अर्थपत्ति)"
-devanagari: "अर्थपत्ति"
+title: "Arthāpatti (अर्थापत्ति)"
+devanagari: "अर्थापत्ति"
 iast: "Arthāpatti"
 aliases:
-  - "अर्थपत्ति"
+  - "अर्थापत्ति"
   - "Arthapatti"
 ---
 

@@ -1,10 +1,10 @@
 ---
-title: "Ānanda-Mayo (आनन्दमयो)"
+title: "Ānanda-mayo (आनन्दमयो)"
 devanagari: "आनन्दमयो"
-iast: "Ānanda-Mayo"
+iast: "Ānanda-mayo"
 aliases:
   - "आनन्दमयो"
-  - "Ananda-Mayo"
+  - "Ananda-mayo"
 lastUpdated: "10-23-26"
 ---
 

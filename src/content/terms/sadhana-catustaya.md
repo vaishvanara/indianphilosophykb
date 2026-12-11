@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
-title: "Sādhana-Catuṣṭaya (साधनचतुष्टाय)"
-devanagari: "साधनचतुष्टाय"
-iast: "Sādhana-Catuṣṭaya"
+title: "Sādhana-catuṣṭaya (साधनचतुष्टय)"
+devanagari: "साधनचतुष्टय"
+iast: "Sādhana-catuṣṭaya"
 aliases:
-  - "Sadhana-Catustaya"
-  - "Sadhana-Chatustaya"
-  - "साधनचतुष्टाय"
+  - "Sadhana-catustaya"
+  - "Sadhana-chatustaya"
+  - "साधनचतुष्टय"
 ---
 
 **Sādhana-Catuṣṭaya**

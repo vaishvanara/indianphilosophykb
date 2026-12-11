@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Līlā-Vibhūti (लीलाविभूति)"
+title: "Līlā-vibhūti (लीलाविभूति)"
 devanagari: "लीलाविभूति"
-iast: "Līlā-Vibhūti"
+iast: "Līlā-vibhūti"
 aliases:
-  - "Lila-Vibhuti"
+  - "Lila-vibhuti"
   - "लीलाविभूति"
 ---
 

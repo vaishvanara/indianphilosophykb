@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Ātma-Vāda (आत्मावाद)"
+title: "Ātma-vāda (आत्मावाद)"
 devanagari: "आत्मावाद"
-iast: "Ātma-Vāda"
+iast: "Ātma-vāda"
 aliases:
-  - "Atma-Vada"
+  - "Atma-vada"
   - "आत्मावाद"
 ---
 

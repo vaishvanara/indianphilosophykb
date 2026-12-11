@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
-title: "Avidyā-Vṛtti (अविद्यावृत्तिः)"
+title: "Avidyā-vṛtti (अविद्यावृत्तिः)"
 devanagari: "अविद्यावृत्तिः"
-iast: "Avidyā-Vṛtti"
+iast: "Avidyā-vṛtti"
 aliases:
   - "अविद्यावृत्तिः"
-  - "Avidya-Vrtti"
-  - "Avidya-Vritti"
+  - "Avidya-vrtti"
+  - "Avidya-vritti"
 ---
 
 **Avidyā-Vṛtti**

@@ -1,11 +1,11 @@
 ---
 lastUpdated: "11-13-26"
-title: "Sthūla (सथूल)"
-devanagari: "सथूल"
+title: "Sthūla (स्थूल)"
+devanagari: "स्थूल"
 iast: "Sthūla"
 aliases:
   - "Sthula"
-  - "सथूल"
+  - "स्थूल"
 ---
 
 Meaning: "gross, material, physical, tangible; bulky, thick, stout, massive; coarse, dull."

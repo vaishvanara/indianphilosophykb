@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Svarūpa-Abheda (स्वरूपाभेद)"
+title: "Svarūpa-abheda (स्वरूपाभेद)"
 devanagari: "स्वरूपाभेद"
-iast: "Svarūpa-Abheda"
+iast: "Svarūpa-abheda"
 aliases:
-  - "Svarupa-Abheda"
-  - "Swarupa-Abheda"
+  - "Svarupa-abheda"
+  - "Swarupa-abheda"
   - "स्वरूपाभेद"
 ---
 

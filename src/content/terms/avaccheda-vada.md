@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Avaccheda-Vāda (अवच्छेदावदा)"
-devanagari: "अवच्छेदावदा"
-iast: "Avaccheda-Vāda"
+title: "Avaccheda-vāda (अवच्छेदवाद)"
+devanagari: "अवच्छेदवाद"
+iast: "Avaccheda-vāda"
 aliases:
-  - "अवच्छेदावदा"
-  - "Avaccheda-Vada"
+  - "अवच्छेदवाद"
+  - "Avaccheda-vada"
 ---
 
 **Avaccheda-Vāda**

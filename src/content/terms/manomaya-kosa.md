@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Manomaya-Kośa (मनोमयकोश)"
+title: "Manomaya-kośa (मनोमयकोश)"
 devanagari: "मनोमयकोश"
-iast: "Manomaya-Kośa"
+iast: "Manomaya-kośa"
 aliases:
-  - "Manomaya-Kosa"
-  - "Manomaya-Kosha"
+  - "Manomaya-kosa"
+  - "Manomaya-kosha"
   - "मनोमयकोश"
 ---
 

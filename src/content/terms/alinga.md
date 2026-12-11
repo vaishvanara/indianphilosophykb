@@ -1,9 +1,9 @@
 ---
-title: "Aliṅga (अलिङग)"
-devanagari: "अलिङग"
+title: "Aliṅga (अलिङ्ग)"
+devanagari: "अलिङ्ग"
 iast: "Aliṅga"
 aliases:
-  - "अलिङग"
+  - "अलिङ्ग"
   - "Alinga"
 lastUpdated: "10-12-26"
 ---

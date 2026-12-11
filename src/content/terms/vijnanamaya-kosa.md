@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Vijñānamaya-Kośa (विज्ञानमयकोश)"
+title: "Vijñānamaya-kośa (विज्ञानमयकोश)"
 devanagari: "विज्ञानमयकोश"
-iast: "Vijñānamaya-Kośa"
+iast: "Vijñānamaya-kośa"
 aliases:
-  - "Vijnanamaya-Kosa"
-  - "Vijnanamaya-Kosha"
+  - "Vijnanamaya-kosa"
+  - "Vijnanamaya-kosha"
   - "विज्ञानमयकोश"
 ---
 

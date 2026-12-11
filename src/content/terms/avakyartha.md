@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Avākyārtha (अवक्यार्थ)"
-devanagari: "अवक्यार्थ"
+title: "Avākyārtha (अवाक्यार्थ)"
+devanagari: "अवाक्यार्थ"
 iast: "Avākyārtha"
 aliases:
-  - "अवक्यार्थ"
+  - "अवाक्यार्थ"
   - "Avakyartha"
 ---
 

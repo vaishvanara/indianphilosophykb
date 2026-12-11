@@ -1,11 +1,11 @@
 ---
 lastUpdated: "11-13-26"
-title: "Saptāṅga (सप्ताङग)"
-devanagari: "सप्ताङग"
+title: "Saptāṅga (सप्ताङ्ग)"
+devanagari: "सप्ताङ्ग"
 iast: "Saptāṅga"
 aliases:
   - "Saptanga"
-  - "सप्ताङग"
+  - "सप्ताङ्ग"
 ---
 
 Meaning: "having seven limbs; descriptive of the Self in the waking state (*Vaiśvānara*), whose cosmic form integrates seven universal constituents."

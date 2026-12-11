@@ -1,10 +1,10 @@
 ---
 lastUpdated: "11-12-26"
-title: "Nāntaḥ-Prajñaṃ (नान्तः प्रज्ञं)"
+title: "Nāntaḥ-prajñaṃ (नान्तः प्रज्ञं)"
 devanagari: "नान्तः प्रज्ञं"
-iast: "Nāntaḥ-Prajñaṃ"
+iast: "Nāntaḥ-prajñaṃ"
 aliases:
-  - "Nantah-Prajnam"
+  - "Nantah-prajnam"
   - "नान्तः प्रज्ञं"
 ---
 

@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Kevala-Jñāna (केवलज्ञान)"
+title: "Kevala-jñāna (केवलज्ञान)"
 devanagari: "केवलज्ञान"
-iast: "Kevala-Jñāna"
+iast: "Kevala-jñāna"
 aliases:
   - "केवलज्ञान"
-  - "Kevala-Jnana"
+  - "Kevala-jnana"
 ---
 
 **Kevala-Jñāna** 

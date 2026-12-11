@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Asamprajñāta (असम्प्रज्ञातः)"
-devanagari: "असम्प्रज्ञातः"
+title: "Asamprajñāta (असम्प्रज्ञात)"
+devanagari: "असम्प्रज्ञात"
 iast: "Asamprajñāta"
 aliases:
-  - "असम्प्रज्ञातः"
+  - "असम्प्रज्ञात"
   - "Asamprajnata"
 ---
 

@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Brahma-Vicāra (ब्रह्मविचार)"
+title: "Brahma-vicāra (ब्रह्मविचार)"
 devanagari: "ब्रह्मविचार"
-iast: "Brahma-Vicāra"
+iast: "Brahma-vicāra"
 aliases:
-  - "Brahma-Vicara"
-  - "Brahma-Vichara"
+  - "Brahma-vicara"
+  - "Brahma-vichara"
   - "ब्रह्मविचार"
 ---
 

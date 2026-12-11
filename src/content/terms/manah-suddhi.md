@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
-title: "Manaḥ-Śuddhi (मनःशुद्धि)"
+title: "Manaḥ-śuddhi (मनःशुद्धि)"
 devanagari: "मनःशुद्धि"
-iast: "Manaḥ-Śuddhi"
+iast: "Manaḥ-śuddhi"
 aliases:
   - "मनःशुद्धि"
-  - "Manah-Suddhi"
-  - "Manah-Shuddhi"
+  - "Manah-suddhi"
+  - "Manah-shuddhi"
 ---
 
 **Manaḥ-Śuddhi**

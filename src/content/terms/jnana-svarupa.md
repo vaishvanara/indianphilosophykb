@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Jñāna-Svarūpa (ज्ञानस्वरूप)"
+title: "Jñāna-svarūpa (ज्ञानस्वरूप)"
 devanagari: "ज्ञानस्वरूप"
-iast: "Jñāna-Svarūpa"
+iast: "Jñāna-svarūpa"
 aliases:
-  - "Jnana-Svarupa"
-  - "Jnana-Swarupa"
+  - "Jnana-svarupa"
+  - "Jnana-swarupa"
   - "ज्ञानस्वरूप"
 ---
 

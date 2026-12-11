@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Sattva-Śuddhi (सत्त्वशुद्धि)"
+title: "Sattva-śuddhi (सत्त्वशुद्धि)"
 devanagari: "सत्त्वशुद्धि"
-iast: "Sattva-Śuddhi"
+iast: "Sattva-śuddhi"
 aliases:
-  - "Sattva-Suddhi"
-  - "Sattva-Shuddhi"
+  - "Sattva-suddhi"
+  - "Sattva-shuddhi"
   - "सत्त्वशुद्धि"
 ---
 

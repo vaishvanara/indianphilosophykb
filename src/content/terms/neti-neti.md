@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Neti-Neti (नेतिनेति)"
+title: "Neti-neti (नेतिनेति)"
 devanagari: "नेतिनेति"
-iast: "Neti-Neti"
+iast: "Neti-neti"
 aliases:
   - "नेतिनेति"
-  - "Neti-Neti"
+  - "Neti-neti"
 ---
 
 **Neti-Neti**

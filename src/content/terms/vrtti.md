@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
-title: "Vṛtti (वृत्तिः)"
-devanagari: "वृत्तिः"
+title: "Vṛtti (वृत्ति)"
+devanagari: "वृत्ति"
 iast: "Vṛtti"
 aliases:
   - "Vrtti"
   - "Vritti"
-  - "वृत्तिः"
+  - "वृत्ति"
 ---
 
 **Vṛtti**

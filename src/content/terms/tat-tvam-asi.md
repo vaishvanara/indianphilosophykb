@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Tat-Tvam-Asi (तत्त्वमसि)"
+title: "Tat-tvam-asi (तत्त्वमसि)"
 devanagari: "तत्त्वमसि"
-iast: "Tat-Tvam-Asi"
+iast: "Tat-tvam-asi"
 aliases:
-  - "Tat-Tvam-Asi"
+  - "Tat-tvam-asi"
   - "तत्त्वमसि"
 ---
 

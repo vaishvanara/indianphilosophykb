@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Kṛṣṇā (कृष्ण)"
-devanagari: "कृष्ण"
+title: "Kṛṣṇā (कृष्णा)"
+devanagari: "कृष्णा"
 iast: "Kṛṣṇā"
 aliases:
-  - "कृष्ण"
+  - "कृष्णा"
   - "Krsna"
   - "Krishna"
 ---

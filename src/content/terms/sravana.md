@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Śravaṇa (श्रावण)"
-devanagari: "श्रावण"
+title: "Śravaṇa (श्रवण)"
+devanagari: "श्रवण"
 iast: "Śravaṇa"
 aliases:
   - "Sravana"
-  - "श्रावण"
+  - "श्रवण"
 ---
 
 **Śravaṇa**

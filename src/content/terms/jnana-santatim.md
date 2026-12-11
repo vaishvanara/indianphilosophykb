@@ -1,11 +1,11 @@
 ---
 lastUpdated: "11-12-26"
-title: "Jñāna-Santatiṃ (ज्ञानसन्ततिं)"
+title: "Jñāna-santatiṃ (ज्ञानसन्ततिं)"
 devanagari: "ज्ञानसन्ततिं"
-iast: "Jñāna-Santatiṃ"
+iast: "Jñāna-santatiṃ"
 aliases:
   - "ज्ञानसन्ततिं"
-  - "Jnana-Santatim"
+  - "Jnana-santatim"
 ---
 
 Meaning: "the flow of knowledge" or "the stream or continuum of cognitions," describing a continuous series of momentary mental states.

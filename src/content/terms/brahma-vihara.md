@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Brahma-Vihāra (ब्रह्मविहार)"
+title: "Brahma-vihāra (ब्रह्मविहार)"
 devanagari: "ब्रह्मविहार"
-iast: "Brahma-Vihāra"
+iast: "Brahma-vihāra"
 aliases:
-  - "Brahma-Vihara"
+  - "Brahma-vihara"
   - "ब्रह्मविहार"
 ---
 

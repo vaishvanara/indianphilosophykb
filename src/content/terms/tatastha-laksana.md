@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
-title: "Taṭastha-Lakṣaṇa (ततस्थलक्षण)"
-devanagari: "ततस्थलक्षण"
-iast: "Taṭastha-Lakṣaṇa"
+title: "Taṭastha-lakṣaṇa (तटस्थलक्षण)"
+devanagari: "तटस्थलक्षण"
+iast: "Taṭastha-lakṣaṇa"
 aliases:
-  - "Tatastha-Laksana"
-  - "Tatastha-Lakshana"
-  - "ततस्थलक्षण"
+  - "Tatastha-laksana"
+  - "Tatastha-lakshana"
+  - "तटस्थलक्षण"
 ---
 
 **Taṭastha-Lakṣaṇa**

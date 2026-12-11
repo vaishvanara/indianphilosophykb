@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Bhagavad-Anubhava (भगवदनुभव)"
+title: "Bhagavad-anubhava (भगवदनुभव)"
 devanagari: "भगवदनुभव"
-iast: "Bhagavad-Anubhava"
+iast: "Bhagavad-anubhava"
 aliases:
   - "भगवदनुभव"
-  - "Bhagavad-Anubhava"
+  - "Bhagavad-anubhava"
 ---
 
 **Bhagavad-Anubhava** 

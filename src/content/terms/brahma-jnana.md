@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Brahma-Jñāna (ब्रह्मज्ञान)"
+title: "Brahma-jñāna (ब्रह्मज्ञान)"
 devanagari: "ब्रह्मज्ञान"
-iast: "Brahma-Jñāna"
+iast: "Brahma-jñāna"
 aliases:
-  - "Brahma-Jnana"
+  - "Brahma-jnana"
   - "ब्रह्मज्ञान"
 ---
 

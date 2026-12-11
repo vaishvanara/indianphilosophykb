@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Bhakti-Rūpāpanna-Jñāna (भक्तिरूपापन्नज्ञान)"
+title: "Bhakti-rūpāpanna-jñāna (भक्तिरूपापन्नज्ञान)"
 devanagari: "भक्तिरूपापन्नज्ञान"
-iast: "Bhakti-Rūpāpanna-Jñāna"
+iast: "Bhakti-rūpāpanna-jñāna"
 aliases:
-  - "Bhakti-Rupapanna-Jnana"
+  - "Bhakti-rupapanna-jnana"
   - "भक्तिरूपापन्नज्ञान"
 ---
 

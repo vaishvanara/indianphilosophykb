@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
-title: "Pañca-Kośa-Viveka (पंचकोशविवेक)"
-devanagari: "पंचकोशविवेक"
-iast: "Pañca-Kośa-Viveka"
+title: "Pañca-kośa-viveka (पञ्चकोशविवेक)"
+devanagari: "पञ्चकोशविवेक"
+iast: "Pañca-kośa-viveka"
 aliases:
-  - "Panca-Kosa-Viveka"
-  - "Pancha-Kosha-Viveka"
-  - "पंचकोशविवेक"
+  - "Panca-kosa-viveka"
+  - "Pancha-kosha-viveka"
+  - "पञ्चकोशविवेक"
 ---
 
 **Pañca-Kośa-Viveka** 

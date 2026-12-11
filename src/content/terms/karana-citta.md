@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
-title: "Kāraṇa-Citta (कारणचित्त)"
+title: "Kāraṇa-citta (कारणचित्त)"
 devanagari: "कारणचित्त"
-iast: "Kāraṇa-Citta"
+iast: "Kāraṇa-citta"
 aliases:
   - "कारणचित्त"
-  - "Karana-Citta"
-  - "Karana-Chitta"
+  - "Karana-citta"
+  - "Karana-chitta"
 ---
 
 **Kāraṇa-Citta** 

@@ -1,9 +1,9 @@
 ---
-title: "Advayam-Ajātam (अद्वयमजातम्)"
+title: "Advayam-ajātam (अद्वयमजातम्)"
 devanagari: "अद्वयमजातम्"
-iast: "Advayam-Ajātam"
+iast: "Advayam-ajātam"
 aliases:
-  - "Advayam-Ajatam"
+  - "Advayam-ajatam"
   - "अद्वयमजातम्"
 lastUpdated: "10-22-26"
 ---

@@ -1,11 +1,11 @@
 ---
-title: "Aparokṣa-Jñāna (अपरोक्षज्ञान)"
+title: "Aparokṣa-jñāna (अपरोक्षज्ञान)"
 devanagari: "अपरोक्षज्ञान"
-iast: "Aparokṣa-Jñāna"
+iast: "Aparokṣa-jñāna"
 aliases:
   - "अपरोक्षज्ञान"
-  - "Aparoksa-Jnana"
-  - "Aparoksha-Jnana"
+  - "Aparoksa-jnana"
+  - "Aparoksha-jnana"
 lastUpdated: "10-12-26"
 ---
 

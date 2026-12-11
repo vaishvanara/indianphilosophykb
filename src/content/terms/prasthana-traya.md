@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Prasthāna-Traya (प्रस्थानत्राय)"
-devanagari: "प्रस्थानत्राय"
-iast: "Prasthāna-Traya"
+title: "Prasthāna-traya (प्रस्थानत्रय)"
+devanagari: "प्रस्थानत्रय"
+iast: "Prasthāna-traya"
 aliases:
-  - "Prasthana-Traya"
-  - "प्रस्थानत्राय"
+  - "Prasthana-traya"
+  - "प्रस्थानत्रय"
 ---
 
 **Prasthāna-Traya**

@@ -1,10 +1,10 @@
 ---
-title: "Ānandamaya-Kośa (आनन्दमयकोश)"
+title: "Ānandamaya-kośa (आनन्दमयकोश)"
 devanagari: "आनन्दमयकोश"
-iast: "Ānandamaya-Kośa"
+iast: "Ānandamaya-kośa"
 aliases:
-  - "Anandamaya-Kosa"
-  - "Anandamaya-Kosha"
+  - "Anandamaya-kosa"
+  - "Anandamaya-kosha"
   - "आनन्दमयकोश"
 lastUpdated: "10-12-26"
 ---

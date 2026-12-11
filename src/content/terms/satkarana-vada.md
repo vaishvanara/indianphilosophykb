@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Satkāraṇa-Vāda (सत्कारणवादः)"
-devanagari: "सत्कारणवादः"
-iast: "Satkāraṇa-Vāda"
+title: "Satkāraṇa-vāda (सत्कारणवाद)"
+devanagari: "सत्कारणवाद"
+iast: "Satkāraṇa-vāda"
 aliases:
-  - "सत्कारणवादः"
-  - "Satkarana-Vada"
+  - "सत्कारणवाद"
+  - "Satkarana-vada"
 ---
 
 **Satkāraṇa-Vāda**

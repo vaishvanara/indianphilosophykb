@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Śuddha-Vidyā (शुद्धविद्या)"
+title: "Śuddha-vidyā (शुद्धविद्या)"
 devanagari: "शुद्धविद्या"
-iast: "Śuddha-Vidyā"
+iast: "Śuddha-vidyā"
 aliases:
-  - "Suddha-Vidya"
-  - "Shuddha-Vidya"
+  - "Suddha-vidya"
+  - "Shuddha-vidya"
   - "शुद्धविद्या"
 ---
 

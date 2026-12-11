@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
-title: "Avasthā-Traya-Vicāra (अवस्थात्रयविचार)"
+title: "Avasthā-traya-vicāra (अवस्थात्रयविचार)"
 devanagari: "अवस्थात्रयविचार"
-iast: "Avasthā-Traya-Vicāra"
+iast: "Avasthā-traya-vicāra"
 aliases:
   - "अवस्थात्रयविचार"
-  - "Avastha-Traya-Vicara"
-  - "Avastha-Traya-Vichara"
+  - "Avastha-traya-vicara"
+  - "Avastha-traya-vichara"
 ---
 
 **Avasthā-Traya-Vicāra**

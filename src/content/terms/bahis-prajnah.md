@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Bahiṣ-Prajñaḥ (बहिष्प्रज्ञः)"
+title: "Bahiṣ-prajñaḥ (बहिष्प्रज्ञः)"
 devanagari: "बहिष्प्रज्ञः"
-iast: "Bahiṣ-Prajñaḥ"
+iast: "Bahiṣ-prajñaḥ"
 aliases:
-  - "Bahis-Prajnah"
-  - "Bahish-Prajnah"
+  - "Bahis-prajnah"
+  - "Bahish-prajnah"
   - "बहिष्प्रज्ञः"
 ---
 

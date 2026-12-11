@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Pāra-Laukika (पारलौकिक)"
+title: "Pāra-laukika (पारलौकिक)"
 devanagari: "पारलौकिक"
-iast: "Pāra-Laukika"
+iast: "Pāra-laukika"
 aliases:
-  - "Para-Laukika"
+  - "Para-laukika"
   - "पारलौकिक"
 ---
 

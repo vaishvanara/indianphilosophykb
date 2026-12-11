@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Ātyantika-Pralaya (आत्यन्तिकप्रलय)"
+title: "Ātyantika-pralaya (आत्यन्तिकप्रलय)"
 devanagari: "आत्यन्तिकप्रलय"
-iast: "Ātyantika-Pralaya"
+iast: "Ātyantika-pralaya"
 aliases:
-  - "Atyantika-Pralaya"
+  - "Atyantika-pralaya"
   - "आत्यन्तिकप्रलय"
 ---
 

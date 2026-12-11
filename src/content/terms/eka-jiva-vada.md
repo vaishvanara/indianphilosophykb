@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Eka-Jīva-Vāda (एकजीववादः)"
-devanagari: "एकजीववादः"
-iast: "Eka-Jīva-Vāda"
+title: "Eka-jīva-vāda (एकजीववाद)"
+devanagari: "एकजीववाद"
+iast: "Eka-jīva-vāda"
 aliases:
-  - "एकजीववादः"
-  - "Eka-Jiva-Vada"
+  - "एकजीववाद"
+  - "Eka-jiva-vada"
 ---
 
 **Eka-Jīva-Vāda**

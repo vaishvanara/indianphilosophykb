@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
-title: "Ātma-Vicāra (आत्माविचारः)"
-devanagari: "आत्माविचारः"
-iast: "Ātma-Vicāra"
+title: "Ātma-vicāra (आत्माविचार)"
+devanagari: "आत्माविचार"
+iast: "Ātma-vicāra"
 aliases:
-  - "आत्माविचारः"
-  - "Atma-Vicara"
-  - "Atma-Vichara"
+  - "आत्माविचार"
+  - "Atma-vicara"
+  - "Atma-vichara"
 ---
 
 **Ātma-Vicāra**

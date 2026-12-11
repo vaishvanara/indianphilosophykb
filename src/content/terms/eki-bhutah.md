@@ -1,11 +1,11 @@
 ---
 lastUpdated: "11-09-26"
-title: "Ekī-Bhūtaḥ (एकीभूत)"
-devanagari: "एकीभूत"
-iast: "Ekī-Bhūtaḥ"
+title: "Ekī-bhūtaḥ (एकीभूतः)"
+devanagari: "एकीभूतः"
+iast: "Ekī-bhūtaḥ"
 aliases:
-  - "Eki-Bhutah"
-  - "एकीभूत"
+  - "Eki-bhutah"
+  - "एकीभूतः"
 ---
 
 Meaning: "become one" or "unified," denoting the state of deep sleep where manifold experiences merge into non-differentiation.

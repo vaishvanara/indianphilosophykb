@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Bhuvana-Sundara (भुवनसुन्दर)"
+title: "Bhuvana-sundara (भुवनसुन्दर)"
 devanagari: "भुवनसुन्दर"
-iast: "Bhuvana-Sundara"
+iast: "Bhuvana-sundara"
 aliases:
-  - "Bhuvana-Sundara"
+  - "Bhuvana-sundara"
   - "भुवनसुन्दर"
 ---
 

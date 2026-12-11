@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Sthūla-Bhug (स्थूलभुग्)"
+title: "Sthūla-bhug (स्थूलभुग्)"
 devanagari: "स्थूलभुग्"
-iast: "Sthūla-Bhug"
+iast: "Sthūla-bhug"
 aliases:
   - "स्थूलभुग्"
-  - "Sthula-Bhug"
+  - "Sthula-bhug"
 ---
 
 **Sthūla-Bhug**

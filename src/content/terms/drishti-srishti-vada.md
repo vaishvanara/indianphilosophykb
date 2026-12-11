@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Drishti-Srishti-Vada (दृष्टिसृष्टिवादः)"
-devanagari: "दृष्टिसृष्टिवादः"
-iast: "Drishti-Srishti-Vada"
+title: "Drishti-srishti-vada (दृष्टिसृष्टिवाद)"
+devanagari: "दृष्टिसृष्टिवाद"
+iast: "Drishti-srishti-vada"
 aliases:
-  - "Drishti-Srishti-Vada"
-  - "दृष्टिसृष्टिवादः"
+  - "Drishti-srishti-vada"
+  - "दृष्टिसृष्टिवाद"
 ---
 
 **Drishti-Srishti-Vada**

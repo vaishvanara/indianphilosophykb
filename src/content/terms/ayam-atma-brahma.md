@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Ayam-Ātmā Brahma (अयमात्मा ब्रह्म)"
+title: "Ayam-ātmā brahma (अयमात्मा ब्रह्म)"
 devanagari: "अयमात्मा ब्रह्म"
-iast: "Ayam-Ātmā Brahma"
+iast: "Ayam-ātmā brahma"
 aliases:
   - "अयमात्मा ब्रह्म"
-  - "Ayam-Atma Brahma"
+  - "Ayam-atma brahma"
 ---
 
 **Ayam-Ātmā Brahma**

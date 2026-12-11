@@ -1,11 +1,11 @@
 ---
-title: "Ahaṅkāra (अहङकार)"
-devanagari: "अहङकार"
+title: "Ahaṅkāra (अहङ्कार)"
+devanagari: "अहङ्कार"
 iast: "Ahaṅkāra"
 aliases:
   - "Ahankara"
   - "Ahamkara"
-  - "अहङकार"
+  - "अहङ्कार"
 lastUpdated: "10-12-26"
 ---
 

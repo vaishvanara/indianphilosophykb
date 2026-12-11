@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Sthūla-Śarīra (स्थूलशरीर)"
+title: "Sthūla-śarīra (स्थूलशरीर)"
 devanagari: "स्थूलशरीर"
-iast: "Sthūla-Śarīra"
+iast: "Sthūla-śarīra"
 aliases:
-  - "Sthula-Sarira"
-  - "Sthula-Sharira"
+  - "Sthula-sarira"
+  - "Sthula-sharira"
   - "स्थूलशरीर"
 ---
 

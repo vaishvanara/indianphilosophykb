@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
-title: "Kāraṇa-Śarīra (कारणशरीर)"
+title: "Kāraṇa-śarīra (कारणशरीर)"
 devanagari: "कारणशरीर"
-iast: "Kāraṇa-Śarīra"
+iast: "Kāraṇa-śarīra"
 aliases:
   - "कारणशरीर"
-  - "Karana-Sarira"
-  - "Karana-Sharira"
+  - "Karana-sarira"
+  - "Karana-sharira"
 ---
 
 **Kāraṇa-Śarīra** 

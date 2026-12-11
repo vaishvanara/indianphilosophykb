@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Māhātmya-Jñāna (महात्म्यज्ञान)"
+title: "Māhātmya-jñāna (महात्म्यज्ञान)"
 devanagari: "महात्म्यज्ञान"
-iast: "Māhātmya-Jñāna"
+iast: "Māhātmya-jñāna"
 aliases:
   - "महात्म्यज्ञान"
-  - "Mahatmya-Jnana"
+  - "Mahatmya-jnana"
 ---
 
 **Māhātmya-Jñāna**

@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
-title: "Pañca-Bhūta-Viveka (पंचभूतविवेक)"
-devanagari: "पंचभूतविवेक"
-iast: "Pañca-Bhūta-Viveka"
+title: "Pañca-bhūta-viveka (पञ्चभूतविवेक)"
+devanagari: "पञ्चभूतविवेक"
+iast: "Pañca-bhūta-viveka"
 aliases:
-  - "Panca-Bhuta-Viveka"
-  - "Pancha-Bhuta-Viveka"
-  - "पंचभूतविवेक"
+  - "Panca-bhuta-viveka"
+  - "Pancha-bhuta-viveka"
+  - "पञ्चभूतविवेक"
 ---
 
 **Pañca-Bhūta-Viveka**

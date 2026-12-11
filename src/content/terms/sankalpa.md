@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Saṅkalpa (संकल्प)"
-devanagari: "संकल्प"
+title: "Saṅkalpa (सङ्कल्प)"
+devanagari: "सङ्कल्प"
 iast: "Saṅkalpa"
 aliases:
   - "Sankalpa"
-  - "संकल्प"
+  - "सङ्कल्प"
 ---
 
 # Saṅkalpa

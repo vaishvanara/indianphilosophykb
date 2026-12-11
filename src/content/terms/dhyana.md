@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Dhyāna (ध्याना)"
-devanagari: "ध्याना"
+title: "Dhyāna (ध्यान)"
+devanagari: "ध्यान"
 iast: "Dhyāna"
 aliases:
-  - "ध्याना"
+  - "ध्यान"
   - "Dhyana"
 ---
 

@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Svayaṃ-Siddha (स्वयंसिद्ध)"
+title: "Svayaṃ-siddha (स्वयंसिद्ध)"
 devanagari: "स्वयंसिद्ध"
-iast: "Svayaṃ-Siddha"
+iast: "Svayaṃ-siddha"
 aliases:
-  - "Svayam-Siddha"
-  - "Swayam-Siddha"
+  - "Svayam-siddha"
+  - "Swayam-siddha"
   - "स्वयंसिद्ध"
 ---
 

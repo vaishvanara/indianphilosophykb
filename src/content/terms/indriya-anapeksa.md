@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Indriya-Anapekṣa (इन्द्रियानपेक्ष)"
+title: "Indriya-anapekṣa (इन्द्रियानपेक्ष)"
 devanagari: "इन्द्रियानपेक्ष"
-iast: "Indriya-Anapekṣa"
+iast: "Indriya-anapekṣa"
 aliases:
-  - "Indriya-Anapeksa"
-  - "Indriya-Anapeksha"
+  - "Indriya-anapeksa"
+  - "Indriya-anapeksha"
   - "इन्द्रियानपेक्ष"
 ---
 

@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
-title: "Jñāna-Śakti (ज्ञानशक्ति)"
+title: "Jñāna-śakti (ज्ञानशक्ति)"
 devanagari: "ज्ञानशक्ति"
-iast: "Jñāna-Śakti"
+iast: "Jñāna-śakti"
 aliases:
   - "ज्ञानशक्ति"
-  - "Jnana-Sakti"
-  - "Jnana-Shakti"
+  - "Jnana-sakti"
+  - "Jnana-shakti"
 ---
 
 **Jñāna-Śakti**

@@ -1,11 +1,11 @@
 ---
-title: "Alāta-Śānti (अलातशन्ति)"
-devanagari: "अलातशन्ति"
-iast: "Alāta-Śānti"
+title: "Alāta-śānti (अलातशान्ति)"
+devanagari: "अलातशान्ति"
+iast: "Alāta-śānti"
 aliases:
-  - "अलातशन्ति"
-  - "Alata-Santi"
-  - "Alata-Shanti"
+  - "अलातशान्ति"
+  - "Alata-santi"
+  - "Alata-shanti"
 lastUpdated: "10-12-26"
 ---
 

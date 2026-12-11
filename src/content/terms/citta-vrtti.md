@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Citta-Vṛtti (चित्तवृत्ति)"
+title: "Citta-vṛtti (चित्तवृत्ति)"
 devanagari: "चित्तवृत्ति"
-iast: "Citta-Vṛtti"
+iast: "Citta-vṛtti"
 aliases:
-  - "Citta-Vrtti"
-  - "Chitta-Vrtti"
+  - "Citta-vrtti"
+  - "Chitta-vrtti"
   - "चित्तवृत्ति"
 ---
 

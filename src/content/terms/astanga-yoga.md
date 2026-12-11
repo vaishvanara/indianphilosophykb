@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Aṣṭāṅga-Yoga (अष्टाङ्गयोग)"
+title: "Aṣṭāṅga-yoga (अष्टाङ्गयोग)"
 devanagari: "अष्टाङ्गयोग"
-iast: "Aṣṭāṅga-Yoga"
+iast: "Aṣṭāṅga-yoga"
 aliases:
-  - "Astanga-Yoga"
-  - "Ashtanga-Yoga"
+  - "Astanga-yoga"
+  - "Ashtanga-yoga"
   - "अष्टाङ्गयोग"
 ---
 

@@ -1,11 +1,11 @@
 ---
-title: "Adhiṣṭāna (अधिष्टान)"
-devanagari: "अधिष्टान"
+title: "Adhiṣṭāna (अधिष्ठान)"
+devanagari: "अधिष्ठान"
 iast: "Adhiṣṭāna"
 aliases:
   - "Adhistana"
   - "Adhishtana"
-  - "अधिष्टान"
+  - "अधिष्ठान"
 lastUpdated: "10-21-26"
 ---
 

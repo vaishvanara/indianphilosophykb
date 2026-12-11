@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Icchā-Śakti (इच्छाशक्ति)"
+title: "Icchā-śakti (इच्छाशक्ति)"
 devanagari: "इच्छाशक्ति"
-iast: "Icchā-Śakti"
+iast: "Icchā-śakti"
 aliases:
-  - "Iccha-Sakti"
-  - "Iccha-Shakti"
+  - "Iccha-sakti"
+  - "Iccha-shakti"
   - "इच्छाशक्ति"
 ---
 

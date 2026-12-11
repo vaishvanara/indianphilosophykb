@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Ātma-Vidyā (आत्मविद्या)"
+title: "Ātma-vidyā (आत्मविद्या)"
 devanagari: "आत्मविद्या"
-iast: "Ātma-Vidyā"
+iast: "Ātma-vidyā"
 aliases:
   - "आत्मविद्या"
-  - "Atma-Vidya"
+  - "Atma-vidya"
 ---
 
 **Ātma-Vidyā**

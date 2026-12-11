@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Bimba-Pratibimba-Vāda (बिम्बप्रतिबिम्बवदा)"
-devanagari: "बिम्बप्रतिबिम्बवदा"
-iast: "Bimba-Pratibimba-Vāda"
+title: "Bimba-pratibimba-vāda (बिम्बप्रतिबिम्बवाद)"
+devanagari: "बिम्बप्रतिबिम्बवाद"
+iast: "Bimba-pratibimba-vāda"
 aliases:
-  - "Bimba-Pratibimba-Vada"
-  - "बिम्बप्रतिबिम्बवदा"
+  - "Bimba-pratibimba-vada"
+  - "बिम्बप्रतिबिम्बवाद"
 ---
 
 **Bimba-Pratibimba-Vāda**

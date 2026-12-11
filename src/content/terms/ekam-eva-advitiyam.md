@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Ekam-Eva-Advitīyam (एकम् एव अद्वितीयम्)"
+title: "Ekam-eva-advitīyam (एकम् एव अद्वितीयम्)"
 devanagari: "एकम् एव अद्वितीयम्"
-iast: "Ekam-Eva-Advitīyam"
+iast: "Ekam-eva-advitīyam"
 aliases:
-  - "Ekam-Eva-Advitiyam"
+  - "Ekam-eva-advitiyam"
   - "एकम् एव अद्वितीयम्"
 ---
 

@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Jīva-Brahma Aikya (जीव ब्रह्म ऐक्य)"
+title: "Jīva-brahma aikya (जीव ब्रह्म ऐक्य)"
 devanagari: "जीव ब्रह्म ऐक्य"
-iast: "Jīva-Brahma Aikya"
+iast: "Jīva-brahma aikya"
 aliases:
-  - "Jiva-Brahma Aikya"
+  - "Jiva-brahma aikya"
   - "जीव ब्रह्म ऐक्य"
 ---
 

@@ -1,10 +1,10 @@
 ---
-title: "Antaḥ-Prajñaḥ (अन्तःप्रज्ञः)"
+title: "Antaḥ-prajñaḥ (अन्तःप्रज्ञः)"
 devanagari: "अन्तःप्रज्ञः"
-iast: "Antaḥ-Prajñaḥ"
+iast: "Antaḥ-prajñaḥ"
 aliases:
   - "अन्तःप्रज्ञः"
-  - "Antah-Prajnah"
+  - "Antah-prajnah"
 lastUpdated: "10-23-26"
 ---
 

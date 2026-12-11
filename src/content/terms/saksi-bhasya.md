@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Sākṣi-Bhāsya (साक्षिभास्य)"
+title: "Sākṣi-bhāsya (साक्षिभास्य)"
 devanagari: "साक्षिभास्य"
-iast: "Sākṣi-Bhāsya"
+iast: "Sākṣi-bhāsya"
 aliases:
-  - "Saksi-Bhasya"
-  - "Sakshi-Bhasya"
+  - "Saksi-bhasya"
+  - "Sakshi-bhasya"
   - "साक्षिभास्य"
 ---
 

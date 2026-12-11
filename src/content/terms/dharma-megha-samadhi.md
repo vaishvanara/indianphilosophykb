@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Dharma-Megha-Samādhi (धर्ममेघसमाधि)"
+title: "Dharma-megha-samādhi (धर्ममेघसमाधि)"
 devanagari: "धर्ममेघसमाधि"
-iast: "Dharma-Megha-Samādhi"
+iast: "Dharma-megha-samādhi"
 aliases:
-  - "Dharma-Megha-Samadhi"
+  - "Dharma-megha-samadhi"
   - "धर्ममेघसमाधि"
 ---
 

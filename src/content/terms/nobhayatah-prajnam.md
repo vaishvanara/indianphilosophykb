@@ -1,11 +1,11 @@
 ---
 lastUpdated: "11-12-26"
-title: "Nobhayataḥ-Prajñaṃ (नोभयातःप्रज्ञं)"
-devanagari: "नोभयातःप्रज्ञं"
-iast: "Nobhayataḥ-Prajñaṃ"
+title: "Nobhayataḥ-prajñaṃ (नोभयतःप्रज्ञं)"
+devanagari: "नोभयतःप्रज्ञं"
+iast: "Nobhayataḥ-prajñaṃ"
 aliases:
-  - "Nobhayatah-Prajnam"
-  - "नोभयातःप्रज्ञं"
+  - "Nobhayatah-prajnam"
+  - "नोभयतःप्रज्ञं"
 ---
 
 Meaning: "not consciousness of both" or "not conscious of both internal and external objects;" in the *Māṇḍūkya Upaniṣad*, negating twilight or intermediate cognition between waking and dream.

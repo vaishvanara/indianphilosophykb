@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Ātma-Sākṣātkāra (आत्मसाक्षात्कार)"
+title: "Ātma-sākṣātkāra (आत्मसाक्षात्कार)"
 devanagari: "आत्मसाक्षात्कार"
-iast: "Ātma-Sākṣātkāra"
+iast: "Ātma-sākṣātkāra"
 aliases:
-  - "Atma-Saksatkara"
-  - "Atma-Sakshatkara"
+  - "Atma-saksatkara"
+  - "Atma-sakshatkara"
   - "आत्मसाक्षात्कार"
 ---
 

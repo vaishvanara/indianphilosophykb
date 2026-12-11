@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Nāma (नम)"
-devanagari: "नम"
+title: "Nāma (नाम)"
+devanagari: "नाम"
 iast: "Nāma"
 aliases:
   - "Nama"
-  - "नम"
+  - "नाम"
 ---
 
 **Nāma**

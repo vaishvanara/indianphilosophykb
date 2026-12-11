@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
-title: "Sṛṣṭi-Vākya (सृष्टिवाक्यः)"
-devanagari: "सृष्टिवाक्यः"
-iast: "Sṛṣṭi-Vākya"
+title: "Sṛṣṭi-vākya (सृष्टिवाक्य)"
+devanagari: "सृष्टिवाक्य"
+iast: "Sṛṣṭi-vākya"
 aliases:
-  - "Srsti-Vakya"
-  - "Srishti-Vakya"
-  - "सृष्टिवाक्यः"
+  - "Srsti-vakya"
+  - "Srishti-vakya"
+  - "सृष्टिवाक्य"
 ---
 
 **Sṛṣṭi-Vākya**

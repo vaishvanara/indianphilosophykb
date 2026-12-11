@@ -1,11 +1,11 @@
 ---
 lastUpdated: "11-12-26"
-title: "Na Prajñā-Ghanaṃ (न प्रज्ञाघनम्)"
-devanagari: "न प्रज्ञाघनम्"
-iast: "Na Prajñā-Ghanaṃ"
+title: "Na Prajñā-ghanaṃ (न प्रज्ञाघनं)"
+devanagari: "न प्रज्ञाघनं"
+iast: "Na Prajñā-ghanaṃ"
 aliases:
-  - "Na Prajna-Ghanam"
-  - "न प्रज्ञाघनम्"
+  - "Na Prajna-ghanam"
+  - "न प्रज्ञाघनं"
 ---
 
 Meaning: "not a mass of consciousness;" in the *Māṇḍūkya Upaniṣad*, negating the deep sleep state (*Prājña*) as a causal attribute of the non-dual Self (*Turīya*).

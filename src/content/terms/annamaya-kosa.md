@@ -1,10 +1,10 @@
 ---
-title: "Annamaya-Kośa (अन्नमयकोश)"
+title: "Annamaya-kośa (अन्नमयकोश)"
 devanagari: "अन्नमयकोश"
-iast: "Annamaya-Kośa"
+iast: "Annamaya-kośa"
 aliases:
-  - "Annamaya-Kosa"
-  - "Annamaya-Kosha"
+  - "Annamaya-kosa"
+  - "Annamaya-kosha"
   - "अन्नमयकोश"
 lastUpdated: "10-12-26"
 ---

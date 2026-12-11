@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Pratibha (प्रतिभा)"
-devanagari: "प्रतिभा"
+title: "Pratibha (प्रतिभ)"
+devanagari: "प्रतिभ"
 iast: "Pratibha"
 aliases:
   - "Pratibha"
-  - "प्रतिभा"
+  - "प्रतिभ"
 ---
 
 **Pratibha** 

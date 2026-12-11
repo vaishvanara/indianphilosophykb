@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Sākṣi-Caitanyah (साक्षिचैतन्यः)"
+title: "Sākṣi-caitanyah (साक्षिचैतन्यः)"
 devanagari: "साक्षिचैतन्यः"
-iast: "Sākṣi-Caitanyah"
+iast: "Sākṣi-caitanyah"
 aliases:
-  - "Saksi-Caitanyah"
-  - "Sakshi-Chaitanyah"
+  - "Saksi-caitanyah"
+  - "Sakshi-chaitanyah"
   - "साक्षिचैतन्यः"
 ---
 

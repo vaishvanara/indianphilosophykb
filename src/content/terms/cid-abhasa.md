@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
-title: "Cid-Ābhāsa (सिदाभासः)"
-devanagari: "सिदाभासः"
-iast: "Cid-Ābhāsa"
+title: "Cid-ābhāsa (चिदाभास)"
+devanagari: "चिदाभास"
+iast: "Cid-ābhāsa"
 aliases:
-  - "सिदाभासः"
-  - "Cid-Abhasa"
-  - "Chid-Abhasa"
+  - "चिदाभास"
+  - "Cid-abhasa"
+  - "Chid-abhasa"
 ---
 
 **Cid-Ābhāsa**

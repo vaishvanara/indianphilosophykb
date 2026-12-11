@@ -1,10 +1,10 @@
 ---
-title: "Abrahma-Vit (अब्रह्मवित्)"
+title: "Abrahma-vit (अब्रह्मवित्)"
 devanagari: "अब्रह्मवित्"
-iast: "Abrahma-Vit"
+iast: "Abrahma-vit"
 aliases:
   - "अब्रह्मवित्"
-  - "Abrahma-Vit"
+  - "Abrahma-vit"
 lastUpdated: "10-17-26"
 ---
 

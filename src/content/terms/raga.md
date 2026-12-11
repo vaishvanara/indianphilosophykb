@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Rāga (रागः)"
-devanagari: "रागः"
+title: "Rāga (राग)"
+devanagari: "राग"
 iast: "Rāga"
 aliases:
   - "Raga"
-  - "रागः"
+  - "राग"
 ---
 
 **Rāga**

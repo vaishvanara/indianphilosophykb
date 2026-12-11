@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
-title: "Vṛtti-Jñāna (वृत्तिज्ञान)"
+title: "Vṛtti-jñāna (वृत्तिज्ञान)"
 devanagari: "वृत्तिज्ञान"
-iast: "Vṛtti-Jñāna"
+iast: "Vṛtti-jñāna"
 aliases:
   - "वृत्तिज्ञान"
-  - "Vrtti-Jnana"
-  - "Vritti-Jnana"
+  - "Vrtti-jnana"
+  - "Vritti-jnana"
 ---
 
 **Vṛtti-Jñāna**

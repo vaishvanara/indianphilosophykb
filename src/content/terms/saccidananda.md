@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
 title: "Saccidānanda (सच्चिदानन्द)"
-devanagari: "सच्चिदानन्दः"
+devanagari: "सच्चिदानन्द"
 iast: "Saccidānanda"
 aliases:
   - "Saccidananda"
-  - "Sat-Chit-Ananda"
-  - "सच्चिदानन्दः"
+  - "Sat-chit-ananda"
+  - "सच्चिदानन्द"
 ---
 
 **Saccidānanda**

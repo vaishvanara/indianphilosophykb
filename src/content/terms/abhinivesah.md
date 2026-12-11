@@ -1,9 +1,9 @@
 ---
-title: "Abhiniveśāḥ (अभिनिवेशः)"
-devanagari: "अभिनिवेशः"
+title: "Abhiniveśāḥ (अभिनिवेशाः)"
+devanagari: "अभिनिवेशाः"
 iast: "Abhiniveśāḥ"
 aliases:
-  - "अभिनिवेशः"
+  - "अभिनिवेशाः"
   - "Abhinivesah"
   - "Abhiniveshah"
 lastUpdated: "10-17-26"

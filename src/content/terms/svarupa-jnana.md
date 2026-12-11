@@ -1,10 +1,10 @@
 ---
-title: "Svarūpa-Jñāna (स्वरूपज्ञान)"
+title: "Svarūpa-jñāna (स्वरूपज्ञान)"
 devanagari: "स्वरूपज्ञान"
-iast: "Svarūpa-Jñāna"
+iast: "Svarūpa-jñāna"
 aliases:
-  - "Svarupa-Jnana"
-  - "Swarupa-Jnana"
+  - "Svarupa-jnana"
+  - "Swarupa-jnana"
   - "स्वरूपज्ञान"
 ---
 

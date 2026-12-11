@@ -1,10 +1,10 @@
 ---
-title: "Ābhāsa-Vāda (आभासवाद)"
+title: "Ābhāsa-vāda (आभासवाद)"
 devanagari: "आभासवाद"
-iast: "Ābhāsa-Vāda"
+iast: "Ābhāsa-vāda"
 aliases:
   - "आभासवाद"
-  - "Abhasa-Vada"
+  - "Abhasa-vada"
 lastUpdated: 10-17-26
 ---
 

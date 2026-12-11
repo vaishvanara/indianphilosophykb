@@ -1,11 +1,11 @@
 ---
-title: "Anirvacanīya-Khyāti (अनिर्वाचनीयख्याति)"
+title: "Anirvacanīya-khyāti (अनिर्वाचनीयख्याति)"
 devanagari: "अनिर्वाचनीयख्याति"
-iast: "Anirvacanīya-Khyāti"
+iast: "Anirvacanīya-khyāti"
 aliases:
   - "अनिर्वाचनीयख्याति"
-  - "Anirvacaniya-Khyati"
-  - "Anirvachaniya-Khyati"
+  - "Anirvacaniya-khyati"
+  - "Anirvachaniya-khyati"
 lastUpdated: "10-12-26"
 ---
 

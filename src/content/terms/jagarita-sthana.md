@@ -1,10 +1,10 @@
 ---
 lastUpdated: "11-12-26"
-title: "Jāgarita-Sthāna (जागरितास्थान)"
+title: "Jāgarita-sthāna (जागरितास्थान)"
 devanagari: "जागरितास्थान"
-iast: "Jāgarita-Sthāna"
+iast: "Jāgarita-sthāna"
 aliases:
-  - "Jagarita-Sthana"
+  - "Jagarita-sthana"
   - "जागरितास्थान"
 ---
 

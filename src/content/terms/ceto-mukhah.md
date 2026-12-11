@@ -1,11 +1,11 @@
 ---
 lastUpdated: "11-09-26"
-title: "Ceto-Mukhaḥ (चेतोमुखः)"
+title: "Ceto-mukhaḥ (चेतोमुखः)"
 devanagari: "चेतोमुखः"
-iast: "Ceto-Mukhaḥ"
+iast: "Ceto-mukhaḥ"
 aliases:
-  - "Ceto-Mukhah"
-  - "Cheto-Mukhah"
+  - "Ceto-mukhah"
+  - "Cheto-mukhah"
   - "चेतोमुखः"
 ---
 

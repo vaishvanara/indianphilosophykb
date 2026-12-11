@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Citta-Śuddhi (चित्तशुद्धि)"
+title: "Citta-śuddhi (चित्तशुद्धि)"
 devanagari: "चित्तशुद्धि"
-iast: "Citta-Śuddhi"
+iast: "Citta-śuddhi"
 aliases:
-  - "Citta-Suddhi"
-  - "Chitta-Shuddhi"
+  - "Citta-suddhi"
+  - "Chitta-shuddhi"
   - "चित्तशुद्धि"
 ---
 

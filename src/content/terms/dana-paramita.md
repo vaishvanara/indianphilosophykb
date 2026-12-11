@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Dāna-Pāramitā (दानपारमिता)"
+title: "Dāna-pāramitā (दानपारमिता)"
 devanagari: "दानपारमिता"
-iast: "Dāna-Pāramitā"
+iast: "Dāna-pāramitā"
 aliases:
-  - "Dana-Paramita"
+  - "Dana-paramita"
   - "दानपारमिता"
 ---
 

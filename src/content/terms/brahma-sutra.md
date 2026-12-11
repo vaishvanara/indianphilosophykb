@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Brahma-Sūtra (ब्रह्मसूत्र)"
+title: "Brahma-sūtra (ब्रह्मसूत्र)"
 devanagari: "ब्रह्मसूत्र"
-iast: "Brahma-Sūtra"
+iast: "Brahma-sūtra"
 aliases:
   - "ब्रह्मसूत्र"
-  - "Brahma-Sutra"
+  - "Brahma-sutra"
 ---
 
 **Brahma-Sūtra** 

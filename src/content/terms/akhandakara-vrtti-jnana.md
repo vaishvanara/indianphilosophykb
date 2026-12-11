@@ -1,10 +1,10 @@
 ---
-title: "Akhaṇḍākāra-Vṛtti-Jñāna (अखण्डाकारवृत्तिज्ञान)"
+title: "Akhaṇḍākāra-vṛtti-jñāna (अखण्डाकारवृत्तिज्ञान)"
 devanagari: "अखण्डाकारवृत्तिज्ञान"
-iast: "Akhaṇḍākāra-Vṛtti-Jñāna"
+iast: "Akhaṇḍākāra-vṛtti-jñāna"
 aliases:
   - "अखण्डाकारवृत्तिज्ञान"
-  - "Akhandakara-Vrtti-Jnana"
+  - "Akhandakara-vrtti-jnana"
 lastUpdated: "10-12-26"
 ---
 

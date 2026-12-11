@@ -1,12 +1,12 @@
 ---
 lastUpdated: "11-13-26"
-title: "Suṣupta-Sthāna (सुषुप्तस्थान)"
+title: "Suṣupta-sthāna (सुषुप्तस्थान)"
 devanagari: "सुषुप्तस्थान"
-iast: "Suṣupta-Sthāna"
+iast: "Suṣupta-sthāna"
 aliases:
   - "सुषुप्तस्थान"
-  - "Susupta-Sthana"
-  - "Sushupta-Sthana"
+  - "Susupta-sthana"
+  - "Sushupta-sthana"
 ---
 
 Meaning: "the state of deep sleep; the third quarter of *Ātman* (*Prājña*) whose locus or sphere of experience is the state of deep dreamless sleep.

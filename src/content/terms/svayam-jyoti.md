@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Svayaṃ-Jyoti (स्वयं ज्योति)"
+title: "Svayaṃ-jyoti (स्वयं ज्योति)"
 devanagari: "स्वयं ज्योति"
-iast: "Svayaṃ-Jyoti"
+iast: "Svayaṃ-jyoti"
 aliases:
-  - "Svayam-Jyoti"
-  - "Swayam-Jyoti"
+  - "Svayam-jyoti"
+  - "Swayam-jyoti"
   - "स्वयं ज्योति"
 ---
 

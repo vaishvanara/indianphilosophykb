@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Catvāri Ārya-Satyāni (चत्वारि आर्यसत्यानि)"
+title: "Catvāri Ārya-satyāni (चत्वारि आर्यसत्यानि)"
 devanagari: "चत्वारि आर्यसत्यानि"
-iast: "Catvāri Ārya-Satyāni"
+iast: "Catvāri Ārya-satyāni"
 aliases:
-  - "Catvari Arya-Satyani"
-  - "Chatvari Arya-Satyani"
+  - "Catvari Arya-satyani"
+  - "Chatvari Arya-satyani"
   - "चत्वारि आर्यसत्यानि"
 ---
 

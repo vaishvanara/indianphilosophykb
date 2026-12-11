@@ -1,10 +1,10 @@
 ---
-title: "Akhaṇḍārtha-Vākya (अखण्डार्थवाक्य)"
+title: "Akhaṇḍārtha-vākya (अखण्डार्थवाक्य)"
 devanagari: "अखण्डार्थवाक्य"
-iast: "Akhaṇḍārtha-Vākya"
+iast: "Akhaṇḍārtha-vākya"
 aliases:
   - "अखण्डार्थवाक्य"
-  - "Akhandartha-Vakya"
+  - "Akhandartha-vakya"
 lastUpdated: "10-12-26"
 ---
 

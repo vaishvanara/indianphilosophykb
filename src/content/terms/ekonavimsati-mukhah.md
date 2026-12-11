@@ -1,11 +1,11 @@
 ---
 lastUpdated: "11-09-26"
-title: "Ekonaviṃśati-Mukhaḥ (एकोनविंशतिमुखः)"
+title: "Ekonaviṃśati-mukhaḥ (एकोनविंशतिमुखः)"
 devanagari: "एकोनविंशतिमुखः"
-iast: "Ekonaviṃśati-Mukhaḥ"
+iast: "Ekonaviṃśati-mukhaḥ"
 aliases:
-  - "Ekonavimsati-Mukhah"
-  - "Ekonavimshati-Mukhah"
+  - "Ekonavimsati-mukhah"
+  - "Ekonavimshati-mukhah"
   - "एकोनविंशतिमुखः"
 ---
 

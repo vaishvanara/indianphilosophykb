@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
-title: "Aśukla-Kṛṣṇā (अशुक्लाकृष्ण)"
-devanagari: "अशुक्लाकृष्ण"
-iast: "Aśukla-Kṛṣṇā"
+title: "Aśukla-kṛṣṇā (अशुक्लाकृष्णा)"
+devanagari: "अशुक्लाकृष्णा"
+iast: "Aśukla-kṛṣṇā"
 aliases:
-  - "Asukla-Krsna"
-  - "Ashukla-Krishna"
-  - "अशुक्लाकृष्ण"
+  - "Asukla-krsna"
+  - "Ashukla-krishna"
+  - "अशुक्लाकृष्णा"
 ---
 
 # Aśukla-Kṛṣṇā - अशुक्लाकृष्ण (Neither White nor Black / Transcendent Karma)

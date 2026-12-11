@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Sūkṣma-Śarīra (सूक्ष्मशरीर)"
+title: "Sūkṣma-śarīra (सूक्ष्मशरीर)"
 devanagari: "सूक्ष्मशरीर"
-iast: "Sūkṣma-Śarīra"
+iast: "Sūkṣma-śarīra"
 aliases:
-  - "Suksma-Sarira"
-  - "Sukshma-Sharira"
+  - "Suksma-sarira"
+  - "Sukshma-sharira"
   - "सूक्ष्मशरीर"
 ---
 

@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Tattva-Darśana (तत्त्वदर्शन)"
+title: "Tattva-darśana (तत्त्वदर्शन)"
 devanagari: "तत्त्वदर्शन"
-iast: "Tattva-Darśana"
+iast: "Tattva-darśana"
 aliases:
-  - "Tattva-Darsana"
-  - "Tattva-Darshana"
+  - "Tattva-darsana"
+  - "Tattva-darshana"
   - "तत्त्वदर्शन"
 ---
 

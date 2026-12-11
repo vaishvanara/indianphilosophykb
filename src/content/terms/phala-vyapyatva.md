@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Phala-Vyāpyatva (फलव्याप्यत्व)"
+title: "Phala-vyāpyatva (फलव्याप्यत्व)"
 devanagari: "फलव्याप्यत्व"
-iast: "Phala-Vyāpyatva"
+iast: "Phala-vyāpyatva"
 aliases:
-  - "Phala-Vyapyatva"
+  - "Phala-vyapyatva"
   - "फलव्याप्यत्व"
 ---
 

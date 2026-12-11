@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Saṃsarga-Abheda (संगभेदः)"
-devanagari: "संगभेदः"
-iast: "Saṃsarga-Abheda"
+title: "Saṃsarga-abheda (संसर्गाभेद)"
+devanagari: "संसर्गाभेद"
+iast: "Saṃsarga-abheda"
 aliases:
-  - "Samsarga-Abheda"
-  - "संगभेदः"
+  - "Samsarga-abheda"
+  - "संसर्गाभेद"
 ---
 
 **Saṃsarga-Abheda**

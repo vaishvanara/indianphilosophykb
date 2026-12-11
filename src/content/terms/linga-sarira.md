@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
-title: "Liṅga-Śarīra (लिङगशरीर)"
-devanagari: "लिङगशरीर"
-iast: "Liṅga-Śarīra"
+title: "Liṅga-śarīra (लिङ्गशरीर)"
+devanagari: "लिङ्गशरीर"
+iast: "Liṅga-śarīra"
 aliases:
-  - "लिङगशरीर"
-  - "Linga-Sarira"
-  - "Linga-Sharira"
+  - "लिङ्गशरीर"
+  - "Linga-sarira"
+  - "Linga-sharira"
 ---
 
 **Liṅga-Śarīra**

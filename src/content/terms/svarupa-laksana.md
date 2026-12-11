@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Svarūpa-Lakṣaṇa (स्वरूपलक्षण)"
+title: "Svarūpa-lakṣaṇa (स्वरूपलक्षण)"
 devanagari: "स्वरूपलक्षण"
-iast: "Svarūpa-Lakṣaṇa"
+iast: "Svarūpa-lakṣaṇa"
 aliases:
-  - "Svarupa-Laksana"
-  - "Swarupa-Lakshana"
+  - "Svarupa-laksana"
+  - "Swarupa-lakshana"
   - "स्वरूपलक्षण"
 ---
 

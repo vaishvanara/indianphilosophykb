@@ -1,9 +1,9 @@
 ---
-title: "Antaḥ-Kāraṇa (अन्तःकारण)"
+title: "Antaḥ-kāraṇa (अन्तःकारण)"
 devanagari: "अन्तःकारण"
-iast: "Antaḥ-Kāraṇa"
+iast: "Antaḥ-kāraṇa"
 aliases:
-  - "Antah-Karana"
+  - "Antah-karana"
   - "अन्तःकारण"
 lastUpdated: "10-12-26"
 ---

@@ -1,9 +1,9 @@
 ---
-title: "Ānanda-Bhuk (आनन्दभुक्)"
+title: "Ānanda-bhuk (आनन्दभुक्)"
 devanagari: "आनन्दभुक्"
-iast: "Ānanda-Bhuk"
+iast: "Ānanda-bhuk"
 aliases:
-  - "Ananda-Bhuk"
+  - "Ananda-bhuk"
   - "आनन्दभुक्"
 lastUpdated: "10-23-26"
 ---

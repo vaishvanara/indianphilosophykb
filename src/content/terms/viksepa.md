@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Vikṣepa (विक्षेपः)"
-devanagari: "विक्षेपः"
+title: "Vikṣepa (विक्षेप)"
+devanagari: "विक्षेप"
 iast: "Vikṣepa"
 aliases:
-  - "विक्षेपः"
+  - "विक्षेप"
   - "Viksepa"
   - "Vikshepa"
 ---

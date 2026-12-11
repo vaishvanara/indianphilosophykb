@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Prāṇamaya-Kośa (प्राणमयकोश)"
+title: "Prāṇamaya-kośa (प्राणमयकोश)"
 devanagari: "प्राणमयकोश"
-iast: "Prāṇamaya-Kośa"
+iast: "Prāṇamaya-kośa"
 aliases:
-  - "Pranamaya-Kosa"
-  - "Pranamaya-Kosha"
+  - "Pranamaya-kosa"
+  - "Pranamaya-kosha"
   - "प्राणमयकोश"
 ---
 

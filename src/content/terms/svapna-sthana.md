@@ -1,12 +1,12 @@
 ---
 lastUpdated: "11-11-26"
-title: "Svapna-Sthāna (स्वप्नस्थान)"
+title: "Svapna-sthāna (स्वप्नस्थान)"
 devanagari: "स्वप्नस्थान"
-iast: "Svapna-Sthāna"
+iast: "Svapna-sthāna"
 aliases:
   - "स्वप्नस्थान"
-  - "Svapna-Sthana"
-  - "Swapna-Sthana"
+  - "Svapna-sthana"
+  - "Swapna-sthana"
 ---
 
 Meaning: "the dream state; the dream state as the sphere of subtle internal consciousness (*Taijasa*), the second quarter (*pāda*) of *Ātman* in the *Māṇḍūkya Upaniṣad*.

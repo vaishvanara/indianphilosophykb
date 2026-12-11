@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Madhyama (मध्यमा)"
-devanagari: "मध्यमा"
+title: "Madhyama (मध्यम)"
+devanagari: "मध्यम"
 iast: "Madhyama"
 aliases:
-  - "मध्यमा"
+  - "मध्यम"
   - "Madhyama"
 ---
 

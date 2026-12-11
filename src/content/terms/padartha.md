@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Padārtha (पदार्थः)"
-devanagari: "पदार्थः"
+title: "Padārtha (पदार्थ)"
+devanagari: "पदार्थ"
 iast: "Padārtha"
 aliases:
-  - "पदार्थः"
+  - "पदार्थ"
   - "Padartha"
 ---
 

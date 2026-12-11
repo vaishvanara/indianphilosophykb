@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Bahya-Kāraṇa (बह्यकारणम्)"
-devanagari: "बह्यकारणम्"
-iast: "Bahya-Kāraṇa"
+title: "Bahya-kāraṇa (बह्यकारण)"
+devanagari: "बह्यकारण"
+iast: "Bahya-kāraṇa"
 aliases:
-  - "Bahya-Karana"
-  - "बह्यकारणम्"
+  - "Bahya-karana"
+  - "बह्यकारण"
 ---
 
 **Bahya-Kāraṇa** 

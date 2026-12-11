@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Mukhya-Antaraṇga-Sādhana (मुख्यान्तरङ्गसाधन)"
+title: "Mukhya-antaraṇga-sādhana (मुख्यान्तरङ्गसाधन)"
 devanagari: "मुख्यान्तरङ्गसाधन"
-iast: "Mukhya-Antaraṇga-Sādhana"
+iast: "Mukhya-antaraṇga-sādhana"
 aliases:
   - "मुख्यान्तरङ्गसाधन"
-  - "Mukhya-Antaranga-Sadhana"
+  - "Mukhya-antaranga-sadhana"
 ---
 
 **Mukhya-Antaraṇga-Sādhana**

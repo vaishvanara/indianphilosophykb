@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Cakṣu-Darśana (चक्षुदर्शन)"
+title: "Cakṣu-darśana (चक्षुदर्शन)"
 devanagari: "चक्षुदर्शन"
-iast: "Cakṣu-Darśana"
+iast: "Cakṣu-darśana"
 aliases:
-  - "Caksu-Darsana"
-  - "Chakhsu-Darshana"
+  - "Caksu-darsana"
+  - "Chakhsu-darshana"
   - "चक्षुदर्शन"
 ---
 

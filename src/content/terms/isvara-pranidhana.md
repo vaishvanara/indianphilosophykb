@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
-title: "Īśvara-Praṇidhāna (ईश्वरप्रणिधाना)"
-devanagari: "ईश्वरप्रणिधाना"
-iast: "Īśvara-Praṇidhāna"
+title: "Īśvara-praṇidhāna (ईश्वरप्रणिधान)"
+devanagari: "ईश्वरप्रणिधान"
+iast: "Īśvara-praṇidhāna"
 aliases:
-  - "Isvara-Pranidhana"
-  - "Ishvara-Pranidhana"
-  - "ईश्वरप्रणिधाना"
+  - "Isvara-pranidhana"
+  - "Ishvara-pranidhana"
+  - "ईश्वरप्रणिधान"
 ---
 
 **Īśvara-Praṇidhāna**

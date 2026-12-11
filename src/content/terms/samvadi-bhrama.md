@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Saṃvādi-Bhrama (संवादिभ्रम)"
+title: "Saṃvādi-bhrama (संवादिभ्रम)"
 devanagari: "संवादिभ्रम"
-iast: "Saṃvādi-Bhrama"
+iast: "Saṃvādi-bhrama"
 aliases:
   - "संवादिभ्रम"
-  - "Samvadi-Bhrama"
+  - "Samvadi-bhrama"
 ---
 
 **Saṃvādi-Bhrama**

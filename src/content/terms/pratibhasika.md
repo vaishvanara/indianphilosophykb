@@ -1,10 +1,10 @@
 ---
 lastUpdated: "10-12-26"
-title: "Prātibhāsika (प्रतिभासिक)"
-devanagari: "प्रतिभासिक"
+title: "Prātibhāsika (प्रातिभासिक)"
+devanagari: "प्रातिभासिक"
 iast: "Prātibhāsika"
 aliases:
-  - "प्रतिभासिक"
+  - "प्रातिभासिक"
   - "Pratibhasika"
   - "Pratibhashika"
 ---

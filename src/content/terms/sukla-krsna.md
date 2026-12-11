@@ -1,12 +1,12 @@
 ---
 lastUpdated: "10-12-26"
-title: "Śukla-Kṛṣṇā (शुक्लकृष्ण)"
-devanagari: "शुक्लकृष्ण"
-iast: "Śukla-Kṛṣṇā"
+title: "Śukla-kṛṣṇā (शुक्लकृष्णा)"
+devanagari: "शुक्लकृष्णा"
+iast: "Śukla-kṛṣṇā"
 aliases:
-  - "शुक्लकृष्ण"
-  - "Sukla-Krsna"
-  - "Shukla-Krishna"
+  - "शुक्लकृष्णा"
+  - "Sukla-krsna"
+  - "Shukla-krishna"
 ---
 
 # Śukla-Kṛṣṇā - शुक्लकृष्ण (White-Black / Mixed Karma)

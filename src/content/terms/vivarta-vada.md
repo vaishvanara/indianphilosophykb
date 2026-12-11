@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Vivarta-Vāda (विवर्तवाद)"
+title: "Vivarta-vāda (विवर्तवाद)"
 devanagari: "विवर्तवाद"
-iast: "Vivarta-Vāda"
+iast: "Vivarta-vāda"
 aliases:
   - "विवर्तवाद"
-  - "Vivarta-Vada"
+  - "Vivarta-vada"
 ---
 
 **Vivarta-Vāda**

@@ -1,12 +1,12 @@
 ---
 lastUpdated: "11-09-26"
 title: "Caturthaḥ (चतुर्थः)"
-devanagari: "चतुर्थ"
+devanagari: "चतुर्थः"
 iast: "Caturthaḥ"
 aliases:
   - "Caturthah"
   - "Chaturthah"
-  - "चतुर्थ"
+  - "चतुर्थः"
 ---
 
 Meaning: "the fourth"; the non-dual Absolute Consciousness (*Turīya*) beyond and underlying the three empirical states.

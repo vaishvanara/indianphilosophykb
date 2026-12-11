@@ -1,10 +1,10 @@
 ---
 lastUpdated: "11-13-26"
-title: "Pravivikta-Bhuk (प्रविविक्तभुक्)"
+title: "Pravivikta-bhuk (प्रविविक्तभुक्)"
 devanagari: "प्रविविक्तभुक्"
-iast: "Pravivikta-Bhuk"
+iast: "Pravivikta-bhuk"
 aliases:
-  - "Pravivikta-Bhuk"
+  - "Pravivikta-bhuk"
   - "प्रविविक्तभुक्"
 ---
 

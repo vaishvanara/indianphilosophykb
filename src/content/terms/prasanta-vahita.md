@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Praśānta-Vāhitā (प्रशान्तवाहिता)"
+title: "Praśānta-vāhitā (प्रशान्तवाहिता)"
 devanagari: "प्रशान्तवाहिता"
-iast: "Praśānta-Vāhitā"
+iast: "Praśānta-vāhitā"
 aliases:
-  - "Prasanta-Vahita"
-  - "Prashanta-Vahita"
+  - "Prasanta-vahita"
+  - "Prashanta-vahita"
   - "प्रशान्तवाहिता"
 ---
 

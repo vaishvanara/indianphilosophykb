@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Ṣaṭ-Sampat (षट्सम्पत्)"
+title: "Ṣaṭ-sampat (षट्सम्पत्)"
 devanagari: "षट्सम्पत्"
-iast: "Ṣaṭ-Sampat"
+iast: "Ṣaṭ-sampat"
 aliases:
-  - "Sat-Sampat"
-  - "Shat-Sampat"
+  - "Sat-sampat"
+  - "Shat-sampat"
   - "वशीकार"
 ---
 

@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Brahma-Bhāva (ब्रह्मभाव)"
+title: "Brahma-bhāva (ब्रह्मभाव)"
 devanagari: "ब्रह्मभाव"
-iast: "Brahma-Bhāva"
+iast: "Brahma-bhāva"
 aliases:
   - "ब्रह्मभाव"
-  - "Brahma-Bhava"
+  - "Brahma-bhava"
 ---
 
 **Brahma-Bhāva** 

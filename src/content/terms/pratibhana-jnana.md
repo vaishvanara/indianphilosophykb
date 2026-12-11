@@ -1,11 +1,11 @@
 ---
 lastUpdated: "10-12-26"
-title: "Pratibhāna-Jñāna (प्रतिभानज्ञन)"
-devanagari: "प्रतिभानज्ञन"
-iast: "Pratibhāna-Jñāna"
+title: "Pratibhāna-jñāna (प्रतिभानज्ञान)"
+devanagari: "प्रतिभानज्ञान"
+iast: "Pratibhāna-jñāna"
 aliases:
-  - "प्रतिभानज्ञन"
-  - "Pratibhana-Jnana"
+  - "प्रतिभानज्ञान"
+  - "Pratibhana-jnana"
 ---
 
 **Pratibhāna-Jñāna**
