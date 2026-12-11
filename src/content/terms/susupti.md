@@ -109,10 +109,10 @@ In his commentary on the *Bṛhadāraṇyaka Upaniṣad* (IV.3.19–22), the ear
 
 ## Related terms
 
-- [Ekī-Bhūtaḥ - एकीभूत](eki-bhutah.md)
+- [Ekī-bhūtaḥ - एकीभूतः](eki-bhutah.md)
 - [Jāgrat (जाग्रत्)](jagrat.md)
 - [Prajñā - प्रज्ञा](prajna.md)
-- [Prajñāna-Ghana - प्रज्ञानघन](prajnana-ghana.md)
+- [Prajñāna-ghana - प्रज्ञानघन](prajnana-ghana.md)
 - [Svapna - स्वप्न](svapna.md)
 - [Turīya (तुरीय)](turiya.md)
 

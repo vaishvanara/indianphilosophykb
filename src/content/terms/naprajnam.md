@@ -66,10 +66,10 @@ Having systematically negated all empirical and causal modes of awareness, namel
 ## Related terms
 
 - [Advaita (अद्वैत)](advaita.md)
-- [Antaḥ-Prajñaḥ - अन्तःप्रज्ञः](antah-prajnah.md)
-- [Bahiṣ-Prajñaḥ - बहिष्प्रज्ञः](bahis-prajnah.md)
+- [Antaḥ-prajñaḥ - अन्तःप्रज्ञः](antah-prajnah.md)
+- [Bahiṣ-prajñaḥ - बहिष्प्रज्ञः](bahis-prajnah.md)
 - [Prājña (प्राज्ञ)](prajna.md)
-- [Prajñāna-Ghana - प्रज्ञानघन](prajnana-ghana.md)
+- [Prajñāna-ghana - प्रज्ञानघन](prajnana-ghana.md)
 - [Turīya (तुरीय)](turiya.md)
 
 ---

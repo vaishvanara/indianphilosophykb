@@ -74,9 +74,9 @@ Gauḍapāda, in his *Kārikā* on the *Āgama Prakaraṇa*, focuses on establis
 ## Related terms
 
 - Aṅga (अङ्ग)
-- [Bahiṣ-Prajñaḥ - बहिष्प्रज्ञः](bahis-prajnah.md)
-- [Ekonaviṃśati-Mukhaḥ - एकोनविंशतिमुखः](ekonavimsati-mukhah.md)
-- [Jāgarita-Sthāna (जागरितास्थान)](jagarita-sthana.md)
+- [Bahiṣ-prajñaḥ - बहिष्प्रज्ञः](bahis-prajnah.md)
+- [Ekonaviṃśati-mukhaḥ - एकोनविंशतिमुखः](ekonavimsati-mukhah.md)
+- [Jāgarita-sthāna (जागरितास्थान)](jagarita-sthana.md)
 - [Pāda - पाद](pada.md)
 - [Vaiśvānara (वैश्वानर)](vaisvanara.md)
 - [Virāt (विरात्)](virat.md)

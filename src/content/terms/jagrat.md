@@ -71,9 +71,9 @@ Scholars note a shift between the core Upanishadic text, which uses *Vaiśvānar
 ## Related terms
 
 - [Advaita (अद्वैत)](advaita.md)
-- [Avasthā-Traya-Vicāra (अवस्थात्रयविचार)](avastha-traya-vicara.md)
-- [Bahiṣ-Prajñaḥ (बहिष्प्रज्ञः)](bahis-prajnah.md)
-- [Ekonaviṃśati-Mukhaḥ (एकोनविंशतिमुखः)](ekonavimsati-mukhah.md )
+- [Avasthā-traya-vicāra (अवस्थात्रयविचार)](avastha-traya-vicara.md)
+- [Bahiṣ-prajñaḥ (बहिष्प्रज्ञः)](bahis-prajnah.md)
+- [Ekonaviṃśati-mukhaḥ (एकोनविंशतिमुखः)](ekonavimsati-mukhah.md )
 - [Prājña (प्राज्ञ)](prajna.md)
 - [Saptāṅga (सप्ताङ्ग)](saptanga.md)
 - [Suṣupti (सुषुप्ति)](susupti.md)

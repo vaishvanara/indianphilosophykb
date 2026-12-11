@@ -81,7 +81,7 @@ In earlier Vedic ritual contexts (such as the *Chāndogya* and *Taittirīya* Upa
 - [Makāra (मकार)](makara.md)
 - [Mātrā (मात्रा)](matra.md)
 - [Pāda (पाद)](pada.md)
-- [Prajñā (प्राज्ञ)](prajna.md)
+- [Prajñā (प्रज्ञा)](prajna.md)
 - [Prapañcopaśamaṃ - प्रपञ्चोपशमं](prapancopasamam.md)
 - [Taijasa (तैजस)](taijasa.md)
 - [Turīya (तुरीय)](turiya.md)

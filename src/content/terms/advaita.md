@@ -74,10 +74,10 @@ Ultimate Reality is characterized as Pure Consciousness (*cit*) possessing inher
 
 - Abheda (अभेद)
 - Abheda-śruti (अभेदश्रुति)
-- [Adhiṣṭāna (अधिष्टान))](adhistana.md)
+- [Adhiṣṭāna (अधिष्ठान))](adhistana.md)
 - [Adhyāsa (अध्यास)](adhyasa.md)
 - [Ajātivāda (अजातिवाद)](ajativada.md)
-- [Anirvacanīya-Khyāti (अनिर्वाचनीयख्याति)](anirvacaniya-khyati.md)
+- [Anirvacanīya-khyāti (अनिर्वाचनीयख्याति)](anirvacaniya-khyati.md)
 - [Ātman (आत्मन्)](atman.md)
 - [Avidyā (अविद्या)](avidya.md)
 - [Brahman (ब्रह्मन्)](brahman.md)
@@ -86,8 +86,8 @@ Ultimate Reality is characterized as Pure Consciousness (*cit*) possessing inher
 - [Māyā (माया)](maya.md)
 - Nirguṇa Brahman (निर्गुण ब्रह्मन्)
 - [Saccidānanda (सच्चिदानन्द)](saccidananda.md)
-- [Turīya (तूरीय)](turiya.md)
-- [Vivarta-Vāda (विवर्तवाद)](vivarta-vada.md)
+- [Turīya (तुरीय)](turiya.md)
+- [Vivarta-vāda (विवर्तवाद)](vivarta-vada.md)
 
 ---
 

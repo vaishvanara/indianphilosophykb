@@ -90,10 +90,10 @@ While Advaita admits that dreams can be prophetic (*sūcaka*) of future events w
 
 ## Related terms
 
-- [Antaḥ-Prajñaḥ - अन्तःप्रज्ञः](antah-prajnah.md)
+- [Antaḥ-prajñaḥ - अन्तःप्रज्ञः](antah-prajnah.md)
 - [Jāgrat (जाग्रत्)](jagrat.md)
 - [Prajñā - प्रज्ञा](prajna.md)
-- [Prātibhāsika (प्रतिभासिक)](pratibhasika.md)
+- [Prātibhāsika (प्रातिभासिक)](pratibhasika.md)
 - [Suṣupti - सुषुप्ति](susupti.md)
 - [Taijasa (तैजस)](taijasa.md)
 - [Turīya (तुरीय)](turiya.md)

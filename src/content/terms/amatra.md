@@ -76,7 +76,7 @@ In the *Rāma Gītā* and other Advaitic texts, *amātrā* is similarly characte
 - [Makāra (मकार)](makara.md)
 - [Mātrā (मात्रा)](matra.md)
 - [Praṇava (प्रणव)](omkara.md)
-- [Turīya (तूरीय)](turiya.md)
+- [Turīya (तुरीय)](turiya.md)
 - [Ukāra (उकार)](ukara.md)
 - [Vaiśvānara (वैश्वानर)](vaisvanara.md)
 

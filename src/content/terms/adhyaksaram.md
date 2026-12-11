@@ -64,10 +64,10 @@ A central interpretive discussion in Advaita scholarship concerns whether medita
 - [Akṣara (अक्षर)](aksara.md)
 - Ālambana (आलम्बन)
 - [Amātra (अमात्र)](amatra.md)
-- [Oṁkāra (ओङ्कार)](omkara.md)
+- [Oṁkāra (ओंकार)](omkara.md)
 - [Pāda (पाद)](pada.md)
 - [Mātrā (मात्रा)](matra.md)
-- [Turīya (तूरीय)](turiya.md)
+- [Turīya (तुरीय)](turiya.md)
 
 ---
 

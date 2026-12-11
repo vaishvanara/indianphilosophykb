@@ -87,11 +87,11 @@ Within Indian philosophy and Vedantic hermeneutics, several key points of interp
 
 - [Ānandamaya (आनन्दमय)](anandamaya.md)
 - Avyākṛta (अव्याकृत)
-- [Kāraṇa-Śarīra (कारणशरीर)](karana-sarira.md)
-- [Prajñāna-Ghana - प्रज्ञानघन](prajnana-ghana.md)
+- [Kāraṇa-śarīra (कारणशरीर)](karana-sarira.md)
+- [Prajñāna-ghana - प्रज्ञानघन](prajnana-ghana.md)
 - [Suṣupti (सुषुप्ति)](susupti.md)
 - [Taijasa (तैजस)](taijasa.md)
-- [Turīya (तूरीय)](turiya.md)
+- [Turīya (तुरीय)](turiya.md)
 - [Vaiśvānara (वैश्वानर)](vaisvanara.md)
 - [Vijñāna (विज्ञान)](vijnana.md)
 

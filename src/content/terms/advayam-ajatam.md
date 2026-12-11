@@ -117,14 +117,14 @@ Rival Vedantic traditions (such as Rāmānuja's Viśiṣṭādvaita and Madhva's
 
 - [Adhyāropāpavāda (अध्यारोपापवाद)](adhyaropapavada.md)
 - [Advaita (अद्वैत)](advaita.md)
-- [Ajāti (अजाति](ajati.md)]
-- [Ajātivāda (अजातवाद)](ajativada.md)
+- [Ajāti (अजाति](ajati.md)
+- [Ajātivāda (अजातिवाद)](ajativada.md)
 - Alātacakra (अलातचक्र)
 - Asparśa-yoga (अस्पर्शयोग)
 - [Māyā (माया)](maya.md)
 - Nirguṇa Brahman (निर्गुण ब्रह्मन्)
 - [Paramārtha (परमार्थ)](paramartha.md)
-- [Turīya (तूरीय)](turiya.md)
+- [Turīya (तुरीय)](turiya.md)
 - [Vivarta-vāda (विवर्तवाद)](vivarta-vada.md)
 - [Vyāvahārika (व्यावहारिक)](vyavaharika.md)
 

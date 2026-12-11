@@ -105,7 +105,7 @@ Dualistic (*dvaita*) and qualified non-dualistic (*viśiṣṭādvaita*) schools
 - [Māyā (माया)](maya.md)
 - [Tat Tvam Asi (तत्त्वमसि)](tat-tvam-asi.md)
 - Upāya (उपाय)
-- [Vivarta-Vāda (विवर्तवाद)](vivarta-vada.md)
+- [Vivarta-vāda (विवर्तवाद)](vivarta-vada.md)
 
 ---
 

@@ -106,10 +106,10 @@ Significant philosophical disputes exist both between Vedantic schools and withi
 - [Jīva (जीव)](jiva.md)
 - [Māyā (माया)](maya.md)
 - Nirguṇa Brahman (निर्गुणब्रह्मन्)
-- [Saccidānanda (सच्चिदानन्दः)](saccidananda.md)
+- [Saccidānanda (सच्चिदानन्द)](saccidananda.md)
 - Saguṇa Brahman (सगुणब्रह्मन्)
 - [Turīya (तुरीय)](turiya.md)
-- [Vivarta-Vāda (विवर्तवाद)](vivarta-vada.md)
+- [Vivarta-vāda (विवर्तवाद)](vivarta-vada.md)
 
 ---
 

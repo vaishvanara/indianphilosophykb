@@ -77,9 +77,9 @@ In the Advaita Vedānta tradition of Śaṅkara and Gauḍapāda, *na prajñaṃ
 ## Related terms
 
 - [Advaita (अद्वैत)](advaita.md)
-- [Antaḥ-Prajñaḥ - अन्तःप्रज्ञः](antah-prajnah.md)
-- [Bahiṣ-Prajñaḥ - बहिष्प्रज्ञः](bahis-prajnah.md)
-- [Prajñāna-Ghana - प्रज्ञानघन](prajnana-ghana.md)
+- [Antaḥ-prajñaḥ - अन्तःप्रज्ञः](antah-prajnah.md)
+- [Bahiṣ-prajñaḥ - बहिष्प्रज्ञः](bahis-prajnah.md)
+- [Prajñāna-ghana - प्रज्ञानघन](prajnana-ghana.md)
 - [Prājña (प्राज्ञ)](prajna.md)
 - [Turīya (तुरीय)](turiya.md)
 

@@ -89,8 +89,8 @@ Commentators compare *prajñāna-ghana* with the *Bṛhadāraṇyaka Upaniṣad*
 ## Related terms
 
 - [Ānandamaya (आनन्दमय)](anandamaya.md)
-- [Ceto-Mukhaḥ - चेतोमुखः](ceto-mukhah.md)
-- [Ekī-Bhūtaḥ - एकीभूत](eki-bhutah.md)
+- [Ceto-mukhaḥ - चेतोमुखः](ceto-mukhah.md)
+- [Ekī-bhūtaḥ - एकीभूतः](eki-bhutah.md)
 - [Prājña (प्राज्ञ)](prajna.md)
 - [Suṣupti (सुषुप्ति)](susupti.md)
 - [Taijasa (तैजस)](taijasa.md)

@@ -138,7 +138,7 @@ Commenting on this *sūtra*, Vātsyāyana’s *Nyāyasūtrabhāṣya* and Uddyot
 
 ## Related terms
 
-- [Jñāna-Santatiṃ - ज्ञानसन्ततिं](jnana-santatim.md)
+- [Jñāna-santatiṃ - ज्ञानसन्ततिं](jnana-santatim.md)
 - [Mātrā - मात्रा](matra.md)
 - Samadarśana (समदर्शन)
 - Samatva (समत्व)

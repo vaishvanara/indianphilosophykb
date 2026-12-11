@@ -117,12 +117,12 @@ Modern scholars of Advaita Vedānta (such as Paul Hacker, Sengaku Mayeda, and Ka
 - [Brahman (ब्रह्मन्)](brahman.md)
 - [Cit (चित्)](cit.md)
 - Duḥkha-nivṛtti (दुःखनिवृत्ति)
-- [Pañca-Kośa-Viveka (पंचकोशविवेक)](panca-kosa-viveka.md)
+- [Pañca-kośa-viveka (पञ्चकोशविवेक)](panca-kosa-viveka.md)
 - Paramānanda (परमानन्द)
 - [Sat (सत्)](sat.md)
 - [Saccidānanda (सच्चिदानन्द)](saccidananda.md)
 - Svarūpānanda (स्वरूपानन्द)
-- [Turīya (तूरीय)](turiya.md)
+- [Turīya (तुरीय)](turiya.md)
 - Viṣayānanda (विषयानन्द)
 
 ---

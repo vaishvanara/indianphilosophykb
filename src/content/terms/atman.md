@@ -139,7 +139,7 @@ While Advaita Vedānta asserts the absolute identity (*abheda*) of *Ātman* and 
 - [Advaita (अद्वैत)](advaita.md)
 - [Ajātivāda (अजातिवाद)](ajativada.md)
 - Anātman (अनात्मन्)
-- [Antaḥ-Kāraṇa (अन्तःकारण)](antah-karana.md)
+- [Antaḥ-kāraṇa (अन्तःकारण)](antah-karana.md)
 - Aparokṣānubhūti (अपरोक्षानुभूति)
 - [Avidyā (अविद्या)](avidya.md)
 - [Brahman (ब्रह्मन्)](brahman.md)
@@ -147,10 +147,10 @@ While Advaita Vedānta asserts the absolute identity (*abheda*) of *Ātman* and 
 - Kūṭastha (कूटस्थ)
 - [Māyā (माया)](maya.md)
 - Nirguṇa Brahman (निर्गुण ब्रह्मन्)
-- [Pañca-Kośa-Viveka (पंचकोशविवेक)](panca-kosa-viveka.md)
+- [Pañca-kośa-viveka (पञ्चकोशविवेक)](panca-kosa-viveka.md)
 - [Pratyagātman (प्रत्यगात्मन्)](pratyagatman.md)
 - [Sākṣin (साक्षिन्)](saksin.md)
-- [Turīya (तूरीय)](turiya.md)
+- [Turīya (तुरीय)](turiya.md)
 - Upādhi (उपाधि)
 
 ---

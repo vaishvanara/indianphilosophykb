@@ -71,8 +71,8 @@ In the *Āgama Prakaraṇa* of his *Kārikā* (1.11), Gauḍapāda highlights th
 ## Related terms
 
 - [Advaita (अद्वैत)](advaita.md)
-- [Bahiṣ-Prajñaḥ - बहिष्प्रज्ञः](bahis-prajnah.md)
-- [Prajñāna-Ghana - प्रज्ञानघन](prajnana-ghana.md)
+- [Bahiṣ-prajñaḥ - बहिष्प्रज्ञः](bahis-prajnah.md)
+- [Prajñāna-ghana - प्रज्ञानघन](prajnana-ghana.md)
 - [Prājña (प्राज्ञ)](prajna.md)
 - [Taijasa (तैजस)](taijasa.md)
 - [Turīya (तुरीय)](turiya.md)

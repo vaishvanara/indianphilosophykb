@@ -93,8 +93,8 @@ Exegetes address the paradox that while *jāgarita-sthāna* represents an ignora
 
 - [Advaita (अद्वैत)](advaita.md)
 - [Annamaya-kośa (अन्नमयकोश)](annamaya-kosa.md)
-- [Bahiṣ-Prajñaḥ (बहिष्प्रज्ञः)](bahis-prajnah.md)
-- [Ekonaviṃśati-Mukhaḥ (एकोनविंशतिमुखः)](ekonavimsati-mukhah.md )
+- [Bahiṣ-prajñaḥ (बहिष्प्रज्ञः)](bahis-prajnah.md)
+- [Ekonaviṃśati-mukhaḥ (एकोनविंशतिमुखः)](ekonavimsati-mukhah.md )
 - [Pāda (पाद)](pada.md)
 - [Prājña (प्राज्ञ)](prajna.md)
 - [Saptāṅga (सप्ताङ्ग)](saptanga.md)

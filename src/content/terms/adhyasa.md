@@ -72,7 +72,7 @@ Doctrinally, *adhyāsa* serves as the indispensable prerequisite (*adhikāra*) f
 
 - [Adhiṣṭhāna (अधिष्ठान)](adhistana.md)
 - [Adhyāropāpavāda (अध्यारोपापवाद)](adhyaropapavada.md)
-- [Anirvacanīya-Khyāti (अनिर्वाचनीयख्याति)](anirvacaniya-khyati.md)
+- [Anirvacanīya-khyāti (अनिर्वाचनीयख्याति)](anirvacaniya-khyati.md)
 - Apavāda (अपवाद)
 - Āvaraṇa-śakti (आवरणशक्ति)
 - [Avidyā (अविद्या)](avidya.md)
@@ -80,7 +80,7 @@ Doctrinally, *adhyāsa* serves as the indispensable prerequisite (*adhikāra*) f
 - [Mithyā (मिथ्या)](mithya.md)
 - Upādhi (उपाधि)
 - Vikṣepa-śakti (विक्षेपशक्ति)
-- [Vivarta-Vāda (विवर्तवाद)](vivarta-vada.md)
+- [Vivarta-vāda (विवर्तवाद)](vivarta-vada.md)
 
 ---
 

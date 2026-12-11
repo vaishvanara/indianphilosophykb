@@ -69,9 +69,9 @@ Scholarship has debated Gauḍapāda's use of vocabulary shared with Mahāyāna 
 
 - [Advaita (अद्वैत)](advaita.md)
 - [Amātra (अमात्र)](amatra.md)
-- [Avasthā-Traya-Vicāra (अवस्थात्रयविचार)](avastha-traya-vicara.md)
+- [Avasthā-traya-vicāra (अवस्थात्रयविचार)](avastha-traya-vicara.md)
 - [Caturthaḥ - चतुर्थः](caturthah.md)
-- [Ekātma-Pratyaya-Sāraṃ - एकात्मप्रत्ययसारं](ekatma-pratyaya-saram.md)
+- [Ekātma-pratyaya-sāraṃ - एकात्मप्रत्ययसारं](ekatma-pratyaya-saram.md)
 - [Pāda (पाद)](pada.md)
 - [Prājña (प्राज्ञ)](prajna.md)
 - [Prapañcopaśamaṃ - प्रपञ्चोपशमं](prapancopasamam.md)

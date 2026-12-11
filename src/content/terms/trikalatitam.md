@@ -102,7 +102,7 @@ Alternative traditions (including commentators within the Dvaita and Viśiṣṭ
 - [Prajñā - प्रज्ञा](prajna.md)
 - [Taijasa (तैजस)](taijasa.md)
 - [Trikāla (त्रिकाल)](trikala.md)
-- [Turīya (तूरीय)](turiya.md)
+- [Turīya (तुरीय)](turiya.md)
 - Viśva (विश्व)
 
 ---

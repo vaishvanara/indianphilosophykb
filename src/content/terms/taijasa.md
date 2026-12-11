@@ -72,15 +72,15 @@ Commentators debate whether dream perception by *Taijasa* is merely memory recal
 
 ## Related terms
 
-- [Antaḥ-Kāraṇa (अन्तःकारण)](antah-karana.md)
-- [Antaḥ-Prajñaḥ - अन्तःप्रज्ञः](antah-prajnah.md)
+- [Antaḥ-kāraṇa (अन्तःकारण)](antah-karana.md)
+- [Antaḥ-prajñaḥ - अन्तःप्रज्ञः](antah-prajnah.md)
 - [Hiraṇyagarbha (हिरण्यगर्भ)](hiranyagarbha.md)
 - [Nidrā (निद्रा)](nidra.md)
 - [Prajñā - प्रज्ञा](prajna.md)
-- [Pravivikta-Bhuk - प्रविविक्तभुक्](pravivikta-bhuk.md)
-- [Sūkṣma-Śarīra (सूक्ष्मशरीर)](suksma-sarira.md)
+- [Pravivikta-bhuk - प्रविविक्तभुक्](pravivikta-bhuk.md)
+- [Sūkṣma-śarīra (सूक्ष्मशरीर)](suksma-sarira.md)
 - [Svapna - स्वप्न](svapna.md)
-- [Svapna-Sthāna - स्वप्नस्थान](svapna-sthana.md)
+- [Svapna-sthāna - स्वप्नस्थान](svapna-sthana.md)
 - [Tejas (तेजस्)](tejas.md)
 - [Turīya (तुरीय)](turiya.md)
 - [Vāsanā (वासना)](vasana.md)

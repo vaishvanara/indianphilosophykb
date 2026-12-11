@@ -81,11 +81,11 @@ The interpretation of *Vaiśvānara* has been a focal point of doctrinal and exe
 ## Related terms
 
 - [Akāra (अकार)](akara.md)
-- [Antaḥ-Kāraṇa (अन्तःकारण)](antah-karana.md) 
-- [Bahiṣ-Prajñaḥ - बहिष्प्रज्ञः](bahis-prajnah.md) 
-- [Ekonaviṃśati-Mukhaḥ - एकोनविंशतिमुखः](ekonavimsati-mukhah.md)
-- [Jāgarita-Sthāna - जागरितास्थान](jagarita-sthana.md)
-- [Saptāṅga - सप्ताङग](saptanga.md)
+- [Antaḥ-kāraṇa (अन्तःकारण)](antah-karana.md) 
+- [Bahiṣ-prajñaḥ - बहिष्प्रज्ञः](bahis-prajnah.md) 
+- [Ekonaviṃśati-mukhaḥ - एकोनविंशतिमुखः](ekonavimsati-mukhah.md)
+- [Jāgarita-sthāna - जागरितास्थान](jagarita-sthana.md)
+- [Saptāṅga - सप्ताङ्ग](saptanga.md)
 - [Taijasa (तैजस)](taijasa.md)
 - [Turīya (तुरीय)](turiya.md)
 - [Virāt (विरात्)](virat.md)

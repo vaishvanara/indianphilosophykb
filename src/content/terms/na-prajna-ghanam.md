@@ -79,11 +79,11 @@ Commentators highlight the pedagogical structure of the *Upaniṣad*: verse 5 su
 
 - [Advaita (अद्वैत)](advaita.md)
 - [Amātra (अमात्र)](amatra.md)
-- [Antaḥ-Prajñaḥ - अन्तःप्रज्ञः](antah-prajnah.md)
-- [Bahiṣ-Prajñaḥ - बहिष्प्रज्ञः](bahis-prajnah.md)
+- [Antaḥ-prajñaḥ - अन्तःप्रज्ञः](antah-prajnah.md)
+- [Bahiṣ-prajñaḥ - बहिष्प्रज्ञः](bahis-prajnah.md)
 - [Prājña (प्राज्ञ)](prajna.md)
 - [Suṣupti (सुषुप्ति)](susupti.md)
-- [Turīya (तूरीय)](turiya.md)
+- [Turīya (तुरीय)](turiya.md)
 
 ---
 

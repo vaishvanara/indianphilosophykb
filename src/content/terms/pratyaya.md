@@ -135,13 +135,13 @@ In Mahāyāna scriptures, particularly the *Laṅkāvatāra Sūtra* (translated 
 - [Avidyā (अविद्या)](avidya.md)
 - [Ātman (आत्मन्)](atman.md)
 - [Buddhi (बुद्धि)](buddhi.md)
-- [Ekātma-Pratyaya-Sāraṃ - एकात्मप्रत्ययसारं](ekatma-pratyaya-saram.md)
+- [Ekātma-pratyaya-sāraṃ - एकात्मप्रत्ययसारं](ekatma-pratyaya-saram.md)
 - [Jñāna (ज्ञान)](jnana.md)
 - [Pramāṇa (प्रमाण)](pramana.md)
 - [Pratyagātman (प्रत्यगात्मन्)](pratyagatman.md)
 - [Pratyakṣa (प्रत्यक्ष)](pratyaksa.md)
-- [Turīya (तूरीय)](turiya.md)
-- [Vṛtti (वृत्तिः)](vrtti.md)
+- [Turīya (तुरीय)](turiya.md)
+- [Vṛtti (वृत्ति)](vrtti.md)
 
 ---
 

@@ -73,7 +73,7 @@ In Vedantic exegesis, the interpretation of *bhaviṣyat* and its place within t
 - Avyākṛta (अव्याकृत)
 - [Bhavat (भवत्)](bhavat.md)
 - [Bhūta (भूत)](bhuta.md)
-- [Omkāra (ओङ्कार)](omkara.md)
+- [Omkāra (ओंकार)](omkara.md)
 - [Trikāla (त्रिकाल)](trikala.md)
 - [Trikālātītaṃ (त्रिकालातीतं)](trikalatitam.md)
 - [Turīya (तुरीय)](turiya.md)

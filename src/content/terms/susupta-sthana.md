@@ -84,13 +84,13 @@ Modern scholarship has noted historical debates regarding the relationship betwe
 ## Related terms
 
 - [Ānandamaya (आनन्दमय)](anandamaya.md)
-- [Ceto-Mukhaḥ - चेतोमुखः](ceto-mukhah.md)
-- [Ekī-Bhūtaḥ - एकीभूत](eki-bhutah.md)
-- [Jāgarita-Sthāna (जागरितास्थान)](jagarita-sthana.md)
+- [Ceto-mukhaḥ - चेतोमुखः](ceto-mukhah.md)
+- [Ekī-bhūtaḥ - एकीभूतः](eki-bhutah.md)
+- [Jāgarita-sthāna (जागरितास्थान)](jagarita-sthana.md)
 - [Pāda - पाद](pada.md)
-- [Prajñāna-Ghana - प्रज्ञानघन](prajnana-ghana.md)
+- [Prajñāna-ghana - प्रज्ञानघन](prajnana-ghana.md)
 - [Prajñā - प्रज्ञा](prajna.md)
-- [Svapna-Sthāna - स्वप्नस्थान](svapna-sthana.md)
+- [Svapna-sthāna - स्वप्नस्थान](svapna-sthana.md)
 - [Turīya (तुरीय)](turiya.md)
 - [Vaiśvānara (वैश्वानर)](vaisvanara.md)
 

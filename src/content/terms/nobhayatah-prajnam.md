@@ -76,14 +76,14 @@ Advaita Vedānta scholars emphasize the pedagogical necessity of including *nobh
 
 - [Advaita (अद्वैत)](advaita.md)
 - [Amātra (अमात्र)](amatra.md)
-- [Antaḥ-Prajñaḥ - अन्तःप्रज्ञः](antah-prajnah.md)
-- [Bahiṣ-Prajñaḥ - बहिष्प्रज्ञः](bahis-prajnah.md)
-- [Jāgarita-Sthāna - जागरितास्थान](jagarita-sthana.md)
+- [Antaḥ-prajñaḥ - अन्तःप्रज्ञः](antah-prajnah.md)
+- [Bahiṣ-prajñaḥ - बहिष्प्रज्ञः](bahis-prajnah.md)
+- [Jāgarita-sthāna - जागरितास्थान](jagarita-sthana.md)
 - [Prājña (प्राज्ञ)](prajna.md)
-- [Prajñāna-Ghana - प्रज्ञानघन](prajnana-ghana.md)
-- [Svapna-Sthāna - स्वप्नस्थान](svapna-sthana.md)
+- [Prajñāna-ghana - प्रज्ञानघन](prajnana-ghana.md)
+- [Svapna-sthāna - स्वप्नस्थान](svapna-sthana.md)
 - [Taijasa (तैजस)](taijasa.md)
-- [Turīya (तूरीय)](turiya.md)
+- [Turīya (तुरीय)](turiya.md)
 - Viśva (विश्व)
 
 ---

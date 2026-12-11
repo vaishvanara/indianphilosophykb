@@ -68,7 +68,7 @@ In *Brahmasūtra* (3.3.33), Advaita Vedānta establishes that all negative descr
 - Nirguṇa Brahman (निर्गुण ब्रह्मन्)
 - Parā vidyā (परा विद्या)
 - [Praṇava (प्रणव)](omkara.md)
-- [Turīya (तूरीय)](turiya.md)
+- [Turīya (तुरीय)](turiya.md)
 
 ---
 

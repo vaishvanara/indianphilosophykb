@@ -95,7 +95,7 @@ The text identifies the senses (*indriyas*), the mind (*manas*), and the intelle
 - [Mithyā (मिथ्या)](mithya.md)
 - Nirguṇa Brahman (निर्गुण ब्रह्मन्)
 - Rajjusarpa-nyāya (रज्जुसर्पन्याय)
-- [Vivarta-Vāda (विवर्तवाद)](vivarta-vada.md)
+- [Vivarta-vāda (विवर्तवाद)](vivarta-vada.md)
 
 ---
 

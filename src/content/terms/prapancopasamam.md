@@ -102,12 +102,12 @@ The surrounding text systematically negates all empirical attributes: *Turīya* 
 - Adhiṣṭhāna (अधिष्ठान)
 - [Advaita (अद्वैत)](advaita.md)
 - [Avyavahāryam - अव्यवहार्यम्](avyavaharyam.md)
-- [Ekātma-Pratyaya-Sāraṃ - एकात्मप्रत्ययसारं](ekatma-pratyaya-saram.md)
+- [Ekātma-pratyaya-sāraṃ - एकात्मप्रत्ययसारं](ekatma-pratyaya-saram.md)
 - Niṣprapañca (निष्प्रपञ्च)
 - Prapañca (प्रपञ्च)
 - [Śānta - शान्त](santa.md)
 - [Śiva (शिव)](siva.md)
-- [Turīya (तूरीय)](turiya.md)
+- [Turīya (तुरीय)](turiya.md)
 - Upaśama (उपशम)
 
 ---

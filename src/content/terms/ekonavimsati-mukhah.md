@@ -90,11 +90,11 @@ Early modern translations sometimes render *ekonaviṃśati-mukhaḥ* literally 
 
 ## Related terms
 
-- [Antaḥ-Kāraṇa (अन्तःकारण)](antah-karana.md)
+- [Antaḥ-kāraṇa (अन्तःकारण)](antah-karana.md)
 - [Karmendriya (कर्मेन्द्रिय)](karmendriya.md)
 - [Jñānendriya (ज्ञानेन्द्रिय)](jnanendriya.md)
 - [Prāṇa (प्राण)](prana.md)
-- [Saptāṅga - सप्ताङग](saptanga.md)
+- [Saptāṅga - सप्ताङ्ग](saptanga.md)
 - [Taijasa (तैजस)](taijasa.md)
 - [Vaiśvānara (वैश्वानर)](vaisvanara.md)
 - Viśva (विश्व)

@@ -66,10 +66,10 @@ Later Advaita texts, such as Vidyāraṇya’s *Pañcadaśī* (5.158) and the *R
 - [Adhyāropāpavāda (अध्यारोपापवाद)](adhyaropapavada.md)
 - [Amātra (अमात्र)](amatra.md)
 - [Mātrā (मात्रा)](matra.md)
-- [Oṁkāra (ओङ्कार)](omkara.md)
+- [Oṁkāra (ओंकार)](omkara.md)
 - [Prājña (प्राज्ञ)](prajna.md)
 - [Taijasa (तैजस)](taijasa.md)
-- [Turīya (तूरीय)](turiya.md)
+- [Turīya (तुरीय)](turiya.md)
 - Viśva (विश्व)
 
 ---

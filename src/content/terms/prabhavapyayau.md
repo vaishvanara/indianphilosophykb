@@ -96,7 +96,7 @@ Thus, while *prabhavāpyayau* establishes *Īśvara* as the sole material and ef
 - [Īśvara (ईश्वर)](isvara.md)
 - [Mahābhūta (महाभूत)](mahabhuta.md)
 - [Māyā (माया)](maya.md)
-- [Prājñā (प्राज्ञ)](prajna.md)
+- [Prājñā (प्राज्ञा)](prajna.md)
 - [Pralaya (प्रलय)](pralaya.md)
 - [Sṛṣṭi (सृष्टि)](srsti.md)
 - [Turīya (तुरीय)](turiya.md)

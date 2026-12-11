@@ -85,7 +85,7 @@ Lexicographical works (such as Macdonell's *Sanskrit-English Dictionary*) note t
 - [Prājña (प्राज्ञ)](prajna.md)
 - [Suṣupti (सुषुप्ति)](susupti.md)
 - [Taijasa (तैजस)](taijasa.md)
-- [Turīya (तूरीय)](turiya.md)
+- [Turīya (तुरीय)](turiya.md)
 - [Ukāra (उकार)](ukara.md)
 - Viśva (विश्व)
 
