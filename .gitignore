@@ -8,9 +8,4 @@ coverage/
 !.env.example
 dev.json
 .astro/
-
-# Internal project notes
 internal/
-
-# Obsidian configuration
-.obsidian/
