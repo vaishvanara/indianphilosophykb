@@ -8,6 +8,8 @@ aliases:
 lastUpdated: "10-17-26"
 ---
 
+## Meaning
+
 Meaning: "one who is not a knower of *Brahman*; an individual lacking direct realization of the non-dual Absolute."
 
 See: [Mandukya Upanishad (Verse 10)](mandukyopanisat.md)
