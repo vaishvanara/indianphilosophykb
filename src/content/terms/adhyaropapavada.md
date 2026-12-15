@@ -1,14 +1,17 @@
 ---
 title: "Adhyāropāpavāda (अध्यारोपापवाद)"
+description: "The method of deliberate superimposition followed by systematic negation to reveal Brahman."
 devanagari: "अध्यारोपापवाद"
 iast: "Adhyāropāpavāda"
 aliases:
   - "Adhyaropapavada"
   - "अध्यारोपापवाद"
-lastUpdated: "10-21-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "the traditional pedagogical method of deliberate superimposition followed by systematically negating it to reveal *Brahman*."
+## Meaning
+
+*Adhyāropāpavāda* is the method of deliberate superimposition followed by systematic negation to reveal *Brahman*.
 
 ---
 

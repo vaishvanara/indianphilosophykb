@@ -1,15 +1,18 @@
 ---
 title: "Acintyam (अचिन्त्यम्)"
+description: "Inconceivable or beyond mental comprehension, and an attribute of Turīya in the Māṇḍūkya Upaniṣad."
 devanagari: "अचिन्त्यम्"
 iast: "Acintyam"
 aliases:
   - "अचिन्त्यम्"
   - "Acintyam"
   - "Achintyam"
-lastUpdated: "10-17-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "inconceivable, unthinkable, or beyond mental comprehension; an attribute of *Turīya* in the *Māṇḍūkya Upaniṣad*."
+## Meaning
+
+*Acintyam* means "inconceivable, unthinkable, or beyond mental comprehension," and is an attribute of *Turīya* in the *Māṇḍūkya Upaniṣad*.
 
 See: [Mandukya Upanishad  (Verse 7)](mandukyopanisat.md)
 

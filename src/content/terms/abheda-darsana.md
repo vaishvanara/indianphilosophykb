@@ -1,21 +1,24 @@
 ---
-title: "Abheda Darśana (अभेददर्शन)"
+title: "Abheda-darśana (अभेददर्शन)"
+description: "Cognition or realization of nonduality, including perception of non-difference or identity."
 devanagari: "अभेददर्शन"
-iast: "Abheda Darśana"
+iast: "Abheda-darśana"
 aliases:
-  - "Abheda Darsana"
-  - "Abheda Darshana"
+  - "Abheda-darsana"
+  - "Abheda-darshana"
   - "अभेददर्शन"
-lastUpdated: 10-17-26
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "cognition or realization of nonduality; perception of non-difference or identity."
+## Meaning
+
+*Abheda-darśana* means "cognition or realization of nonduality," or perception of non-difference or identity.
 
 ---
 
 ## Definition
 
-Grammatically, *abhedadarśana* (Sanskrit: अभेददर्शन; IAST: *abhedadarśana* or *abheda-darśana*) is a compound Sanskrit noun (neuter gender, *n.*) formed from *abheda* (*m.*) and *darśana* (*n.*). 
+Grammatically, *abheda-darśana* or abhedadarśana (Sanskrit: अभेददर्शन) is a compound Sanskrit noun (neuter gender, *n.*) formed from *abheda* (*m.*) and *darśana* (*n.*). 
 
 Lexically, the term possesses both a primary literal meaning and an extended philosophical meaning:
 

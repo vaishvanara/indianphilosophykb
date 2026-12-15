@@ -1,14 +1,17 @@
 ---
 title: "Abhimukti (अभिमुक्ति)"
+description: "Complete release, direct deliverance, or orientation towards spiritual liberation."
 devanagari: "अभिमुक्ति"
 iast: "Abhimukti"
 aliases:
   - "Abhimukti"
   - "अभिमुक्ति"
-lastUpdated: "10-17-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "complete release, direct deliverance, or orientation towards spiritual liberation."
+## Meaning
+
+*Abhimukti* means "complete release, direct deliverance, or orientation towards spiritual liberation."
 
 ---
 

@@ -1,14 +1,17 @@
 ---
 title: "Ādiḥ (आदिः)"
+description: "Beginning, commencement, origin, initial, or first; in compounds, beginning with, et cetera, and so on."
 devanagari: "आदिः"
 iast: "Ādiḥ"
 aliases:
   - "आदिः"
   - "Adih"
-lastUpdated: "10-22-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "beginning, commencement, origin, initial, first; (in compounds) beginning with, et cetera, and so on."
+## Meaning
+
+*Ādiḥ* means "beginning, commencement, origin, initial, or first"; in compounds, it means "beginning with, et cetera, and so on."
 
 See: [Mandukya Upanishad (Verse 9)](mandukyopanisat.md)
 

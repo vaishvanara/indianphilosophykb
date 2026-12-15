@@ -1,14 +1,17 @@
 ---
 title: "Adhyāsa (अध्यास)"
+description: "The false superimposition of one object's qualities onto another, such as non-Self onto Self."
 devanagari: "अध्यास"
 iast: "Adhyāsa"
 aliases:
   - "Adhyasa"
   - "अध्यास"
-lastUpdated: "10-21-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "the false superimposition or cognitive illusion of attributing the qualities of one object to another, such as non-Self to Self."
+## Meaning
+
+*Adhyāsa* is the false superimposition of one object's qualities onto another, such as non-Self onto Self.
 
 ---
 

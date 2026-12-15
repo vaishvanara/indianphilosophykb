@@ -1,14 +1,17 @@
 ---
 title: "Ādinātha (आदिनाथ)"
+description: "First or primal lord, an epithet of Śiva, Ādibuddha, and Ṛṣabha, and a primordial guru in the Nātha Sampradāya."
 devanagari: "आदिनाथ"
 iast: "Ādinātha"
 aliases:
   - "आदिनाथ"
   - "Adinatha"
-lastUpdated: "10-22-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "first or primal lord; initial master; epithet of Śiva, Ādibuddha, and Ṛṣabha (the first Jina), and the primordial guru in the Nātha Sampradāya."
+## Meaning
+
+*Ādinātha* means "first or primal lord" or "initial master"; it is an epithet of Śiva, Ādibuddha, and Ṛṣabha and a primordial guru in the Nātha Sampradāya.
 
 ---
 

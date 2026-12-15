@@ -1,14 +1,17 @@
 ---
 title: "Abhaya (अभय)"
+description: "Fearlessness, security, and, in Indian philosophy, liberation or nirvāṇa."
 devanagari: "अभय"
 iast: "Abhaya"
 aliases:
   - "Abhaya"
   - "अभय"
-lastUpdated: "10-17-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "fearlessness, freedom from fear, or security; in Indian philosophy, it also denotes liberation (*mokṣa*) or *nirvāṇa*."
+## Meaning
+
+*Abhaya* means "fearlessness, freedom from fear, or security"; in Indian philosophy, it also denotes liberation (*mokṣa*) or *nirvāṇa*.
 
 ---
 

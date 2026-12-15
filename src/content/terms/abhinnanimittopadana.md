@@ -1,14 +1,17 @@
 ---
 title: "Abhinnanimittopadāna (अभिन्ननिमित्तोपादान)"
+description: "The theory that the material and efficient causes of the universe are non-different in Brahman."
 devanagari: "अभिन्ननिमित्तोपादान"
 iast: "Abhinnanimittopadāna"
 aliases:
   - "अभिन्ननिमित्तोपादान"
   - "Abhinnanimittopadana"
-lastUpdated: "10-17-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "the theory that the material cause (*upādāna*) and efficient cause (*nimitta*) of the universe are non-different (*abhinna*) in *Brahman*."
+## Meaning
+
+*Abhinnanimittopādāna* is the theory that the material cause (*upādāna*) and efficient cause (*nimitta*) of the universe are non-different (*abhinna*) in *Brahman*.
 
 ---
 

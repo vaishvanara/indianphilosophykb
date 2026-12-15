@@ -1,15 +1,18 @@
 ---
 title: "Adhyakṣaram (अध्यक्षरम्)"
+description: "Pertaining to the syllable and denoting Ātman from the standpoint of the imperishable sound Oṁkāra."
 devanagari: "अध्यक्षरम्"
 iast: "Adhyakṣaram"
 aliases:
   - "Adhyaksaram"
   - "Adhyaksharam"
   - "अध्यक्षरम्"
-lastUpdated: "10-21-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "pertaining to the syllable," denoting *Ātman* analyzed from the standpoint of the imperishable sound *Oṁkāra*.
+## Meaning
+
+*Adhyakṣaram* means "pertaining to the syllable," denoting *Ātman* from the standpoint of the imperishable sound (*Oṁkāra*).
 
 See: [Mandukya Upanishad (Verse 8)](mandukyopanisat.md)
 

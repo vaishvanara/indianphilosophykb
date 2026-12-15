@@ -1,14 +1,17 @@
 ---
 title: "Adhimātraṃ (अधिमात्रं)"
+description: "Of the form of syllables, exceeding ordinary measure in the prosodial or meditative degree of Oṁkāra."
 devanagari: "अधिमात्रं"
 iast: "Adhimātraṃ"
 aliases:
   - "Adhimatram"
   - "अधिमात्रं"
-lastUpdated: "10-21-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "of the form of syllables; that which exceeds ordinary measure, denoting a superior prosodial or meditative degree of *Oṁkāra*."
+## Meaning
+
+*Adhimātraṃ* means "of the form of syllables" and denotes what exceeds ordinary measure in *Oṁkāra*'s prosodial or meditative degree.
 
 See: [Mandukya Upanishad (Verse 8)](mandukyopanisat.md)
 

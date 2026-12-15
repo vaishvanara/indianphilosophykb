@@ -1,14 +1,17 @@
 ---
 title: "Ābhāsa-vāda (आभासवाद)"
+description: "The theory that the individual soul and empirical world are illusory reflections of pure consciousness in nescience."
 devanagari: "आभासवाद"
 iast: "Ābhāsa-vāda"
 aliases:
   - "आभासवाद"
   - "Abhasa-vada"
-lastUpdated: 10-17-26
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "the theory that the individual soul (*jīva*) and empirical world are illusory reflections or appearances (*ābhāsa*) of pure consciousness in nescience."
+## Meaning
+
+*Ābhāsa-vāda* is the theory that the individual soul (*jīva*) and empirical world are illusory reflections or appearances (*ābhāsa*) of pure consciousness in nescience.
 
 ---
 

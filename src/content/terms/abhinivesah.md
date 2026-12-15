@@ -1,15 +1,18 @@
 ---
 title: "Abhiniveśāḥ (अभिनिवेशाः)"
+description: "Instinctive clinging to life, dread of death, self-preservation, or firm cognitive adherence."
 devanagari: "अभिनिवेशाः"
 iast: "Abhiniveśāḥ"
 aliases:
   - "अभिनिवेशाः"
   - "Abhinivesah"
   - "Abhiniveshah"
-lastUpdated: "10-17-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "the instinctive clinging to life, the dread of death, tenacious self-preservation, or firm cognitive adherence."
+## Meaning
+
+*Abhiniveśāḥ* refers to instinctive clinging to life, dread of death, self-preservation, or firm cognitive adherence.
 
 ---
 

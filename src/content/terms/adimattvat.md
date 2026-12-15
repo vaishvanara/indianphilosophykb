@@ -1,14 +1,17 @@
 ---
 title: "Ādimattvāt (आदिमत्त्वात्)"
+description: "Having a beginning, possessing an origin, or having a commencement, implying non-eternity."
 devanagari: "आदिमत्त्वात्"
 iast: "Ādimattvāt"
 aliases:
   - "आदिमत्त्वात्"
   - "Adimattvat"
-lastUpdated: "10-12-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "from the fact of having a beginning, owing to possessing an origin, because of non-eternity; due to having a commencement."
+## Meaning
+
+*Ādimattvāt* means "having a beginning," "possessing an origin," or "having a commencement," and implies non-eternity.
 
 See: [Mandukya Upanishad (Verse 9)](mandukyopanisat.md)
 

@@ -1,14 +1,17 @@
 ---
 title: "Achala (अचल)"
+description: "Not moving, immovable, or fixed; also a mountain, the earth, seven, or the eighth bodhisattva stage."
 devanagari: "अचल"
 iast: "Achala"
 aliases:
   - "अचल"
   - "Achala"
-lastUpdated: "10-17-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "not moving, immovable, fixed; a mountain; the earth (in feminine); the number seven; the eighth *bodhisattva* stage."
+## Meaning
+
+*Achala* means "not moving, immovable, or fixed"; it also denotes a mountain, the earth, seven, or the eighth *bodhisattva* stage.
 
 ---
 

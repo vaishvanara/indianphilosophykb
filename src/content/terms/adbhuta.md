@@ -1,14 +1,17 @@
 ---
 title: "Adbhuta (अद्भुत)"
+description: "Wonderful, marvelous, miraculous, secret, or mysterious; as a noun, a wonder or portent."
 devanagari: "अद्भुत"
 iast: "Adbhuta"
 aliases:
   - "Adbhuta"
   - "अद्भुत"
-lastUpdated: "10-21-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "wonderful, marvelous, miraculous, secret, or mysterious; as a noun, a wonder or portent."
+## Meaning
+
+*Adbhuta* means "wonderful, marvelous, miraculous, secret, or mysterious"; as a noun, it denotes a wonder or portent.
 
 ---
 

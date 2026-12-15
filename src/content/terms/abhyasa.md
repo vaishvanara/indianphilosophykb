@@ -1,14 +1,17 @@
 ---
 title: "Abhyāsa (अभ्यास)"
+description: "Continuous endeavor, repeated practice, discipline, exercise, study, or habituated application."
 devanagari: "अभ्यास"
 iast: "Abhyāsa"
 aliases:
   - "अभ्यास"
   - "Abhyasa"
-lastUpdated: "10-17-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "continuous endeavor, repeated practice, discipline, exercise, study, or habituated application."
+## Meaning
+
+*Abhyāsa* means "continuous endeavor, repeated practice, discipline, exercise, study, or habituated application."
 
 ---
 

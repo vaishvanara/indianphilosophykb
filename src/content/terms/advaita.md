@@ -1,14 +1,17 @@
 ---
 title: "Advaita (अद्वैत)"
+description: "Non-duality or not-two, affirming the ultimate identity of Ātman and Brahman."
 devanagari: "अद्वैत"
 iast: "Advaita"
 aliases:
   - "Advaita"
   - "अद्वैत"
-lastUpdated: "10-22-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "non-duality, 'not-two'; the metaphysical position affirming the ultimate identity and non-difference of the Self (*Ātman*) and *Brahman*."
+## Meaning
+
+*Advaita* means "non-duality" or "not-two," affirming the ultimate identity of *Ātman* and *Brahman*.
 
 See: [Mandukya Upanishad (Verse 7, Verse 12)](mandukyopanisat.md)
 

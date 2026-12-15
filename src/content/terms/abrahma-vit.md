@@ -1,16 +1,17 @@
 ---
 title: "Abrahma-vit (अब्रह्मवित्)"
+description: "One who is not a knower of Brahman and lacks direct realization of the non-dual Absolute."
 devanagari: "अब्रह्मवित्"
 iast: "Abrahma-vit"
 aliases:
   - "अब्रह्मवित्"
   - "Abrahma-vit"
-lastUpdated: "10-17-26"
+lastUpdated: "12-16-26"
 ---
 
 ## Meaning
 
-Meaning: "one who is not a knower of *Brahman*; an individual lacking direct realization of the non-dual Absolute."
+*Abrahma-vit* means "one who is not a knower of *Brahman*," lacking direct realization of the non-dual Absolute.
 
 See: [Mandukya Upanishad (Verse 10)](mandukyopanisat.md)
 

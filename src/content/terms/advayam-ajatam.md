@@ -1,14 +1,17 @@
 ---
 title: "Advayam-ajātam (अद्वयमजातम्)"
+description: "Non-dual and unoriginated, denoting birthless, secondless ultimate Reality."
 devanagari: "अद्वयमजातम्"
 iast: "Advayam-ajātam"
 aliases:
   - "Advayam-ajatam"
   - "अद्वयमजातम्"
-lastUpdated: "10-22-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "one non-coming-into-being; the birthless nondual (Reality); unoriginated, secondless ultimate truth."
+## Meaning
+
+*Advayam-ajātam* means "non-dual and unoriginated," denoting birthless, secondless ultimate Reality.
 
 ---
 

@@ -1,15 +1,18 @@
 ---
 title: "Adṛṣya (अदृष्य)"
+description: "Invisible, imperceptible, latent, or unmanifest; improper to see or imperceptible to the physical eye or senses."
 devanagari: "अदृष्य"
 iast: "Adṛṣya"
 aliases:
   - "अदृष्य"
   - "Adrsya"
   - "Adrishya"
-lastUpdated: "10-22-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "invisible, imperceptible, latent, unmanifest; improper or unfit to be seen; that which cannot be perceived by the physical eye or senses."
+## Meaning
+
+*Adṛṣya* means "invisible, imperceptible, latent, or unmanifest"; it also denotes what is improper to see or cannot be perceived by the senses.
 
 See: [Mandukya Upanishad (Verse 7)](mandukyopanisat.md)
 
