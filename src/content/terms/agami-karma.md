@@ -1,21 +1,93 @@
 ---
 title: "Āgāmi Karma (आगामि कर्म)"
+definition: "Actions performed in the present life that generate moral residues destined to fructify in subsequent births."
 devanagari: "आगामि कर्म"
 iast: "Āgāmi Karma"
 aliases:
   - "आगामि कर्म"
   - "Agami Karma"
-lastUpdated: "10-23-26"
+lastUpdated: "12-16-26"
 ---
 
-**Āgāmi Karma** 
-Meaning: "karma or actions being performed in the present life, which will bear fruit in the future"
+## Meaning
 
-It is one of the three types of karma in Hindu philosophy, along with Sañcita karma (accumulated past karma) and Prārabdha karma (karma that has begun to manifest in the present life). The key points about Āgāmi karma are:
+*Āgāmi karma* refers to "future action," denoting actions performed in the present life that generate moral residues destined to fructify in subsequent births within Advaita Vedānta.
 
-- Āgāmi karma represents the new actions and intentions being generated in the current lifetime.
-- It is the karma that is being created in the present through one's thoughts, words and deeds. This karma is yet to bear fruit.
-- Unlike Prārabdha karma which must be experienced, Āgāmi karma can be modified or eliminated through spiritual practices and conscious effort.
-- By cultivating positive Āgāmi karma through virtuous actions, one can counteract the effects of past negative Sañcita karma.
-- Āgāmi karma is considered the only type of karma that is fully under one's control in the present moment. It determines future births and experiences.
-- Eliminating Āgāmi karma, along with exhausting Prārabdha and Sañcita karma, is necessary to attain liberation (moksha) from the cycle of rebirth.
+---
+
+## Definition
+
+Advaita Vedānta divides human action and its moral residues (*karmatraya*) into three distinct categories: *sañcita karma*, *prārabdha karma*, and *āgāmi karma*. While *sañcita karma* designates the stored accumulation of latent past deeds from prior births that have not yet fructified, and *prārabdha karma* designates the specific portion of past action that initiated the present physical incarnation, *āgāmi karma* encompasses those actions performed during the current lifetime that mature in future incarnations.
+
+Lexically, the term denotes impending or future action. In Vedāntic discourse, a technical distinction exists between *kriyamāṇa karma*, which refers to the physical, vocal, or mental act currently in progress, and *āgāmi karma*, which refers to the resulting unseen moral potency (*adṛṣṭa* or *saṁskāra*) that attaches to the agent and ripens in subsequent lives. The category includes both righteous or meritorious deeds (*puṇya*) and unrighteous or demeritorious deeds (*pāpa*) executed through the body, speech, or intellect.
+
+---
+
+## Etymology
+
+The compound *āgāmi-karma* consists of two Sanskrit lexical elements. The first element, *āgāmi*, is the masculine and neuter nominative singular form of the primary adjective *āgāmin*. Grammatically, *āgāmin* is derived from the Sanskrit verbal root *gam* (गम्, to go or to move), prefixed by the directional prefix *ā-* (आ, towards or near), combined with the primary agent suffix *-in* (णिनी). The resulting adjective signifies coming, approaching, future, or impending. 
+
+The second element, *karma*, is a neuter nominal derivative formed from the verbal root *kṛ* (कृ, to do, perform, or execute) with the primary nominal suffix *man* (मनिन्), denoting action, work, or moral consequence. In grammatical structure, the compound functions as a karmadhāraya (descriptive compound) in the neuter gender, translating literally as future action or impending deed. Post-classical Advaita Vedānta treatises occasionally employ the synchronic designations *sañcīyamāna-karma* (a present passive participle derived from *sam-* + *ci*, meaning that which is currently being accumulated) or *kriyamāṇa-karma* (derived from *kṛ*, meaning that which is currently being performed) as functional synonyms for *āgāmi karma*.
+
+---
+
+## Āgāmi Karma in Advaita Vedānta
+
+Within the philosophical framework of Advaita Vedānta, the generation of *āgāmi karma* depends directly upon the illusion of agency (*kartṛtva*) and enjoyership (*bhoktṛtva*). An unliberated individual (*ajñāni*) operates under existential ignorance (*avidyā*), identifying the true Self (*Ātman*) with the physical and subtle bodies (*dehātma-buddhi*). This fundamental misidentification fosters latent mental impressions (*vāsanās*), which give rise to desires (*kāma*) and volitional impulses. Driven by desire, the individual performs actions classified into bodily (*kāyika*), vocal (*vācika*), and mental (*mānasa*) deeds. These deeds generate moral impressions that deposit into the causal body (*kāraṇa-śarīra*) as *āgāmi karma*, reinforcing the continuous cycle of transmigratory existence (*saṁsāra*).
+
+The realization of non-dual truth (*aparokṣa-jñāna*) through the Upaniṣadic mahāvākya "I am Brahman" (*ahaṁ brahmāsmi*) alters the operational mechanics of *āgāmi karma*. Self-knowledge eradicates nescience (*avidyā*) and the superimposition of doership (*kartṛtva*), establishing the sage in the actionless reality of the Self (*Ātman*). Because action requires an active agent (*kartṛ*), actions performed through the physical body of a liberated sage (*jīvanmukta*) lose their binding potency. Classical treatises liken the relationship between a *jīvanmukta* and subsequent bodily actions to water resting upon a lotus leaf (*padmapatra-vat*), which touches the surface without adhering to or wetting it.
+
+Textual commentary in *Tattva Bodha* outlines a unique doctrinal reallocation regarding the *āgāmi karma* performed by an enlightened sage. Since the sage lacks egoity (*ahaṁkāra*) and cannot reap individual fruits, the meritorious *āgāmi karma* generated by the physical existence of the sage passes to those who worship, serve, or praise the sage. Conversely, any demeritorious *āgāmi karma* associated with the physical body of the sage passes to those who revile, hate, or harm the sage.
+
+---
+
+## Primary Texts and Commentaries
+
+The foundational textual authority for the dissolution of *āgāmi karma* appears in the *Brahmasūtra* of Bādarāyaṇa, specifically in the fourth chapter (*Phalādhyāya*). In *Brahmasūtra* IV.1.13, Śaṅkarācārya establishes that upon attaining Brahman-knowledge, past accumulated sins are destroyed and future unrighteous deeds do not cling (*aśleṣa*) to the knower. Śaṅkarācārya cites the *Chāndogya Upaniṣad* (IV.14.3), which compares the non-adherence of future deeds to water not clinging to a lotus leaf. In *Brahmasūtra* IV.1.14, Śaṅkarācārya extends this principle to virtuous deeds (*puṇya*), demonstrating that good actions performed after enlightenment also fail to generate future bondage, because liberation is an uncreated state beyond merit and demerit. The *Muṇḍaka Upaniṣad* (II.2.8) further declares that when the supreme reality is seen, the knot of the heart is rent asunder, all doubts are dispelled, and all karmas (*sarva-karmāṇi*) are exhausted.
+
+In *Tattva Bodha* (verses 37.1–38.2), Śaṅkarācārya provides a succinct classification, explicitly defining *āgāmi karma* as those virtuous and unvirtuous actions executed by the body of the knower after the dawn of knowledge (*jñānottarakālaṁ jñānidehakṛtaṁ puṇyapāparūpaṁ karma*). Sadānanda's *Vedāntasāra* (section 217) corroborates this formulation, stating that direct knowledge of Absolute Brahman renders all accumulated past actions and future works abortive, leaving only *prārabdha karma* to run its course until bodily death. In the *Bhagavad Gītā* (IV.37), Śrī Kṛṣṇa states that the fire of knowledge reduces all actions to ashes (*jñānāgniḥ sarvakarmāṇi bhasmasāt kurute tathā*). In his *Bhagavadgītā-bhāṣya*, Śaṅkarācārya explains that this combustion applies strictly to *sañcita* and *āgāmi* karma, as *prārabdha karma* has already begun its kinetic operation.
+
+---
+
+## Interpretations and Disputes
+
+A prominent interpretive divergence in Advaita Vedānta concerns whether the threefold division of karma (*karmatraya*) applies to a liberated sage in an absolute sense or merely as an empirical pedagogical concession. Standard prakaraṇa manuals such as *Tattva Bodha* (37.1–38.2) and *Vedāntasāra* (217) adopt a pragmatic framework (*vyāvahārika-dṛṣṭi*), maintaining that while *sañcita* is destroyed and *āgāmi* is rendered non-binding, *prārabdha karma* remains operative until the physical body perishes.
+
+Conversely, treatises such as Śaṅkarācārya's *Aparokṣānubhūti* (verses 90–99), Śrī Muruganar's *Guru Vācaka Kovai* (verse 389), and Ramana Maharshi's *Ulladu Nārpadu Anubandham* (verse 33) advocate an absolute perspective (*pāramārthika-dṛṣṭi*). These texts contend that asserting the persistence of *prārabdha* while acknowledging the destruction of *sañcita* and *āgāmi* is merely a superficial concession granted to satisfy ignorant inquirers who observe the physical body of a sage active in the world. *Aparokṣānubhūti* argues that since the physical body is part of the phenomenal world and therefore unreal (*mithyā*), karma cannot reside in it once nescience is destroyed. Ramana Maharshi illustrates this principle through the traditional analogy of a polygamous husband: if a man with three wives dies, all three wives become widows simultaneously; likewise, when the ego-sense (*kartṛtva*) dies, all three karmas (*sañcita*, *āgāmi*, and *prārabdha*) vanish completely.
+
+Another technical distinction concerns the usage of *karmādi* across philosophical systems. In Advaita Vedānta, *karmādi* designates the triad of *āgāmi*, *prārabdha*, and *sañcita*, whereas in Śaiva Siddhānta, the term denotes the three fundamental impurities (*mala*), namely ego (*āṇava*), action (*karma*), and delusion (*māyā*).
+
+---
+
+## Related terms
+
+- Avidyā (अविद्या)
+- Bhoktṛtva (भोक्तृत्व)
+- Dehātma-buddhi (देहात्मबुद्धि)
+- Jīvanmukti (जीवन्मुक्ति)
+- Jñāna (ज्ञान)
+- Kartṛtva (कर्तृत्व)
+- Kriyamāṇa Karma (क्रीयमाण कर्म)
+- Prārabdha Karma (प्रारब्ध कर्म)
+- Sañcita Karma (सञ्चित कर्म)
+- Sañcīyamāna Karma (सञ्चीयमान कर्म)
+- Vāsanā (वासना)
+
+---
+
+## References
+
+1. Kale, M. R. (1894). *A higher Sanskrit grammar for the use of schools and colleges*. Gopal Narayen & Co.
+2. MacDonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green, and Co.
+3. Monier-Williams, M. (1846). *A practical grammar of the Sanskrit language*. Oxford University Press.
+4. Nikhilananda, S. (Trans.). (1947). *Vedāntasāra of Sadānanda*. Advaita Ashrama.
+5. Nikhilananda, S. (Trans.). (1949). *The Upanishads: A new translation* (Vols. 1–4). Harper & Brothers.
+6. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṁkara and his pupils*. Motilal Banarsidass.
+7. Radhakrishnan, S. (1948). *The Bhagavadgītā: With an introductory essay, Sanskrit text, English translation, and notes*. George Allen & Unwin.
+8. Ramana Maharshi. (1955). *Talks with Sri Ramana Maharshi*. Sri Ramanasramam.
+9. Sadhu Om. (1980). *Śrī Ramanopadeśa Nūnmalai* (Part 2). Sri Ramanasramam.
+10. Śaṅkarācārya. (1910). *Tattva Bodha*. International Vedanta Mission.
+11. Śaṅkarācārya. (1970). *Vivekacūḍāmaṇi* (A. P. Caitanya, Trans.). Advaitin.
+12. Sivananda, S. (1949). *Brahma Sutras: Text, word-for-word meaning, translation, and commentary*. Divine Life Society.
+13. Thibaut, G. (Trans.). (1896). *The Vedânta-Sûtras with the commentary by Śaṅkarâcârya* (Sacred Books of the East, Vol. 38). Clarendon Press.
+14. Vimuktananda, S. (Trans.). (1938). *Aparokṣānubhūti (Self-realization) of Śrī Śaṅkarācārya*. Advaita Ashrama.
