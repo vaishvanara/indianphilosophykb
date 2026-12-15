@@ -1,6 +1,6 @@
 ---
 title: "Āgāmi Karma (आगामि कर्म)"
-definition: "Actions performed in the present life that generate moral residues destined to fructify in subsequent births."
+description: "Actions performed in the present life that generate moral residues destined to fructify in subsequent births."
 devanagari: "आगामि कर्म"
 iast: "Āgāmi Karma"
 aliases:
