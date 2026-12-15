@@ -84,7 +84,7 @@ In all sub-schools of Advaita, liberation (*mokṣa*) is attained not by perform
 
 ---
 
-## Ātman in other indian traditions
+## Ātman in other Indian traditions
 
 To clarify the precise Vedantic meaning of *Ātman*, Advaita texts systematically contrast their doctrine with rival philosophical systems:
 

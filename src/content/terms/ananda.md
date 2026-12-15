@@ -1,14 +1,17 @@
 ---
 title: "Ānanda (आनन्द)"
+description: "Ānanda means \"bliss, absolute joy, or spiritual happiness; the essential non-dual nature of Brahman and the intrinsic, unconditioned joy of the liberated Self (Ātman).\""
 devanagari: "आनन्द"
 iast: "Ānanda"
 aliases:
   - "आनन्द"
   - "Ananda"
-lastUpdated: "10-22-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "bliss, absolute joy, or spiritual happiness; the essential non-dual nature of *Brahman* and the intrinsic, unconditioned joy of the liberated Self (*Ātman*)."
+## Meaning
+
+*Ānanda* means "bliss, absolute joy, or spiritual happiness; the essential non-dual nature of *Brahman* and the intrinsic, unconditioned joy of the liberated Self (*Ātman*)."
 
 See: [Mandukya Upanishad (Verse 5)](mandukyopanisat.md)
 

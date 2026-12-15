@@ -94,7 +94,7 @@ Modern scholars (e.g., Sacchidanandendra Saraswati, Karl Potter) and traditional
 
 ---
 
-## Related Terms
+## Related terms
 
 - [Adhiṣṭhāna (अधिष्ठान)](adhistana.md)
 - [Antaḥ-kāraṇa (अन्तःकारण)](antah-karana.md)

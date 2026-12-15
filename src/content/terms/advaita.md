@@ -77,7 +77,7 @@ Ultimate Reality is characterized as Pure Consciousness (*cit*) possessing inher
 
 - Abheda (अभेद)
 - Abheda-śruti (अभेदश्रुति)
-- [Adhiṣṭāna (अधिष्ठान))](adhistana.md)
+- [Adhiṣṭāna (अधिष्ठान)](adhistana.md)
 - [Adhyāsa (अध्यास)](adhyasa.md)
 - [Ajātivāda (अजातिवाद)](ajativada.md)
 - [Anirvacanīya-khyāti (अनिर्वाचनीयख्याति)](anirvacaniya-khyati.md)
