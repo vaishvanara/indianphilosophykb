@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Paśyati Na (पश्यति न)"
+description: "Paśyati Na means \"does not see;\" the complete absence of dream vision and mental projection during deep sleep (suṣupti)."
 devanagari: "पश्यति न"
 iast: "Paśyati Na"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "पश्यति न"
 ---
 
-Meaning: "does not see;" the complete absence of dream vision and mental projection during deep sleep (*suṣupti*).
+## Meaning
+
+*Paśyati Na* means "does not see;" the complete absence of dream vision and mental projection during deep sleep (*suṣupti*).
 
 See: [Mandukya Upanishad (Verse 5)](mandukyopanisat.md)
 

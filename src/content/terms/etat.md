@@ -1,6 +1,7 @@
 ---
-lastUpdated: "10-26-26"
+lastUpdated: "12/16/26"
 title: "Etat (एतत्)"
+description: "Etat means \"this, this here (referring to what is near the speaker, present, or recently mentioned); adverbially: thus, so, here, now, therefore.\""
 devanagari: "एतत्"
 iast: "Etat"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Etat"
 ---
 
-Meaning: "this, this here (referring to what is near the speaker, present, or recently mentioned); adverbially: thus, so, here, now, therefore."
+## Meaning
+
+*Etat* means "this, this here (referring to what is near the speaker, present, or recently mentioned); adverbially: thus, so, here, now, therefore."
 
 See: [Mandukya Upanishad (Verses 1 & 2)](mandukyopanisat.md)
 

@@ -1,14 +1,17 @@
 ---
 title: "Ānanda-bhuk (आनन्दभुक्)"
+description: "Ānanda-bhuk means \"enjoyer or experiencer of bliss\" and denotes Prājña experiencing unconditioned bliss in suṣupti."
 devanagari: "आनन्दभुक्"
 iast: "Ānanda-bhuk"
 aliases:
   - "Ananda-bhuk"
   - "आनन्दभुक्"
-lastUpdated: "10-23-26"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "enjoyer or experiencer of bliss; an epithet of *Prājña* (the Self in deep sleep) in *Māṇḍūkya Upaniṣad*, experiencing unconditioned bliss in *suṣupti*."
+## Meaning
+
+*Ānanda-bhuk* means "enjoyer or experiencer of bliss; an epithet of *Prājña* (the Self in deep sleep) in *Māṇḍūkya Upaniṣad*, experiencing unconditioned bliss in *suṣupti*."
 
 See: [Mandukya Upanishad (Verse 5)](mandukyopanisat.md)
 

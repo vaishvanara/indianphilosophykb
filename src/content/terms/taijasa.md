@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Taijasa (तैजस)"
+description: "Taijasa means \"the Self in the dream state, experiencing internal, subtle mental impressions through light-like mind-stuff.\""
 devanagari: "तैजस"
 iast: "Taijasa"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Taijasa"
 ---
 
-Meaning: "the Self in the dream state, experiencing internal, subtle mental impressions through light-like mind-stuff."
+## Meaning
+
+*Taijasa* means "the Self in the dream state, experiencing internal, subtle mental impressions through light-like mind-stuff."
 
 See: [Mandukya Upanishad (Verse 4, 10)](mandukyopanisat.md)
 

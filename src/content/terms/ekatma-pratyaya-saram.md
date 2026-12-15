@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-09-26"
+lastUpdated: "12/16/26"
 title: "Ekātma-pratyaya-sāraṃ (एकात्मप्रत्ययसारं)"
+description: "Ekātma-pratyaya-sāraṃ means \"the Essence of the consciousness of Selfhood and Oneness\"; it denotes the non-dual Self and cognition of the one Self."
 devanagari: "एकात्मप्रत्ययसारं"
 iast: "Ekātma-pratyaya-sāraṃ"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Ekatma-pratyaya-saram"
 ---
 
-Meaning: "the Essence of the consciousness of Selfhood and Oneness"; the non-dual Self whose sole essence is the unwavering conviction or cognition of the one Self.
+## Meaning
+
+*Ekātma-pratyaya-sāraṃ* means "the Essence of the consciousness of Selfhood and Oneness"; it denotes the non-dual Self and cognition of the one Self.
 
 See: [Mandukya Upanishad (Verse 7)](mandukyopanisat.md)
 

@@ -1,6 +1,7 @@
 ---
-lastUpdated: "10-26-26"
+lastUpdated: "12/16/26"
 title: "Tasya (तस्य)"
+description: "Tasya means \"his, its, of him, of it, or of that.\""
 devanagari: "तस्य"
 iast: "Tasya"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Tasya"
 ---
 
-Meaning: "his, its, of him, of it, or of that."
+## Meaning
+
+*Tasya* means "his, its, of him, of it, or of that."
 
 See: [Mandukya Upanishad (Verse 1)](mandukyopanisat.md)
 

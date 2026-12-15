@@ -1,15 +1,18 @@
 ---
 title: "Akṣara (अक्षर)"
+description: "Akṣara means \"imperishable, indestructible, or immutable; a letter, phoneme, or syllable (notably AUM); Supreme Reality (Brahman) transcending change.\""
 devanagari: "अक्षर"
 iast: "Akṣara"
 aliases:
   - "Aksara"
   - "Akshara"
   - "अक्षर"
-lastUpdated: "10-22-26"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "imperishable, indestructible, or immutable; a letter, phoneme, or syllable (notably *AUM*); Supreme Reality (*Brahman*) transcending change."
+## Meaning
+
+*Akṣara* means "imperishable, indestructible, or immutable; a letter, phoneme, or syllable (notably *AUM*); Supreme Reality (*Brahman*) transcending change."
 
 See: [Mandukya Upanishad (Verse 1, Verse 8)](mandukyopanisat.md)
 

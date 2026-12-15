@@ -1,14 +1,17 @@
 ---
-lastUpdated: "11-09-26"
 title: "Bhug (भुग्)"
+description: "Bhug means \"enjoyer,\" \"eater,\" or \"experiencer\" (occurring as a nominal root suffix in Vedantic compounds)."
 devanagari: "भुग्"
 iast: "Bhug"
 aliases:
   - "Bhug"
   - "भुग्"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "enjoyer," "eater," or "experiencer" (occurring as a nominal root suffix in Vedantic compounds).
+## Meaning
+
+*Bhug* means "enjoyer," "eater," or "experiencer" (occurring as a nominal root suffix in Vedantic compounds).
 
 See: [Mandukya Upanishad (Verses 3, 4, 5)](mandukyopanisat.md)
 

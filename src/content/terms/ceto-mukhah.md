@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-09-26"
+lastUpdated: "12/16/26"
 title: "Ceto-mukhaḥ (चेतोमुखः)"
+description: "Ceto-mukhaḥ means \"whose mouth is consciousness\"; having consciousness as the doorway to the cognition of dream and waking."
 devanagari: "चेतोमुखः"
 iast: "Ceto-mukhaḥ"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "चेतोमुखः"
 ---
 
-Meaning: "whose mouth is consciousness"; having consciousness as the doorway to the cognition of dream and waking.
+## Meaning
+
+*Ceto-mukhaḥ* means "whose mouth is consciousness"; having consciousness as the doorway to the cognition of dream and waking.
 
 See: [Mandukya Upanishad (Verse 5)](mandukyopanisat.md)
 

@@ -1,6 +1,7 @@
 ---
-lastUpdated: "10-26-26"
+lastUpdated: "12/16/26"
 title: "Hi (हि)"
+description: "Hi means \"for, because; indeed, surely; just, pray (enclitic particle or conjunction).\""
 devanagari: "हि"
 iast: "Hi"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Hi"
 ---
 
-Meaning: "for, because; indeed, surely; just, pray (enclitic particle or conjunction)."
+## Meaning
+
+*Hi* means "for, because; indeed, surely; just, pray (enclitic particle or conjunction)."
 
 See: [Mandukya Upanishad (Verses 2, 5, 6)](mandukyopanisat.md)
 

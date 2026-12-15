@@ -1,6 +1,7 @@
 ---
-lastUpdated: "10-26-26"
+lastUpdated: "12/16/26"
 title: "Eva (एव)"
+description: "Eva means \"only,\" \"just,\" \"indeed,\" or \"alone\"; in Vedic Sanskrit, it also means \"so\" or \"just so.\""
 devanagari: "एव"
 iast: "Eva"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "एव"
 ---
 
-Meaning: "only," "just," "indeed," "precisely," "alone," "merely," "in fact," "without limitation"; in Vedic Sanskrit, also "so," "just so," "speedy," or "course."
+## Meaning
+
+*Eva* means "only," "just," "indeed," "precisely," "alone," "merely," "in fact," "without limitation"; in Vedic Sanskrit, also "so," "just so," "speedy," or "course."
 
 See: [Mandukya Upanishad (Verses 1, 5, 9, 10, 11, 12)](mandukyopanisat.md)
 

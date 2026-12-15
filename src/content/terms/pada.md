@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Pāda (पाद)"
+description: "Pāda means \"quarter;\" in the Māṇḍūkya Upaniṣad, pāda signifies a foot or quarter, denoting the four structural aspects of the Self (Ātman) and Brahman."
 devanagari: "पाद"
 iast: "Pāda"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "पाद"
 ---
 
-Meaning: "quarter;" in the *Māṇḍūkya Upaniṣad*, *pāda* signifies a foot or quarter, denoting the four structural aspects of the Self (*Ātman*) and *Brahman*.
+## Meaning
+
+*Pāda* means "quarter;" in the *Māṇḍūkya Upaniṣad*, *pāda* signifies a foot or quarter, denoting the four structural aspects of the Self (*Ātman*) and *Brahman*.
 
 See: [Mandukya Upanishad (Verse 3, 4, 5, 8)](mandukyopanisat.md)
 

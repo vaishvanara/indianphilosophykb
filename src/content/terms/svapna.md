@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Svapna (स्वप्न)"
+description: "Svapna means \"dream; the dream state of consciousness, the sphere of Taijasa, characterized by inward cognition of subtle mental impressions."
 devanagari: "स्वप्न"
 iast: "Svapna"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "Swapna"
 ---
 
-Meaning: "dream; the dream state of consciousness, the sphere of *Taijasa*, characterized by inward cognition of subtle mental impressions.
+## Meaning
+
+*Svapna* means "dream; the dream state of consciousness, the sphere of *Taijasa*, characterized by inward cognition of subtle mental impressions.
 
 See: [Mandukya Upanishad (Verses 4, 5, 10)](mandukyopanisat.md)
 

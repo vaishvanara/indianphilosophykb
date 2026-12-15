@@ -1,15 +1,18 @@
 ---
 title: "Alakṣaṇam (अलक्षणम्)"
+description: "Alakṣaṇam means \"indefinable, uncharacterized, or devoid of empirical marks; an apophatic epithet of Turīya.\""
 devanagari: "अलक्षणम्"
 iast: "Alakṣaṇam"
 aliases:
   - "अलक्षणम्"
   - "Alaksanam"
   - "Alakshanam"
-lastUpdated: "10-22-26"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "indefinable, uncharacterized, or devoid of empirical marks; an apophatic epithet of *Turīya* (Pure Consciousness) in the *Māṇḍūkya Upaniṣad*."
+## Meaning
+
+*Alakṣaṇam* means "indefinable, uncharacterized, or devoid of empirical marks; an apophatic epithet of *Turīya* (Pure Consciousness) in the *Māṇḍūkya Upaniṣad*."
 
 See: [Mandukya Upanishad (Verse 7)](mandukyopanisat.md)
 

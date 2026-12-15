@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Prajñā (प्रज्ञा)"
+description: "Prajñā means \"wisdom\" or \"the Self in the state of deep sleep;\" the third quarter of Ātman, representing unified consciousness in dreamless deep sleep (suṣupti)."
 devanagari: "प्रज्ञा"
 iast: "Prajñā"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "प्रज्ञा"
 ---
 
-Meaning: "wisdom" or "the Self in the state of deep sleep;" the third quarter of *Ātman*, representing unified consciousness in dreamless deep sleep (*suṣupti*).
+## Meaning
+
+*Prajñā* means "wisdom" or "the Self in the state of deep sleep;" the third quarter of *Ātman*, representing unified consciousness in dreamless deep sleep (*suṣupti*).
 
 See: [Mandukya Upanishad (Verses 5, 11)](mandukyopanisat.md)
 

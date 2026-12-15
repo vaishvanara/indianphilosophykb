@@ -1,14 +1,17 @@
 ---
-lastUpdated: "10-23-26"
 title: "Āpnoti (आप्नोति)"
+description: "Āpnoti means \"obtains, reaches, pervades, or acquires\"; it denotes attaining all desires in Māṇḍūkya Upaniṣad verse 9."
 devanagari: "आप्नोति"
 iast: "Āpnoti"
 aliases:
   - "Apnoti"
   - "आप्नोति"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "obtains, reaches, pervades, or acquires; 3rd-person singular present verb of root *āp*, denoting the attainment of all desires in *Māṇḍūkya Upaniṣad* (verse 9)."
+## Meaning
+
+*Āpnoti* means "obtains, reaches, pervades, or acquires"; it denotes attaining all desires in *Māṇḍūkya Upaniṣad* verse 9.
 
 See: [Mandukya Upanishad (Verse 9)](mandukyopanisat.md)
 

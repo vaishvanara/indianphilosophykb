@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Tad (तद्)"
+description: "Tad means \"that, he, she, it, this, those; therefore, thereupon, in that case, then\"."
 devanagari: "तद्"
 iast: "Tad"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Tad"
 ---
 
-Meaning: "that, he, she, it, this, those; therefore, thereupon, in that case, then".
+## Meaning
+
+*Tad* means "that, he, she, it, this, those; therefore, thereupon, in that case, then".
 
 See: [Mandukya Upanishad (Verse 5)](mandukyopanisat.md)
 

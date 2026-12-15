@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Minoti (मिनोति)"
+description: "Minoti means \"measures (by his knowledge)\" or \"he measures;\" in the Māṇḍūkya Upaniṣad, describing one who realizes Prājña as the third letter ('M') of AUM."
 devanagari: "मिनोति"
 iast: "Minoti"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "मिनोति"
 ---
 
-Meaning: "measures (by his knowledge)" or "he measures;" in the *Māṇḍūkya Upaniṣad*, describing one who realizes *Prājña* as the third letter ('M') of *AUM*.
+## Meaning
+
+*Minoti* means "measures (by his knowledge)" or "he measures;" in the *Māṇḍūkya Upaniṣad*, describing one who realizes *Prājña* as the third letter ('M') of *AUM*.
 
 See: [Mandukya Upanishad (Verse 11)](mandukyopanisat.md)
 

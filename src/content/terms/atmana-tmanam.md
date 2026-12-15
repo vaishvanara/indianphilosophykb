@@ -1,14 +1,17 @@
 ---
-lastUpdated: "10-23-26"
 title: "Ātmanā’tmānaṃ (आत्मनाऽत्मानं)"
+description: "Ātmanā’tmānaṃ means \"the Self by the Self; the supreme Self projecting or realizing Himself by Himself.\""
 devanagari: "आत्मनाऽत्मानं"
 iast: "Ātmanā’tmānaṃ"
 aliases:
   - "आत्मनाऽत्मानं"
   - "Atmana’tmanam"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "the Self by the Self; the supreme Self projecting or realizing Himself by Himself."
+## Meaning
+
+*Ātmanā’tmānaṃ* means "the Self by the Self; the supreme Self projecting or realizing Himself by Himself."
 
 See: [Mandukya Upanishad (Verse 12)](mandukyopanisat.md)
 

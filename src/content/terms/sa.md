@@ -1,6 +1,7 @@
 ---
-lastUpdated: "10-26-26"
+lastUpdated: "12/16/26"
 title: "Sa (स)"
+description: "Sa means \"demonstrative pronoun ('that', 'he'), nominal prefix ('with', 'having'), sibilant letter, musical note for ṣaḍ-ja, or prosodic anapest.\""
 devanagari: "स"
 iast: "Sa"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Sa"
 ---
 
-Meaning: "demonstrative pronoun ('that', 'he'), nominal prefix ('with', 'having'), sibilant letter, musical note for *ṣaḍ-ja*, or prosodic anapest."
+## Meaning
+
+*Sa* means "demonstrative pronoun ('that', 'he'), nominal prefix ('with', 'having'), sibilant letter, musical note for *ṣaḍ-ja*, or prosodic anapest."
 
 See: [Mandukya Upanishad (Verses 2, 7, 8)](mandukyopanisat.md) 
 

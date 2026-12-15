@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-09-26"
+lastUpdated: "12/16/26"
 title: "Prabhavāpyayau (प्रभवाप्ययौ)"
+description: "Prabhavāpyayau means \"the cause and dissolution\"; it denotes the origin and dissolution of beings and God as the causal source and resting place of the universe."
 devanagari: "प्रभवाप्ययौ"
 iast: "Prabhavāpyayau"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "प्रभवाप्ययौ"
 ---
 
-Meaning: "the cause and dissolution;" the origin and dissolution of all beings, denoting God (*Īśvara*/*Prājñā*) as the causal source and resting place of the universe.
+## Meaning
+
+*Prabhavāpyayau* means "the cause and dissolution"; it denotes the origin and dissolution of beings and God as the causal source and resting place of the universe.
 
 See: [Mandukya Upanishad (Verse 6)](mandukyopanisat.md)
 

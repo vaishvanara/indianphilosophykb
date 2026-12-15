@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Suṣupti (सुषुप्ति)"
+description: "Suṣupti means \"deep sleep; the state of deep, dreamless sleep wherein experiences unify into a mass of consciousness."
 devanagari: "सुषुप्ति"
 iast: "Suṣupti"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "सुषुप्ति"
 ---
 
-Meaning: "deep sleep; the state of deep, dreamless sleep wherein experiences unify into a mass of consciousness.
+## Meaning
+
+*Suṣupti* means "deep sleep; the state of deep, dreamless sleep wherein experiences unify into a mass of consciousness.
 
 See: [Mandukya Upanishad (Verse 5, 11)](mandukyopanisat.md)
 

@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Upavyākhyānaṃ (उपव्याख्यानं)"
+description: "Upavyākhyānaṃ means \"explanation; clear explanation; detailed exposition.\""
 devanagari: "उपव्याख्यानं"
 iast: "Upavyākhyānaṃ"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "उपव्याख्यानं"
 ---
 
-Meaning: "explanation; clear explanation; detailed exposition."
+## Meaning
+
+*Upavyākhyānaṃ* means "explanation; clear explanation; detailed exposition."
 
 See: [Mandukya Upanishad (Verse 1)](mandukyopanisat.md)
 

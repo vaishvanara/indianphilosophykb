@@ -1,6 +1,7 @@
 ---
-lastUpdated: "10-26-26"
+lastUpdated: "12/16/26"
 title: "Ya (य)"
+description: "Ya means \"relative pronoun ('who', 'which', 'what'); first semivowel of Sanskrit; (in prosody) a bacchic foot; (lexical) a goer, wind, or joining.\""
 devanagari: "य"
 iast: "Ya"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "य"
 ---
 
-Meaning: "relative pronoun ('who', 'which', 'what'); first semivowel of Sanskrit; (in prosody) a bacchic foot; (lexical) a goer, wind, or joining."
+## Meaning
+
+*Ya* means "relative pronoun ('who', 'which', 'what'); first semivowel of Sanskrit; (in prosody) a bacchic foot; (lexical) a goer, wind, or joining."
 
 See: [Mandukya Upanishad (Verses 9, 10, 11, 12)](mandukyopanisat.md)
 

@@ -1,6 +1,7 @@
 ---
-lastUpdated: "10-26-26"
+lastUpdated: "12/16/26"
 title: "Tat (तत्)"
+description: "Tat means \"demonstrative pronoun meaning 'that', 'it', or 'this'; used adverbially as 'there' or 'therefore', and in philosophy to denote Brahman or Absolute Reality.\""
 devanagari: "तत्"
 iast: "Tat"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "तत्"
 ---
 
-Meaning: "demonstrative pronoun meaning 'that', 'it', or 'this'; used adverbially as 'there' or 'therefore', and in philosophy to denote *Brahman* or Absolute Reality."
+## Meaning
+
+*Tat* means "demonstrative pronoun meaning 'that', 'it', or 'this'; used adverbially as 'there' or 'therefore', and in philosophy to denote *Brahman* or Absolute Reality."
 
 See: [Mandukya Upanishad (Verse 1)](mandukyopanisat.md)
 

@@ -1,14 +1,17 @@
 ---
-lastUpdated: "10-23-26"
 title: "Apīteḥ (अपीतेः)"
+description: "Apīteḥ means \"on account of merger, reabsorption, or dissolution; the ablative form of apīti used in Māṇḍūkya Upaniṣad (verse 11) to explain the symbol makāra ('M').\""
 devanagari: "अपीतेः"
 iast: "Apīteḥ"
 aliases:
   - "Apiteh"
   - "अपीतेः"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "on account of merger, reabsorption, or dissolution; the ablative form of *apīti* used in Māṇḍūkya Upaniṣad (verse 11) to explain the symbol *makāra* ('M')."
+## Meaning
+
+*Apīteḥ* means "on account of merger, reabsorption, or dissolution; the ablative form of *apīti* used in Māṇḍūkya Upaniṣad (verse 11) to explain the symbol *makāra* ('M')."
 
 See: [Mandukya Upanishad (Verse 11)](mandukyopanisat.md)
 

@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Nāntaḥ-prajñaṃ (नान्तः प्रज्ञं)"
+description: "Nāntaḥ-prajñaṃ means \"not consciousness inward\" or \"not inwardly cognitive\"; it denies dream consciousness in Turīya."
 devanagari: "नान्तः प्रज्ञं"
 iast: "Nāntaḥ-prajñaṃ"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "नान्तः प्रज्ञं"
 ---
 
-Meaning: "not consciousness inward" or "not inwardly cognitive;" denying that *Turīya* (the Fourth) is characterized by dream consciousness or subjective internal awareness.
+## Meaning
+
+*Nāntaḥ-prajñaṃ* means "not consciousness inward" or "not inwardly cognitive"; it denies dream consciousness in *Turīya*.
 
 See: [Mandukya Upanishad (Verse 7)](mandukyopanisat.md) 
 

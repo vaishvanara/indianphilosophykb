@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-09-26"
+lastUpdated: "12/16/26"
 title: "Oṃkāra (ओंकार)"
+description: "Oṃkāra means \"The Word\" or \"The Eternal;\" Oṃkāra denotes the sacred sound Oṃ, representing all temporal existence, the unmanifest beyond time, and non-dual Brahman."
 devanagari: "ओंकार"
 iast: "Oṃkāra"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Omkara"
 ---
 
-Meaning: "The Word" or "The Eternal;" *Oṃkāra* denotes the sacred sound *Oṃ*, representing all temporal existence, the unmanifest beyond time, and non-dual *Brahman*.
+## Meaning
+
+*Oṃkāra* means "The Word" or "The Eternal;" *Oṃkāra* denotes the sacred sound *Oṃ*, representing all temporal existence, the unmanifest beyond time, and non-dual *Brahman*.
 
 See: [Mandukya Upanishad (Verses 1, 8, 12)](mandukyopanisat.md)
 

@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Manyante (मन्यन्ते)"
+description: "Manyante means \"they consider,\" \"they deem,\" or \"they regard\"; in verse 7, sages regard Turīya as the Fourth."
 devanagari: "मन्यन्ते"
 iast: "Manyante"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "मन्यन्ते"
 ---
 
-Meaning: "they consider," "they deem," or "they regard," specifically in the *Māṇḍūkya Upaniṣad* (verse 7), where sages regard the non-dual Self (*Turīya*) as the Fourth.
+## Meaning
+
+*Manyante* means "they consider," "they deem," or "they regard"; in verse 7, sages regard *Turīya* as the Fourth.
 
 See: [Mandukya Upanishad (Verse 7)](mandukyopanisat.md)
 

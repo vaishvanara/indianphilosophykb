@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-09-26"
+lastUpdated: "12/16/26"
 title: "Ekonaviṃśati-mukhaḥ (एकोनविंशतिमुखः)"
+description: "Ekonaviṃśati-mukhaḥ means \"nineteen mouthed;\" having nineteen mouths or instruments of experience, characterizing the waking and dream states."
 devanagari: "एकोनविंशतिमुखः"
 iast: "Ekonaviṃśati-mukhaḥ"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "एकोनविंशतिमुखः"
 ---
 
-Meaning: "nineteen mouthed;" having nineteen mouths or instruments of experience, characterizing the waking and dream states.
+## Meaning
+
+*Ekonaviṃśati-mukhaḥ* means "nineteen mouthed;" having nineteen mouths or instruments of experience, characterizing the waking and dream states.
 
 See: [Mandukya Upanishad (Verses 3 and 4)](mandukyopanisat.md)
 

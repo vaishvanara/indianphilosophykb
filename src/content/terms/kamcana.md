@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Kaṃcana (कंचन)"
+description: "Kaṃcana means \"any whatever\" or \"anything,\" emphasizing the absolute absence of desire or dream in deep sleep."
 devanagari: "कंचन"
 iast: "Kaṃcana"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "कंचन"
 ---
 
-Meaning: "any whatever" or "anything," emphasizing the absolute absence of desire or dream in deep sleep.
+## Meaning
+
+*Kaṃcana* means "any whatever" or "anything," emphasizing the absolute absence of desire or dream in deep sleep.
 
 See: [Mandukya Upanishad (Verse 5)](mandukyopanisat.md)
 

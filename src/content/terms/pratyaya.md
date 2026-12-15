@@ -1,6 +1,7 @@
 ---
 lastUpdated: "11-12-26"
 title: "Pratyaya (प्रत्यय)"
+description: "Pratyaya is the cognition or conviction of the single Self (ekātman), forming the essence of non-dual realization."
 devanagari: "प्रत्यय"
 iast: "Pratyaya"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Pratyaya"
 ---
 
-Meaning: “condition;” the cognition or conviction of the single Self (*ekātman*), forming the essence of non-dual realization.
+## Meaning
+
+*Pratyaya* means “condition;” the cognition or conviction of the single Self (*ekātman*), forming the essence of non-dual realization.
 
 See: [Mandukya Upanishad (Verse 7)](mandukyopanisat.md) 
  

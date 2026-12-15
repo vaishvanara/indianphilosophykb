@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Trikālātītaṃ (त्रिकालातीतं)"
+description: "Trikālātītaṃ means \"the threefold division of time\"; it denotes what transcends past, present, and future as timeless Brahman."
 devanagari: "त्रिकालातीतं"
 iast: "Trikālātītaṃ"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Trikalatitam"
 ---
 
-Meaning: "the threefold division of time; that which transcends the three divisions of time (past, present, and future), designating the timeless Absolute (*Brahman*).
+## Meaning
+
+*Trikālātītaṃ* means "the threefold division of time"; it denotes what transcends past, present, and future as timeless *Brahman*.
 
 See: [Mandukya Upanishad (Verse 1)](mandukyopanisat.md)
 

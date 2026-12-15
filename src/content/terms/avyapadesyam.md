@@ -1,15 +1,18 @@
 ---
-lastUpdated: "10-23-26"
 title: "Avyapadeśyam (अव्यपदेश्यम्)"
+description: "Avyapadeśyam means \"unspeakable, indescribable, non-verbalizable; that which cannot be designated, specified, or expressed through words.\""
 devanagari: "अव्यपदेश्यम्"
 iast: "Avyapadeśyam"
 aliases:
   - "Avyapadesyam"
   - "Avyapadeshyam"
   - "अव्यपदेश्यम्"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "unspeakable, indescribable, non-verbalizable; that which cannot be designated, specified, or expressed through words."
+## Meaning
+
+*Avyapadeśyam* means "unspeakable, indescribable, non-verbalizable; that which cannot be designated, specified, or expressed through words."
 
 See: [Mandukya Upanishad(Verse 7)](mandukyopanisat.md)
  

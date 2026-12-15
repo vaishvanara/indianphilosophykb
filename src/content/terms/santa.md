@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Śānta (शान्त)"
+description: "Śānta means \"peaceful, calm, tranquil, pacified, ceased; in the Māṇḍūkya Upaniṣad, the peaceful, immutable nature of the Self (Turīya) free from all phenomenal change.\""
 devanagari: "शान्त"
 iast: "Śānta"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "Shanta"
 ---
 
-Meaning: "peaceful, calm, tranquil, pacified, ceased; in the *Māṇḍūkya Upaniṣad*, the peaceful, immutable nature of the Self (*Turīya*) free from all phenomenal change."
+## Meaning
+
+*Śānta* means "peaceful, calm, tranquil, pacified, ceased; in the *Māṇḍūkya Upaniṣad*, the peaceful, immutable nature of the Self (*Turīya*) free from all phenomenal change."
 
 See: [Mandukya Upanishad (Verse 7)](mandukyopanisat.md)
 

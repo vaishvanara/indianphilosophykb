@@ -1,14 +1,17 @@
 ---
-lastUpdated: "10-23-26"
 title: "Ayam (अयम्)"
+description: "Ayam means \"this\" (a demonstrative pronoun indicating that which is immediate, direct, self-luminous, and present)."
 devanagari: "अयम्"
 iast: "Ayam"
 aliases:
   - "अयम्"
   - "Ayam"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "this" (a demonstrative pronoun indicating that which is immediate, direct, self-luminous, and present).
+## Meaning
+
+*Ayam* means "this" (a demonstrative pronoun indicating that which is immediate, direct, self-luminous, and present).
 
 See: [Mandukya Upanishad (Verse 2, 8)](mandukyopanisat.md)
 

@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Jāgarita-sthāna (जागरितास्थान)"
+description: "Jāgarita-sthāna means \"the waking state\"; it is the sphere of Vaiśvānara, the first quarter of Ātman, in the Māṇḍūkya Upaniṣad."
 devanagari: "जागरितास्थान"
 iast: "Jāgarita-sthāna"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "जागरितास्थान"
 ---
 
-Meaning: "the waking state;" in the *Māṇḍūkya Upaniṣad*, *jāgarita-sthāna* denotes the waking state as the sphere of activity of *Vaiśvānara*, the first quarter of *Ātman*.
+## Meaning
+
+*Jāgarita-sthāna* means "the waking state"; it is the sphere of *Vaiśvānara*, the first quarter of *Ātman*, in the *Māṇḍūkya Upaniṣad*.
 
 See: [Mandukya Upanishad (Verses 3, 9)](mandukyopanisat.md)
 

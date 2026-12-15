@@ -1,14 +1,17 @@
 ---
 title: "Antaḥ-prajñaḥ (अन्तःप्रज्ञः)"
+description: "Antaḥ-prajñaḥ means \"inwardly conscious or aware of internal objects\" and describes Taijasa in dream state."
 devanagari: "अन्तःप्रज्ञः"
 iast: "Antaḥ-prajñaḥ"
 aliases:
   - "अन्तःप्रज्ञः"
   - "Antah-prajnah"
-lastUpdated: "10-23-26"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "inwardly conscious or aware of internal objects; an epithet of *Taijasa* in the dream state (*svapna*) in *Māṇḍūkya Upaniṣad* (verse 4), negated in *Turīya* (verse 7)."
+## Meaning
+
+*Antaḥ-prajñaḥ* means "inwardly conscious or aware of internal objects"; it describes *Taijasa* in dream state and is negated in *Turīya*.
 
 See: [Mandukya Upanishad (Verse 4)](mandukyopanisat.md)
 

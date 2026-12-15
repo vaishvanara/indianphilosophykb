@@ -1,6 +1,7 @@
 ---
-lastUpdated: "10-12-26"
+lastUpdated: "12/16/26"
 title: "Vā (वा)"
+description: "Vā means \"o\", \"either...or\", \"optionally\", \"like/as;\" also a verbal root meaning \"to blow.\""
 devanagari: "वा"
 iast: "Vā"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "वा"
 ---
 
-Meaning: "o", "either...or", "optionally", "like/as;" also a verbal root meaning "to blow."
+## Meaning
+
+*Vā* means "o", "either...or", "optionally", "like/as;" also a verbal root meaning "to blow."
 
 See: [Mandukya Upanishad (Verses 9, 10, 11)](mandukyopanisat.md)
 

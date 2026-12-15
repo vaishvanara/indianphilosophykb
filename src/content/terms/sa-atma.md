@@ -1,6 +1,7 @@
 ---
 lastUpdated: "11-13-26"
 title: "Sa Ātmā (स आत्मा)"
+description: "Sa ātmā means \"that is the Self\" referring to Turīya, the non-dual, transcendent Reality to be realized."
 devanagari: "स आत्मा"
 iast: "Sa Ātmā"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Sa Atma"
 ---
 
-Meaning: "that is the Self" referring to *Turīya*, the non-dual, transcendent Reality to be realized.
+## Meaning
+
+*Sa ātmā* means "that is the Self" referring to *Turīya*, the non-dual, transcendent Reality to be realized.
 
 See: [Mandukya Upanishad (Verse 7)](mandukyopanisat.md)
 

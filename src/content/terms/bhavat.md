@@ -1,14 +1,17 @@
 ---
-lastUpdated: "10-23-26"
 title: "Bhavat (भवत्)"
+description: "Bhavat means \"being, present, or that which exists now; in the Māṇḍūkya Upaniṣad, the present moment within the threefold division of time (trikāla).\""
 devanagari: "भवत्"
 iast: "Bhavat"
 aliases:
   - "Bhavat"
   - "भवत्"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "being, present, or that which exists now; in the Māṇḍūkya Upaniṣad, the present moment within the threefold division of time (trikāla)."
+## Meaning
+
+*Bhavat* means "being, present, or that which exists now; in the Māṇḍūkya Upaniṣad, the present moment within the threefold division of time (*trikāla*)."
 
 See: [Mandukya Upanishad (Verse 1)](mandukyopanisat.md)
 

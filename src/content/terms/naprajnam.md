@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Nāprajñam (नाप्रज्ञम्)"
+description: "Nāprajñam means \"not unconsciousness\" or \"not unconscious,\" indicating that the non-dual Self (Turīya) is not a state of insentience."
 devanagari: "नाप्रज्ञम्"
 iast: "Nāprajñam"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Naprajnam"
 ---
 
-Meaning: "not unconsciousness" or "not unconscious," indicating that the non-dual Self (*Turīya*) is not a state of insentience.
+## Meaning
+
+*Nāprajñam* means "not unconsciousness" or "not unconscious," indicating that the non-dual Self (*Turīya*) is not a state of insentience.
 
 See: [Mandukya Upanishad (Verse 7)](mandukyopanisat.md)
 

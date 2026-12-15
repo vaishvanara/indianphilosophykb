@@ -1,14 +1,17 @@
 ---
 title: "Ānanda-mayo (आनन्दमयो)"
+description: "Ānanda-mayo means \"full of bliss or consisting of bliss\" and describes Prājña in deep sleep."
 devanagari: "आनन्दमयो"
 iast: "Ānanda-mayo"
 aliases:
   - "आनन्दमयो"
   - "Ananda-mayo"
-lastUpdated: "10-23-26"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "full of bliss or consisting of bliss; an adjectival epithet of *Prājña* in *Māṇḍūkya Upaniṣad*, describing the Self in deep sleep (*suṣupti*)."
+## Meaning
+
+*Ānanda-mayo* means "full of bliss or consisting of bliss; an adjectival epithet of *Prājña* in *Māṇḍūkya Upaniṣad*, describing the Self in deep sleep (*suṣupti*)."
 
 See: [Mandukya Upanishad (Verse 5)](mandukyopanisat.md)
 

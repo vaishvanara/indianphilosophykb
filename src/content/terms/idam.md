@@ -1,6 +1,7 @@
 ---
-lastUpdated: "10-26-26"
+lastUpdated: "12/16/26"
 title: "Idam (इदम्)"
+description: "Idam means \"this, this here; the manifest universe or world of name and form (\"all this\"); present, now, here.\""
 devanagari: "इदम्"
 iast: "Idam"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Idam"
 ---
 
-Meaning: "this, this here; the manifest universe or world of name and form ("all this"); present, now, here."
+## Meaning
+
+*Idam* means "this, this here; the manifest universe or world of name and form ("all this"); present, now, here."
 
 See: [Mandukya Upanishad (Verses 1, 11)](mandukyopanisat.md)
  

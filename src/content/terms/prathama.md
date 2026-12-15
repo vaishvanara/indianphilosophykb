@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Prathamā (प्रथमा)"
+description: "Prathamā means \"the first, primary, or initial;\" specifically, the first mora ('A') of AUM in the Māṇḍūkya Upaniṣad, and the nominative case in Sanskrit grammar.\""
 devanagari: "प्रथमा"
 iast: "Prathamā"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Prathama"
 ---
 
-Meaning: "the first, primary, or initial;" specifically, the first mora ('A') of *AUM* in the *Māṇḍūkya Upaniṣad*, and the nominative case in Sanskrit grammar."
+## Meaning
+
+*Prathamā* means "the first, primary, or initial;" specifically, the first mora ('A') of *AUM* in the *Māṇḍūkya Upaniṣad*, and the nominative case in Sanskrit grammar."
 
 See: [Mandukya Upanishad (Verses 3, 9)](mandukyopanisat.md)
 

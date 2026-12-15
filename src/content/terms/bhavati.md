@@ -1,14 +1,17 @@
 ---
-lastUpdated: "10-12-26"
 title: "Bhavati (भवति)"
+description: "Bhavati means \"is, becomes, takes place, or exists; third-person singular present active verb of root bhū, denoting state-attainment in Māṇḍūkya Upaniṣad verses.\""
 devanagari: "भवति"
 iast: "Bhavati"
 aliases:
   - "Bhavati"
   - "भवति"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "is, becomes, takes place, or exists; third-person singular present active verb of root *bhū*, denoting state-attainment in *Māṇḍūkya Upaniṣad* verses."
+## Meaning
+
+*Bhavati* means "is, becomes, takes place, or exists; third-person singular present active verb of root *bhū*, denoting state-attainment in *Māṇḍūkya Upaniṣad* verses."
 
 See: [Mandukya Upanishad (Verses 9, 10, 11)](mandukyopanisat.md)
 

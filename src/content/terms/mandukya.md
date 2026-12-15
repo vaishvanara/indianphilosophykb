@@ -1,6 +1,7 @@
 ---
 lastUpdated: "11-12-26"
 title: "Māṇḍūkya (माण्डूक्य)"
+description: "Māṇḍūkya relates to the sage Maṇḍūka or his Vedic lineage; specifically denoting the Māṇḍūkya Upaniṣad of the Atharva Veda expounding AUM and Ātman."
 devanagari: "माण्डूक्य"
 iast: "Māṇḍūkya"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "माण्डूक्य"
 ---
 
-Meaning: relating to the sage Maṇḍūka or his Vedic lineage; specifically denoting the *Māṇḍūkya Upaniṣad* of the Atharva Veda expounding *AUM* and *Ātman*.
+## Meaning
+
+*Māṇḍūkya* relates to the sage Maṇḍūka or his Vedic lineage; specifically denoting the *Māṇḍūkya Upaniṣad* of the Atharva Veda expounding *AUM* and *Ātman*.
 
 See: [Mandukya Upanishad (Verse 1)](mandukyopanisat.md)
 

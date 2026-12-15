@@ -1,14 +1,17 @@
 ---
 title: "Amātrā (अमात्रा)"
+description: "Amātrā means \"partless, measureless, modeless, or soundless; the untransformed fourth aspect of AUM.\""
 devanagari: "अमात्रा"
 iast: "Amātrā"
 aliases:
   - "अमात्रा"
   - "Amatra"
-lastUpdated: "10-22-26"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "partless, measureless, modeless, or soundless; the untransformed fourth aspect (*Turīya*) of *AUM* transcending all quantitative mora (*mātrā*)."
+## Meaning
+
+*Amātrā* means "partless, measureless, modeless, or soundless; the untransformed fourth aspect (*Turīya*) of *AUM* transcending all quantitative mora (*mātrā*)."
 
 See: [Mandukya Upanishad (Verse 12)](mandukyopanisat.md)
 

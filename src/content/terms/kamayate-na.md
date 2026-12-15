@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Kāmayate Na (कामयते न)"
+description: "Kāmayate Na means \"does not desire for\" or \"desires not,\" expressing the total absence of desire that defines deep sleep (suṣupti) and Prājña."
 devanagari: "कामयते न"
 iast: "Kāmayate Na"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "कामयते न"
 ---
 
-Meaning: "does not desire for" or "desires not," expressing the total absence of desire that defines deep sleep (*suṣupti*) and *Prājña*.
+## Meaning
+
+*Kāmayate Na* means "does not desire for" or "desires not," expressing the total absence of desire that defines deep sleep (*suṣupti*) and *Prājña*.
 
 See: [Mandukya Upanishad (Verse 5)](mandukyopanisat.md)
 

@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Utkarṣāt (उत्कर्षात्)"
+description: "Utkarṣāt means \"on account of superiority\"; it denotes elevation or increase and explains the superiority of the second mātrā (U)."
 devanagari: "उत्कर्षात्"
 iast: "Utkarṣāt"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "Utkarshat"
 ---
 
-Meaning: "on account of superiority; elevation, exaltation, increase, pre-eminence, or superiority; in the *Māṇḍūkya Upaniṣad*, the ground of superiority of the second *mātrā* (U)."
+## Meaning
+
+*Utkarṣāt* means "on account of superiority"; it denotes elevation or increase and explains the superiority of the second *mātrā* (U).
 
 See: [Mandukya Upanishad (Verse 10)](mandukyopanisat.md)
 

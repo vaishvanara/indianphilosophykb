@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Samāna (समान)"
+description: "Samāna means \"equalized;\" equal, impartial, or treated with equal regard by all; denoting one who attains equanimity and is viewed without enmity by friends and foes alike."
 devanagari: "समान"
 iast: "Samāna"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "समान"
 ---
 
-Meaning: "equalized;" equal, impartial, or treated with equal regard by all; denoting one who attains equanimity and is viewed without enmity by friends and foes alike.
+## Meaning
+
+*Samāna* means "equalized;" equal, impartial, or treated with equal regard by all; denoting one who attains equanimity and is viewed without enmity by friends and foes alike.
 
 See: [Mandukya Upanishad (Verse 10)](mandukyopanisat.md)
 

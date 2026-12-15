@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-09-26"
+lastUpdated: "12-16-26"
 title: "Jāgrat (जाग्रत्)"
+description: "Jāgrat means the waking state of consciousness, the empirical sphere in which the Self as Vaiśvānara cognizes external objects."
 devanagari: "जाग्रत्"
 iast: "Jāgrat"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Jagrat"
 ---
 
-Meaning: "the waking state;" the waking state of consciousness, the empirical sphere in which the Self as *Vaiśvānara* cognizes external objects.
+## Meaning
+
+*Jāgrat* is the waking state of consciousness or the empirical sphere in which the Self as *Vaiśvānara* cognizes external objects.
 
 See: [Mandukya Upanishad (Verses 3, 9)](mandukyopanisat.md)
 

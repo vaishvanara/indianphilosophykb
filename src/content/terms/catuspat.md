@@ -1,15 +1,18 @@
 ---
-lastUpdated: "11-09-26"
 title: "Catuṣpāt (चतुष्पात्)"
+description: "Catuṣpāt means literally \"four-footed\" or \"quadruped\"; in Vedantic usage, \"having four quarters\" or four states of manifestation."
 devanagari: "चतुष्पात्"
 iast: "Catuṣpāt"
 aliases:
   - "चतुष्पात्"
   - "Catuspat"
   - "Chatushpat"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: literally "four-footed" or "quadruped"; in Vedantic usage, "having four quarters" or four states of manifestation.
+## Meaning
+
+*Catuṣpāt* means literally "four-footed" or "quadruped"; in Vedantic usage, "having four quarters" or four states of manifestation.
 
 See: [Mandukya Upanishad (Verse 2)](mandukyopanisat.md)
 

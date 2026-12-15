@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Veda (वेद)"
+description: "Veda means \"knowledge; sacred spiritual knowledge, divine revelation, or the foundational scriptural text corpus of Hindu philosophical tradition.\""
 devanagari: "वेद"
 iast: "Veda"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Veda"
 ---
 
-Meaning: "knowledge; sacred spiritual knowledge, divine revelation, or the foundational scriptural text corpus of Hindu philosophical tradition."
+## Meaning
+
+*Veda* means "knowledge; sacred spiritual knowledge, divine revelation, or the foundational scriptural text corpus of Hindu philosophical tradition."
 
 See: [Mandukya Upanishad (Verse 9, 10, 11, 12)](mandukyopanisat.md)
 

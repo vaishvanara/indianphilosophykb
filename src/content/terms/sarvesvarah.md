@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Sarveśvaraḥ (सर्वेश्वरः)"
+description: "Sarveśvaraḥ means \"Lord of all; the sovereign ruler and inner controller of the universe.\""
 devanagari: "सर्वेश्वरः"
 iast: "Sarveśvaraḥ"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "सर्वेश्वरः"
 ---
 
-Meaning: "Lord of all; the sovereign ruler and inner controller of the universe."
+## Meaning
+
+*Sarveśvaraḥ* means "Lord of all; the sovereign ruler and inner controller of the universe."
 
 See: [Mandukya Upanishad (Verse 6)](mandukyopanisat.md)
 

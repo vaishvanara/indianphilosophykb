@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Utkarṣati (उत्कर्षति)"
+description: "Utkarṣati means \"increases; to exalt, elevate, or cause to increase; to attain superior or elevated knowledge.\""
 devanagari: "उत्कर्षति"
 iast: "Utkarṣati"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "उत्कर्षति"
 ---
 
-Meaning: "increases; to exalt, elevate, or cause to increase; to attain superior or elevated knowledge."
+## Meaning
+
+*Utkarṣati* means "increases; to exalt, elevate, or cause to increase; to attain superior or elevated knowledge."
 
 See: [Mandukya Upanishad (Verse 10)](mandukyopanisat.md)
 

@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-09-26"
+lastUpdated: "12/16/26"
 title: "Dvitīya (द्वितीय)"
+description: "Dvitīya means literally meaning \"second,\" dvitīya in the Māṇḍūkya Upaniṣad designates Taijasa, the second quarter (pāda) of Ātman in dream."
 devanagari: "द्वितीय"
 iast: "Dvitīya"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Dvitiya"
 ---
 
-Meaning: literally meaning "second," *dvitīya* in the *Māṇḍūkya Upaniṣad* designates *Taijasa*, the second quarter (*pāda*) of *Ātman* in dream.
+## Meaning
+
+*Dvitīya* means literally meaning "second," *dvitīya* in the *Māṇḍūkya Upaniṣad* designates *Taijasa*, the second quarter (*pāda*) of *Ātman* in dream.
 
 See: [Mandukya Upanishad (Verse 4, 10)](mandukyopanisat.md)
 

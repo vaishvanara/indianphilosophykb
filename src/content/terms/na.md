@@ -1,6 +1,7 @@
 ---
-lastUpdated: "10-26-26"
+lastUpdated: "12/16/26"
 title: "Na (न)"
+description: "Na means \"negative particle expressing negation (not, no, nor), absence (abhāva), prohibition, or comparison (like, as).\""
 devanagari: "न"
 iast: "Na"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "न"
 ---
 
-Meaning: "negative particle expressing negation (not, no, nor), absence (*abhāva*), prohibition, or comparison (like, as)."
+## Meaning
+
+*Na* means "negative particle expressing negation (not, no, nor), absence (*abhāva*), prohibition, or comparison (like, as)."
 
 See: [Mandukya Upanishad (Verse 5)](mandukyopanisat.md)
 

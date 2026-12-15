@@ -1,6 +1,7 @@
 ---
 lastUpdated: "11-12-26"
 title: "Māṇḍūkyopaniṣat (माण्डूक्योपनिषत्)"
+description: "Sanskrit text, transliteration, English translation, and word-for-word meaning of the Mandukya Upanishad."
 devanagari: "माण्डूक्योपनिषत्"
 iast: "Māṇḍūkyopaniṣat"
 aliases:

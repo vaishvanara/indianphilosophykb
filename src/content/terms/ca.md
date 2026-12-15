@@ -1,6 +1,7 @@
 ---
-lastUpdated: "10-26-26"
+lastUpdated: "12/16/26"
 title: "Ca (च)"
+description: "Ca means \"an indeclinable conjunction and particle meaning 'and', 'also', 'even', 'yet', or 'if', used to connect words, clauses, and sentences.\""
 devanagari: "च"
 iast: "Ca"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Ca"
 ---
 
-Meaning: "an indeclinable conjunction and particle meaning 'and', 'also', 'even', 'yet', or 'if', used to connect words, clauses, and sentences."
+## Meaning
+
+*Ca* means "an indeclinable conjunction and particle meaning 'and', 'also', 'even', 'yet', or 'if', used to connect words, clauses, and sentences."
 
 ## Definition
 

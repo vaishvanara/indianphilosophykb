@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Vaiśvānara (वैश्वानर)"
+description: "Vaiśvānara means \"the self of the waking state; the first quarter (pāda) of Self/Brahman, active in the waking state and conscious of external objects."
 devanagari: "वैश्वानर"
 iast: "Vaiśvānara"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "Vaishvanara"
 ---
 
-Meaning: "the self of the waking state; the first quarter (*pāda*) of Self/*Brahman*, active in the waking state and conscious of external objects.
+## Meaning
+
+*Vaiśvānara* means "the self of the waking state; the first quarter (*pāda*) of Self/*Brahman*, active in the waking state and conscious of external objects.
 
 See: [Mandukya Upanishad (Verses 3, 9)](mandukyopanisat.md)
 

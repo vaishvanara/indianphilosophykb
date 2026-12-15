@@ -1,14 +1,17 @@
 ---
-lastUpdated: "10-23-26"
 title: "Avyavahāryam (अव्यवहार्यम्)"
+description: "Avyavahāryam means \"beyond empirical transaction, unrelatable, unbusinesslike; incapable of being acted upon or brought into practical interaction.\""
 devanagari: "अव्यवहार्यम्"
 iast: "Avyavahāryam"
 aliases:
   - "अव्यवहार्यम्"
   - "Avyavaharyam"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "beyond empirical transaction, unrelatable, unbusinesslike; incapable of being acted upon or brought into practical interaction."
+## Meaning
+
+*Avyavahāryam* means "beyond empirical transaction, unrelatable, unbusinesslike; incapable of being acted upon or brought into practical interaction."
 
 See: [Mandukya Upanishad (Verse 7, 12)](mandukyopanisat.md)
 

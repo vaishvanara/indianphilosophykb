@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Mātrā (मात्रा)"
+description: "Mātrā means \"measure;\" a measure, quantity, or metrical mora; in the Māṇḍūkya Upaniṣad, a constituent sound-measure or letter (A, U, M) of the sacred syllable AUM."
 devanagari: "मात्रा"
 iast: "Mātrā"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "मात्रा"
 ---
 
-Meaning: "measure;" a measure, quantity, or metrical mora; in the *Māṇḍūkya Upaniṣad*, a constituent sound-measure or letter (A, U, M) of the sacred syllable AUM.
+## Meaning
+
+*Mātrā* means "measure;" a measure, quantity, or metrical mora; in the *Māṇḍūkya Upaniṣad*, a constituent sound-measure or letter (A, U, M) of the sacred syllable AUM.
 
 See: [Mandukya Upanishad (Verses 8, 9, 10, 11)](mandukyopanisat.md)
 

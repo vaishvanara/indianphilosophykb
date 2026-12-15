@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Na Bhavati (न भवति)"
+description: "Na Bhavati means \"not born,\" \"does not become,\" or \"is not,\" denoting non-origination and non-existence in context."
 devanagari: "न भवति"
 iast: "Na Bhavati"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Na Bhavati"
 ---
 
-Meaning: "not born," "does not become," or "is not," denoting non-origination and non-existence in context.
+## Meaning
+
+*Na Bhavati* means "not born," "does not become," or "is not," denoting non-origination and non-existence in context.
 
 See: [Mandukya Upanishad (Verses 10)](mandukyopanisat.md)
 

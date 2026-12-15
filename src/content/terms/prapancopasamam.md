@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Prapañcopaśamaṃ (प्रपञ्चोपशमं)"
+description: "Prapañcopaśamaṃ means \"the negation of all relative existence;\" the total cessation or stillness of all phenomenal multiplicity in the non-dual Self (Turīya)."
 devanagari: "प्रपञ्चोपशमं"
 iast: "Prapañcopaśamaṃ"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "Prapancopashamam"
 ---
 
-Meaning: "the negation of all relative existence;" the total cessation or stillness of all phenomenal multiplicity in the non-dual Self (*Turīya*).
+## Meaning
+
+*Prapañcopaśamaṃ* means "the negation of all relative existence;" the total cessation or stillness of all phenomenal multiplicity in the non-dual Self (*Turīya*).
 
 See: [Mandukya Upanishad (Verses 7, 12)](mandukyopanisat.md)
 

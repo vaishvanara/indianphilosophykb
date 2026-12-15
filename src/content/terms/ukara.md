@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Ukāra (उकार)"
+description: "Ukāra means \"the letter U; the second mora of AUM, representing Taijasa and the dream state (svapna-sthāna).\""
 devanagari: "उकार"
 iast: "Ukāra"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "उकार"
 ---
 
-Meaning: "the letter U; the second mora of *AUM*, representing *Taijasa* and the dream state (*svapna-sthāna*)."
+## Meaning
+
+*Ukāra* means "the letter U; the second mora of *AUM*, representing *Taijasa* and the dream state (*svapna-sthāna*)."
 
 See: [Mandukya Upanishad (Verses 8, 10)](mandukyopanisat.md)
 

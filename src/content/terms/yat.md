@@ -1,6 +1,7 @@
 ---
-lastUpdated: "10-26-26"
+lastUpdated: "12/16/26"
 title: "Yat (यत्)"
+description: "Yat means \"to strive, endeavor, exert oneself; (relative pronoun/conjunction) which, what, that, because; (participle) going, moving.\""
 devanagari: "यत्"
 iast: "Yat"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Yat"
 ---
 
-Meaning: "to strive, endeavor, exert oneself; (relative pronoun/conjunction) which, what, that, because; (participle) going, moving."
+## Meaning
+
+*Yat* means "to strive, endeavor, exert oneself; (relative pronoun/conjunction) which, what, that, because; (participle) going, moving."
 
 See: [Mandukya Upanishad (Verse 1)](mandukyopanisat.md)
 

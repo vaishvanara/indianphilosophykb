@@ -1,14 +1,17 @@
 ---
-lastUpdated: "11-09-26"
 title: "Bhūtānām (भूतानाम्)"
+description: "Bhūtānām means \"of beings,\" \"of created entities,\" \"of elemental forces,\" or \"of all existing things\" (genitive plural form of bhūta)."
 devanagari: "भूतानाम्"
 iast: "Bhūtānām"
 aliases:
   - "Bhutanam"
   - "भूतानाम्"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "of beings," "of created entities," "of elemental forces," or "of all existing things" (genitive plural form of *bhūta*).
+## Meaning
+
+*Bhūtānām* means "of beings," "of created entities," "of elemental forces," or "of all existing things" (genitive plural form of *bhūta*).
 
 See: [Mandukya Upanishad (Verse 6)](mandukyopanisat.md)
  

@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Saptāṅga (सप्ताङ्ग)"
+description: "Saptāṅga means \"having seven limbs; descriptive of the Self in the waking state (Vaiśvānara), whose cosmic form integrates seven universal constituents.\""
 devanagari: "सप्ताङ्ग"
 iast: "Saptāṅga"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "सप्ताङ्ग"
 ---
 
-Meaning: "having seven limbs; descriptive of the Self in the waking state (*Vaiśvānara*), whose cosmic form integrates seven universal constituents."
+## Meaning
+
+*Saptāṅga* means "having seven limbs; descriptive of the Self in the waking state (*Vaiśvānara*), whose cosmic form integrates seven universal constituents."
 
 See: [Mandukya Upanishad (Verses 3, 4)](mandukyopanisat.md)
 

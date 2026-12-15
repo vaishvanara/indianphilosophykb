@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Suptaḥ (सुप्तः)"
+description: "Suptaḥ means \"asleep, sleeping; a sleeping person, the sleeper; (philosophically) one characterized by the absence of the knowledge of Reality.\""
 devanagari: "सुप्तः"
 iast: "Suptaḥ"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "सुप्तः"
 ---
 
-Meaning: "asleep, sleeping; a sleeping person, the sleeper; (philosophically) one characterized by the absence of the knowledge of Reality."
+## Meaning
+
+*Suptaḥ* means "asleep, sleeping; a sleeping person, the sleeper; (philosophically) one characterized by the absence of the knowledge of Reality."
 
 See: [Mandukya Upanishad (Verse 5) ](mandukyopanisat.md)
 

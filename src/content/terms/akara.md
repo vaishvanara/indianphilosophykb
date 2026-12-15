@@ -1,14 +1,17 @@
 ---
 title: "Akāra (अकार)"
+description: "Akāra means \"the letter or sound 'A'; the first constituent mora (mātrā) of the sacred syllable AUM, symbolizing the waking state (jāgrat) and the gross realm.\""
 devanagari: "अकार"
 iast: "Akāra"
 aliases:
   - "Akara"
   - "अकार"
-lastUpdated: "10-22-26"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "the letter or sound 'A'; the first constituent mora (*mātrā*) of the sacred syllable AUM, symbolizing the waking state (*jāgrat*) and the gross realm."
+## Meaning
+
+*Akāra* means "the letter or sound 'A'; the first constituent mora (*mātrā*) of the sacred syllable AUM, symbolizing the waking state (*jāgrat*) and the gross realm."
 
 See: [Mandukya Upanishad (Verse 8, Verse 9)](mandukyopanisat.md)
 

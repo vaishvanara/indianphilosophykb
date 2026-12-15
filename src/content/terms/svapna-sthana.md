@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-11-26"
+lastUpdated: "12/16/26"
 title: "Svapna-sthāna (स्वप्नस्थान)"
+description: "Svapna-sthāna means \"the dream state\"; it is the sphere of subtle internal consciousness (Taijasa) and the second quarter of Ātman."
 devanagari: "स्वप्नस्थान"
 iast: "Svapna-sthāna"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "Swapna-sthana"
 ---
 
-Meaning: "the dream state; the dream state as the sphere of subtle internal consciousness (*Taijasa*), the second quarter (*pāda*) of *Ātman* in the *Māṇḍūkya Upaniṣad*.
+## Meaning
+
+*Svapna-sthāna* means "the dream state"; it is the sphere of subtle internal consciousness (*Taijasa*) and the second quarter of *Ātman*.
 
 See: [Mandukya Upanishad (Verses 4, 10)](mandukyopanisat.md)
 

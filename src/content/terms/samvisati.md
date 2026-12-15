@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Saṃviśati (संविशति)"
+description: "Saṃviśati means \"enters, merges, or dissolves into\"; it denotes dissolution of individual selfhood into the Supreme Self."
 devanagari: "संविशति"
 iast: "Saṃviśati"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "संविशति"
 ---
 
-Meaning: "enters, merges, or dissolves into; specifically denoting the knower's dissolution of individual selfhood into the Supreme Self"
+## Meaning
+
+*Saṃviśati* means "enters, merges, or dissolves into"; it denotes dissolution of individual selfhood into the Supreme Self.
 
 See: [Mandukya Upanishad (Verse 12)](mandukyopanisat.md)
 

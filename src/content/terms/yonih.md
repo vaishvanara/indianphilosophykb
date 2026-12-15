@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Yoniḥ (योनिः)"
+description: "Yoniḥ means \"womb, lap, birthplace, origin, source, material cause, or abode.\""
 devanagari: "योनिः"
 iast: "Yoniḥ"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "योनिः"
 ---
 
-Meaning: "womb, lap, birthplace, origin, source, material cause, or abode."
+## Meaning
+
+*Yoniḥ* means "womb, lap, birthplace, origin, source, material cause, or abode."
 
 See: [Mandukya Upanishad (Verse 6)](mandukyopanisat.md)
 

@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Vijñeyaḥ (विज्ञेयः)"
+description: "Vijñeyaḥ means \"to be realized,\" \"to be known,\" \"knowable,\" \"that which should be realized or comprehended,\" or \"to be recognized or regarded as.\""
 devanagari: "विज्ञेयः"
 iast: "Vijñeyaḥ"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "विज्ञेयः"
 ---
 
-Meaning: "to be realized," "to be known," "knowable," "that which should be realized or comprehended," or "to be recognized or regarded as."
+## Meaning
+
+*Vijñeyaḥ* means "to be realized," "to be known," "knowable," "that which should be realized or comprehended," or "to be recognized or regarded as."
 
 See: [Mandukya Upanishad (Verse 7)](mandukyopanisat.md)
 

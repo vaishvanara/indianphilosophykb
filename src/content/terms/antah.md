@@ -1,14 +1,17 @@
 ---
 title: "Antaḥ (अन्तः)"
+description: "Antaḥ means within, inside, interior, internal, amidst, between; end, boundary, limit."
 devanagari: "अन्तः"
 iast: "Antaḥ"
 aliases:
   - "अन्तः"
   - "Antah"
-lastUpdated: "10-23-26"
+lastUpdated: "12-16-26"
 ---
 
-Meaning: "within, inside, interior, internal, amidst, between; end, boundary, limit."
+## Meaning
+
+*Antaḥ* means "within, inside, interior, internal, amidst, between; end, boundary, limit."
 
 See: [Mandukya Upanishad (Verse 4)](mandukyopanisat.md)
  

@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Sarvaṃ (सर्वं)"
+description: "Sarvaṃ means \"all; everything; the whole universe; the totality of phenomenal existence.\""
 devanagari: "सर्वं"
 iast: "Sarvaṃ"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "सर्वं"
 ---
 
-Meaning: "all; everything; the whole universe; the totality of phenomenal existence."
+## Meaning
+
+*Sarvaṃ* means "all; everything; the whole universe; the totality of phenomenal existence."
 
 See: [Mandukya Upanishad (Verses 1, 2, 9, 11)](mandukyopanisat.md)
 

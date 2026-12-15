@@ -1,14 +1,17 @@
 ---
 title: "Anyaḥ (अन्यः)"
+description: "Anyaḥ means \"other, another, different, distinct, or opposed to\" and denotes another person or object."
 devanagari: "अन्यः"
 iast: "Anyaḥ"
 aliases:
   - "Anyah"
   - "अन्यः"
-lastUpdated: "10-23-26"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "other, another, different, distinct, opposed to; an other person or object."
+## Meaning
+
+*Anyaḥ* means "other, another, different, distinct, opposed to; an other person or object."
 
 See: [Mandukya Upanishad (Verse 1)](mandukyopanisat.md)
 

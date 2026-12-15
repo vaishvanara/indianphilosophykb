@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Jñāna-santatiṃ (ज्ञानसन्ततिं)"
+description: "Jñāna-santatiṃ means \"the flow of knowledge\" or \"the stream or continuum of cognitions,\" describing a continuous series of momentary mental states."
 devanagari: "ज्ञानसन्ततिं"
 iast: "Jñāna-santatiṃ"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Jnana-santatim"
 ---
 
-Meaning: "the flow of knowledge" or "the stream or continuum of cognitions," describing a continuous series of momentary mental states.
+## Meaning
+
+*Jñāna-santatiṃ* means "the flow of knowledge" or "the stream or continuum of cognitions," describing a continuous series of momentary mental states.
 
 See: [Mandukya Upanishad (Verse 10)](mandukyopanisat.md)
 

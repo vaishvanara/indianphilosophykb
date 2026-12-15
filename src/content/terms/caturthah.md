@@ -1,15 +1,18 @@
 ---
-lastUpdated: "11-09-26"
 title: "Caturthaḥ (चतुर्थः)"
+description: "Caturthaḥ means \"the fourth\"; the non-dual Absolute Consciousness (Turīya) beyond and underlying the three empirical states."
 devanagari: "चतुर्थः"
 iast: "Caturthaḥ"
 aliases:
   - "Caturthah"
   - "Chaturthah"
   - "चतुर्थः"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "the fourth"; the non-dual Absolute Consciousness (*Turīya*) beyond and underlying the three empirical states.
+## Meaning
+
+*Caturthaḥ* means "the fourth"; the non-dual Absolute Consciousness (*Turīya*) beyond and underlying the three empirical states.
 
 See: [Mandukya Upanishad (Verse 7, 12)](mandukyopanisat.md)
 

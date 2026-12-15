@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Miteḥ (मितेः)"
+description: "Miteḥ means \"on account of measuring or comprehending;\" in the Māṇḍūkya Upaniṣad, state of ablative cause linking makāra ('M') and Prājña to measurement."
 devanagari: "मितेः"
 iast: "Miteḥ"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Miteh"
 ---
 
-Meaning: "on account of measuring or comprehending;" in the *Māṇḍūkya Upaniṣad*, state of ablative cause linking *makāra* ('M') and *Prājña* to measurement.
+## Meaning
+
+*Miteḥ* means "on account of measuring or comprehending;" in the *Māṇḍūkya Upaniṣad*, state of ablative cause linking *makāra* ('M') and *Prājña* to measurement.
 
 See: [Mandukya Upanishad (Verse 11)](mandukyopanisat.md)
 

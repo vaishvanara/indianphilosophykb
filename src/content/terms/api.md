@@ -1,14 +1,17 @@
 ---
-lastUpdated: "10-23-26"
 title: "Api (अपि)"
+description: "Api means \"placing near or over, uniting to, annexing, reaching to, proximity\"; as an adverb, it means \"and\" or \"also.\""
 devanagari: "अपि"
 iast: "Api"
 aliases:
   - "अपि"
   - "Api"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "placing near or over, uniting to, annexing, reaching to, proximity; (as a separable adv.) and, also, moreover, besides, assuredly, surely"
+## Meaning
+
+*Api* means "placing near or over, uniting to, annexing, reaching to, proximity; (as a separable adv.) and, also, moreover, besides, assuredly, surely".
 
 See: [Mandukya Upanishad (Verse 1)](mandukyopanisat.md)
 

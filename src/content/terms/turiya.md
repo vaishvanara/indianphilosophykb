@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12-16-26"
 title: "Turīya (तुरीय)"
+description: "Turīya means "the fourth; the non-dual, partless Absolute Self (Ātman) transcending the three states of consciousness."
 devanagari: "तुरीय"
 iast: "Turīya"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Turiya"
 ---
 
-Meaning: "the fourth; the non-dual, partless Absolute Self (*Ātman*/*Brahman*) transcending the three states of consciousness."
+## Meaning
+
+*Turīya* means "the fourth; the non-dual, partless Absolute Self (*Ātman*/*Brahman*) transcending the three states of consciousness.
 
 See: [Mandukya Upanishad (Verse 7, 12)](mandukyopanisat.md)
 

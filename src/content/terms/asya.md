@@ -1,14 +1,17 @@
 ---
-lastUpdated: "10-23-26"
 title: "Asya (अस्य)"
+description: "Asya means \"of this, his, its, or of him; genitive singular masculine/neuter form of the demonstrative pronoun idam ('this') in Sanskrit.\""
 devanagari: "अस्य"
 iast: "Asya"
 aliases:
   - "Asya"
   - "अस्य"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "of this, his, its, or of him; genitive singular masculine/neuter form of the demonstrative pronoun *idam* ('this') in Sanskrit."
+## Meaning
+
+*Asya* means "of this, his, its, or of him; genitive singular masculine/neuter form of the demonstrative pronoun *idam* ('this') in Sanskrit."
 
 See: [Mandukya Upanishad (Verse 10)](mandukyopanisat.md)
 

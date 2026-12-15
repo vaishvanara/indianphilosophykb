@@ -1,6 +1,7 @@
 ---
-lastUpdated: "10-26-26"
+lastUpdated: "12/16/26"
 title: "Yatra (यत्र)"
+description: "Yatra means \"where, in which place, whither; when, on which occasion, if, in order that.\""
 devanagari: "यत्र"
 iast: "Yatra"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Yatra"
 ---
 
-Meaning: "where, in which place, whither; when, on which occasion, if, in order that."
+## Meaning
+
+*Yatra* means "where, in which place, whither; when, on which occasion, if, in order that."
 
 See: [Mandukya Upanishad (Verse 5)](mandukyopanisat.md)
 

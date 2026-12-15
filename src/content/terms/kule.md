@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Kule (कुले)"
+description: "Kule means \"in a family, house, lineage, or abode (locative singular form of kula).\""
 devanagari: "कुले"
 iast: "Kule"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "कुले"
 ---
 
-Meaning: "in a family, house, lineage, or abode (locative singular form of *kula*)."
+## Meaning
+
+*Kule* means "in a family, house, lineage, or abode (locative singular form of *kula*)."
 
 See: [Mandukya Upanishad (Verse 10)](mandukyopanisat.md)
 

@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Sthūla (स्थूल)"
+description: "Sthūla means \"gross, material, physical, tangible; bulky, thick, stout, massive; coarse, dull.\""
 devanagari: "स्थूल"
 iast: "Sthūla"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "स्थूल"
 ---
 
-Meaning: "gross, material, physical, tangible; bulky, thick, stout, massive; coarse, dull."
+## Meaning
+
+*Sthūla* means "gross, material, physical, tangible; bulky, thick, stout, massive; coarse, dull."
 
 See: [Mandukya Upanishad (Verse 3)](mandukyopanisat.md)
 

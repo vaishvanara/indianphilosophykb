@@ -1,15 +1,18 @@
 ---
-lastUpdated: "10-12-26"
 title: "Bahiṣ-prajñaḥ (बहिष्प्रज्ञः)"
+description: "Bahiṣ-prajñaḥ means \"outwardly conscious or aware of external objects; an epithet of Vaiśvānara in the waking state (jāgrat) in Māṇḍūkya Upaniṣad, Verse 3.\""
 devanagari: "बहिष्प्रज्ञः"
 iast: "Bahiṣ-prajñaḥ"
 aliases:
   - "Bahis-prajnah"
   - "Bahish-prajnah"
   - "बहिष्प्रज्ञः"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "outwardly conscious or aware of external objects; an epithet of *Vaiśvānara* in the waking state (*jāgrat*) in Māṇḍūkya Upaniṣad, Verse 3."
+## Meaning
+
+*Bahiṣ-prajñaḥ* means "outwardly conscious or aware of external objects; an epithet of *Vaiśvānara* in the waking state (*jāgrat*) in Māṇḍūkya Upaniṣad, Verse 3."
 
 See: [Mandukya Upanishad (Verse 3)](mandukyopanisat.md)
 

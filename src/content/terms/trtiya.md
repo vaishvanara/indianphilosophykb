@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Tṛtīya (तृतीय)"
+description: "Tṛtīya means \"the third; the third quarter of the Self (deep sleep / Prājña) corresponding to the sound 'm' in AUM."
 devanagari: "तृतीय"
 iast: "Tṛtīya"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "Tritiya"
 ---
 
-Meaning: "the third; the third quarter of the Self (deep sleep / *Prājña*) corresponding to the sound 'm' in *AUM*.
+## Meaning
+
+*Tṛtīya* means "the third; the third quarter of the Self (deep sleep / *Prājña*) corresponding to the sound 'm' in *AUM*.
 
 See: [Mandukya Upanishad (Verses 5, 11)](mandukyopanisat.md)
 

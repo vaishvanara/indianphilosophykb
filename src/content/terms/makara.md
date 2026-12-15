@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Makāra (मकार)"
+description: "Makāra means the letter 'm', the third mātrā of AUM, symbolizing Prājña and the state of deep sleep (suṣupti)."
 devanagari: "मकार"
 iast: "Makāra"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "मकार"
 ---
 
-Meaning: the letter 'm', the third *mātrā* of *AUM*, symbolizing *Prājña* and the state of deep sleep (*suṣupti*).
+## Meaning
+
+*Makāra* means the letter 'm', the third *mātrā* of *AUM*, symbolizing *Prājña* and the state of deep sleep (*suṣupti*).
 
 See: [Mandukya Upanishad (Verses 8, 11)](mandukyopanisat.md)
 

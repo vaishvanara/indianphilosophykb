@@ -1,6 +1,7 @@
 ---
-lastUpdated: "10-26-26"
+lastUpdated: "12/16/26"
 title: "Eṣa (एष)"
+description: "Eṣa means \"this, this here, he (pronominal); gliding or hastening (verbal adj.); seeking, search, wish, option (nominal).\""
 devanagari: "एष"
 iast: "Eṣa"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "Esha"
 ---
 
-Meaning: "this, this here, he (pronominal); gliding or hastening (verbal adj.); seeking, search, wish, option (nominal)."
+## Meaning
+
+*Eṣa* means "this, this here, he (pronominal); gliding or hastening (verbal adj.); seeking, search, wish, option (nominal)."
 
 See: [Mandukya Upanishad (Verse 6)](mandukyopanisat.md)
 

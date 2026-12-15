@@ -1,6 +1,7 @@
 ---
 lastUpdated: "11-13-26"
 title: "Pravivikta-bhuk (प्रविविक्तभुक्)"
+description: "Pravivikta-bhuk refers to the enjoyer or experiencer of subtle objects; the aspect of Consciousness (Taijasa) that experiences internal mental impressions during the dream state."
 devanagari: "प्रविविक्तभुक्"
 iast: "Pravivikta-bhuk"
 aliases:
@@ -8,8 +9,9 @@ aliases:
   - "प्रविविक्तभुक्"
 ---
 
+## Meaning
 
-Meaning: "enjoyer or experiencer of subtle objects; the aspect of Consciousness (*Taijasa*) that experiences internal mental impressions during the dream state."
+*Pravivikta-bhuk* refers to the enjoyer or experiencer of subtle objects; the aspect of Consciousness (*Taijasa*) that experiences internal mental impressions during the dream state.
 
 See: [Mandukya Upanishad (Verse 4)](mandukyopanisat.md) 
 

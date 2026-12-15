@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Na Prajñaṃ (न प्रज्ञं)"
+description: "Na Prajñaṃ means \"not consciousness\" or \"not conscious,\" denoting that Turīya is not a state of simultaneous or omniscient cognition."
 devanagari: "न प्रज्ञं"
 iast: "Na Prajñaṃ"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "न प्रज्ञं"
 ---
 
-Meaning: "not consciousness" or "not conscious," denoting that *Turīya* is not a state of simultaneous or omniscient cognition.
+## Meaning
+
+*Na Prajñaṃ* means "not consciousness" or "not conscious," denoting that *Turīya* is not a state of simultaneous or omniscient cognition.
 
 See: [Mandukya Upanishad (Verse 7)](mandukyopanisat.md)
 

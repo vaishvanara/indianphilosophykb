@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-09-26"
+lastUpdated: "12-16-26"
 title: "Īśvara (ईश्वर)"
+description: "Īśvara (as sarveśvaraḥ) denotes the Lord of all and Inner Controller presiding over deep sleep (suṣupti) as the causal source"
 devanagari: "ईश्वर"
 iast: "Īśvara"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "Ishvara"
 ---
 
-Meaning: In the *Māṇḍūkya Upaniṣad*, *Īśvara* (as *sarveśvaraḥ*) denotes the Lord of all and Inner Controller presiding over deep sleep (*suṣupti*) as the causal source.
+## Meaning
+
+In the *Māṇḍūkya Upaniṣad*, *Īśvara* (as *sarveśvaraḥ*) denotes the Lord of all and Inner Controller presiding over deep sleep (*suṣupti*) as the causal source.
 
 See: [Mandukya Upanishad (Verse 6)](mandukyopanisat.md)
 

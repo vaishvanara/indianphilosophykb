@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Suṣupta-sthāna (सुषुप्तस्थान)"
+description: "Suṣupta-sthāna means \"the state of deep sleep; the third quarter of Ātman (Prājña) whose locus or sphere of experience is the state of deep dreamless sleep."
 devanagari: "सुषुप्तस्थान"
 iast: "Suṣupta-sthāna"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "Sushupta-sthana"
 ---
 
-Meaning: "the state of deep sleep; the third quarter of *Ātman* (*Prājña*) whose locus or sphere of experience is the state of deep dreamless sleep.
+## Meaning
+
+*Suṣupta-sthāna* means "the state of deep sleep; the third quarter of *Ātman* (*Prājña*) whose locus or sphere of experience is the state of deep dreamless sleep.
 
 See: [Mandukya Upanishad (Verses 5, 11)](mandukyopanisat.md)
 

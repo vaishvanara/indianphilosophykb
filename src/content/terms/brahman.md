@@ -1,14 +1,17 @@
 ---
-lastUpdated: "11-09-26"
 title: "Brahman (ब्रह्मन्)"
+description: "Brahman means \"the Absolute\" and denotes ultimate, non-dual, infinite Reality, pure consciousness, and the ground of existence."
 devanagari: "ब्रह्मन्"
 iast: "Brahman"
 aliases:
   - "ब्रह्मन्"
   - "Brahman"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "the Absolute;" the ultimate, non-dual, infinite Reality, pure consciousness, and absolute ground of all existence in Advaita Vedānta
+## Meaning
+
+*Brahman* means "the Absolute;" it denotes the ultimate, non-dual, infinite Reality, pure consciousness, and absolute ground of existence in Advaita Vedānta.
 
 See: [Mandukya Upanishad (Verse 2)](mandukyopanisat.md)
 

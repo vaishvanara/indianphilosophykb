@@ -1,14 +1,17 @@
 ---
-lastUpdated: "10-26-26"
 title: "Ātman (आत्मन्)"
+description: "Ātman means the innermost Self or pure Consciousness, identical with Brahman, transcending the body, mind, and the three empirical states."
 devanagari: "आत्मन्"
 iast: "Ātman"
 aliases:
   - "Atman"
   - "आत्मन्"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: the innermost Self or pure Consciousness, identical with Brahman, transcending the body, mind, and the three empirical states.
+## Meaning
+
+*Ātman* means the innermost Self or pure Consciousness, identical with Brahman, transcending the body, mind, and the three empirical states.
 
 See: [Mandukya Upanishad (Verses 2, 7, 8, 12)](mandukyopanisat.md)
 

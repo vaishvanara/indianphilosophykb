@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Sarvasya (सर्वस्य)"
+description: "Sarvasya means \"of all; of everything; of the whole; the genitive relation denoting the source of the entire universe.\""
 devanagari: "सर्वस्य"
 iast: "Sarvasya"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "सर्वस्य"
 ---
 
-Meaning: "of all; of everything; of the whole; the genitive relation denoting the source of the entire universe."
+## Meaning
+
+*Sarvasya* means "of all; of everything; of the whole; the genitive relation denoting the source of the entire universe."
 
 See: [Mandukya Upanishad (Verse 6)](mandukyopanisat.md)
 

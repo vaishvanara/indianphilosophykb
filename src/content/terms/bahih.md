@@ -1,11 +1,11 @@
 ---
-lastUpdated: "10-23-26"
 title: "Bahiḥ (बहिः)"
 devanagari: "बहिः"
 iast: "Bahiḥ"
 aliases:
   - "Bahih"
   - "बहिः"
+lastUpdated: "10-23-26"
 ---
 
 Meaning: "outside, outward, or external; in the *Māṇḍūkya Upaniṣad*, the spatial element in *bahiṣ-prajña*, denoting waking consciousness directed to gross objects."

@@ -1,6 +1,7 @@
 ---
-lastUpdated: "10-12-26"
+lastUpdated: "12/16/26"
 title: "Ha Vai (ह वै)"
+description: "Ha Vai means \"indeed,\" \"truly,\" \"assuredly,\" \"verily,\" \"most assuredly\"; an emphatic particle combination in Vedic, Brāhmaṇa, and Upanishadic Sanskrit."
 devanagari: "ह वै"
 iast: "Ha Vai"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "ह वै"
 ---
 
-Meaning: "indeed," "truly," "assuredly," "verily," "most assuredly"; an emphatic particle combination in Vedic, Brāhmaṇa, and Upanishadic Sanskrit.
+## Meaning
+
+*Ha Vai* means "indeed," "truly," "assuredly," "verily," "most assuredly"; an emphatic particle combination in Vedic, Brāhmaṇa, and Upanishadic Sanskrit.
 
 See: [Mandukya Upanishad (Verses 9, 10, 11)](mandukyopanisat.md)
 

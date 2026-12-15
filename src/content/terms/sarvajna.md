@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Sarvajña (सर्वज्ञ)"
+description: "Sarvajña means \"all-knowing; omniscient; the knower of all beings and states.\""
 devanagari: "सर्वज्ञ"
 iast: "Sarvajña"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "सर्वज्ञ"
 ---
 
-Meaning: "all-knowing; omniscient; the knower of all beings and states."
+## Meaning
+
+*Sarvajña* means "all-knowing; omniscient; the knower of all beings and states."
 
 See: [Mandukya Upanishad (Verse 6)](mandukyopanisat.md)
 

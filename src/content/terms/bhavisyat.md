@@ -1,14 +1,17 @@
 ---
-lastUpdated: "11-09-26"
 title: "Bhaviṣyat (भविष्यत्)"
+description: "Bhaviṣyat means 'that which is to be' or 'the future,' denoting the future temporal dimension identified with the sacred syllable AUM."
 devanagari: "भविष्यत्"
 iast: "Bhaviṣyat"
 aliases:
   - "भविष्यत्"
   - "Bhavisyat"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: 'that which is to be' or 'the future,' denoting the future temporal dimension identified with the sacred syllable AUM.
+## Meaning
+
+*Bhaviṣyat* means 'that which is to be' or 'the future,' denoting the future temporal dimension identified with the sacred syllable AUM.
 
 See: [Mandukya Upanishad (Verse 1)](mandukyopanisat.md)
 

@@ -1,14 +1,17 @@
 ---
 title: "Agrāhyam (अग्राह्यम्)"
+description: "Agrāhyam means \"ungraspable, incomprehensible, imperceptible; unfit to be taken, admitted, or approved.\""
 devanagari: "अग्राह्यम्"
 iast: "Agrāhyam"
 aliases:
   - "Agrahyam"
   - "अग्राह्यम्"
-lastUpdated: "10-22-26"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "ungraspable, incomprehensible, imperceptible; unfit to be taken, admitted, or approved."
+## Meaning
+
+*Agrāhyam* means "ungraspable, incomprehensible, imperceptible; unfit to be taken, admitted, or approved."
 
 See: [Mandukya Upanishad (Verse 7)](mandukyopanisat.md)
 

@@ -1,14 +1,17 @@
 ---
-lastUpdated: "11-09-26"
 title: "Bhūtaṃ (भूतं)"
+description: "Bhūtaṃ means \"that which has been,\" \"the past\"; also \"being,\" \"existing entity,\" or \"gross element\" (from root bhū)."
 devanagari: "भूतं"
 iast: "Bhūtaṃ"
 aliases:
   - "Bhutam"
   - "भूतं"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "that which has been," "the past"; also "being," "existing entity," or "gross element" (from root *bhū*).
+## Meaning
+
+*Bhūtaṃ* means "that which has been," "the past"; also "being," "existing entity," or "gross element" (from root *bhū*).
 
 See: [Mandukya Upanishad (Verse 1)](mandukyopanisat.md) 
 

@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Ubhayatvāt (उभयत्वात्)"
+description: "Ubhayatvāt means \"on account of being the middle between the two,\" \"on account of bothness,\" \"because of being perceived in both states,\" or \"owing to two-foldness.\""
 devanagari: "उभयत्वात्"
 iast: "Ubhayatvāt"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Ubhayatvat"
 ---
 
-Meaning: "on account of being the middle between the two," "on account of bothness," "because of being perceived in both states," or "owing to two-foldness."
+## Meaning
+
+*Ubhayatvāt* means "on account of being the middle between the two," "on account of bothness," "because of being perceived in both states," or "owing to two-foldness."
 
 See: [Mandukya Upanishad (Verse 10)](mandukyopanisat.md)
 

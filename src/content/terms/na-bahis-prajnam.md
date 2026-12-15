@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Na Bahiṣ Prajñaṃ (न बहिष्प्रज्ञं)"
+description: "Na Bahiṣ Prajñaṃ means \"not consciousness outward\" or \"not conscious of external objects,\" negating waking awareness in defining Turīya (the Fourth state)."
 devanagari: "न बहिष्प्रज्ञं"
 iast: "Na Bahiṣ Prajñaṃ"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "Na Bahish Prajnam"
 ---
 
-Meaning: "not consciousness outward" or "not conscious of external objects," negating waking awareness in defining *Turīya* (the Fourth state).
+## Meaning
+
+*Na Bahiṣ Prajñaṃ* means "not consciousness outward" or "not conscious of external objects," negating waking awareness in defining *Turīya* (the Fourth state).
 
 See: [Mandukya Upanishad (Verse 7)](mandukyopanisat.md)
 

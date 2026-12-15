@@ -1,6 +1,7 @@
 ---
-lastUpdated: "10-12-26"
+lastUpdated: "12/16/26"
 title: "Iti (इति)"
+description: "Iti means \"thus\", \"so\", \"in this manner\"; an indeclinable particle marking quotations, direct speech, text conclusions, or word references."
 devanagari: "इति"
 iast: "Iti"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Iti"
 ---
 
-Meaning: "thus", "so", "in this manner"; an indeclinable particle marking quotations, direct speech, text conclusions, or word references.
+## Meaning
+
+*Iti* means "thus", "so", "in this manner"; an indeclinable particle marking quotations, direct speech, text conclusions, or word references.
 
 See: [Mandukya Upanishad (Verses 1, 8)](mandukyopanisat.md)
 

@@ -1,14 +1,17 @@
 ---
 title: "Antaryāmin (अन्तर्यामिन्)"
+description: "Antaryāmin means \"inner controller, indwelling guide, or immanent ruler\" and denotes Prājña or Īśvara."
 devanagari: "अन्तर्यामिन्"
 iast: "Antaryāmin"
 aliases:
   - "Antaryamin"
   - "अन्तर्यामिन्"
-lastUpdated: "10-23-26"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "inner controller, indwelling guide, or immanent ruler; in *Māṇḍūkya Upaniṣad* (verse 6), an epithet of *Prājña*/*Īśvara* as the inner controller of all."
+## Meaning
+
+*Antaryāmin* means "inner controller, indwelling guide, or immanent ruler; in *Māṇḍūkya Upaniṣad* (verse 6), an epithet of *Prājña*/*Īśvara* as the inner controller of all."
 
 See: [Mandukya Upanishad (Verse 6)](mandukyopanisat.md)
 

@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-09-26"
+lastUpdated: "12/16/26"
 title: "Ekī-bhūtaḥ (एकीभूतः)"
+description: "Ekī-bhūtaḥ means \"become one\" or \"unified,\" denoting the state of deep sleep where manifold experiences merge into non-differentiation."
 devanagari: "एकीभूतः"
 iast: "Ekī-bhūtaḥ"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "एकीभूतः"
 ---
 
-Meaning: "become one" or "unified," denoting the state of deep sleep where manifold experiences merge into non-differentiation.
+## Meaning
+
+*Ekī-bhūtaḥ* means "become one" or "unified," denoting the state of deep sleep where manifold experiences merge into non-differentiation.
 
 See: [Mandukya Upanishad (Verse 5)](mandukyopanisat.md)
 

@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Na Prajñā-ghanaṃ (न प्रज्ञाघनं)"
+description: "Na Prajñā-ghanaṃ means \"not a mass of consciousness\"; it negates deep sleep (Prājña) as a causal attribute of Turīya."
 devanagari: "न प्रज्ञाघनं"
 iast: "Na Prajñā-ghanaṃ"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "न प्रज्ञाघनं"
 ---
 
-Meaning: "not a mass of consciousness;" in the *Māṇḍūkya Upaniṣad*, negating the deep sleep state (*Prājña*) as a causal attribute of the non-dual Self (*Turīya*).
+## Meaning
+
+*Na Prajñā-ghanaṃ* means "not a mass of consciousness"; it negates deep sleep (*Prājña*) as a causal attribute of *Turīya*.
 
 See: [Mandukya Upanishad (Verse 7)](mandukyopanisat.md)
 

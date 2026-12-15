@@ -1,14 +1,17 @@
 ---
-lastUpdated: "10-23-26"
 title: "Apītiḥ (अपीतिः)"
+description: "Apītiḥ means \"merger, reabsorption, or place of dissolution; nominative form apītiḥ used in Māṇḍūkya Upaniṣad (verse 11) to describe becoming the place of dissolution.\""
 devanagari: "अपीतिः"
 iast: "Apītiḥ"
 aliases:
   - "अपीतिः"
   - "Apitih"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "merger, reabsorption, or place of dissolution; nominative form *apītiḥ* used in *Māṇḍūkya Upaniṣad* (verse 11) to describe becoming the place of dissolution."
+## Meaning
+
+*Apītiḥ* means "merger, reabsorption, or place of dissolution; nominative form *apītiḥ* used in *Māṇḍūkya Upaniṣad* (verse 11) to describe becoming the place of dissolution."
 
 See: [Mandukya Upanishad (Verse 11)](mandukyopanisat.md)
 

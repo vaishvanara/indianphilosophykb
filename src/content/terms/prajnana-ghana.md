@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Prajñāna-ghana (प्रज्ञानघन)"
+description: "Prajñāna-ghana means \"a mass of consciousness;\" a unified mass of consciousness characteristic of deep sleep (suṣupti), where manifold perception ceases."
 devanagari: "प्रज्ञानघन"
 iast: "Prajñāna-ghana"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Prajnana-ghana"
 ---
 
-Meaning: "a mass of consciousness;" a unified mass of consciousness characteristic of deep sleep (*suṣupti*), where manifold perception ceases.
+## Meaning
+
+*Prajñāna-ghana* means "a mass of consciousness;" a unified mass of consciousness characteristic of deep sleep (*suṣupti*), where manifold perception ceases.
 
 See: [Mandukya Upanishad (Verse 5)](mandukyopanisat.md)
 

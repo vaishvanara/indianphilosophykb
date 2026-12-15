@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Kāma (काम)"
+description: "Kāma means \"desire\" or object of desire, whose total absence defines the state of deep sleep (suṣupti) and Prājña."
 devanagari: "काम"
 iast: "Kāma"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "Kama"
 ---
 
-Meaning: "desire" or object of desire, whose total absence defines the state of deep sleep (*suṣupti*) and *Prājña*.
+## Meaning
+
+*Kāma* means "desire" or object of desire, whose total absence defines the state of deep sleep (*suṣupti*) and *Prājña*.
 
 See: [Mandukya Upanishad (Verse 5, 9)](mandukyopanisat.md)
 

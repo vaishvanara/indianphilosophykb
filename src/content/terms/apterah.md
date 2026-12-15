@@ -1,14 +1,17 @@
 ---
-lastUpdated: "10-23-26"
 title: "Apteraḥ (अप्तेरः)"
+description: "Apteraḥ means \"on account of pervasiveness or obtaining; the ablative form of āpti used in the Māṇḍūkya Upaniṣad to explain the symbol akāra ('A').\""
 devanagari: "अप्तेरः"
 iast: "Apteraḥ"
 aliases:
   - "Apterah"
   - "अप्तेरः"
+lastUpdated: "12/16/26"
 ---
 
-Meaning: "on account of pervasiveness or obtaining; the ablative form of *āpti* used in the Māṇḍūkya Upaniṣad to explain the symbol *akāra* ('A')."
+## Meaning
+
+*Apteraḥ* means "on account of pervasiveness or obtaining; the ablative form of *āpti* used in the Māṇḍūkya Upaniṣad to explain the symbol *akāra* ('A')."
 
 See: [Mandukya Upanishad (Verse 9)](mandukyopanisat.md)
 

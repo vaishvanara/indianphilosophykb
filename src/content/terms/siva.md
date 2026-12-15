@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-13-26"
+lastUpdated: "12/16/26"
 title: "Śiva (शिव)"
+description: "Śiva means \"auspicious, propitious, or gracious; in Indian philosophy, the supreme static consciousness, transcendent reality, and ultimate principle of liberation.\""
 devanagari: "शिव"
 iast: "Śiva"
 aliases:
@@ -9,7 +10,9 @@ aliases:
   - "शिव"
 ---
 
-Meaning: "auspicious, propitious, or gracious; in Indian philosophy, the supreme static consciousness, transcendent reality, and ultimate principle of liberation."
+## Meaning
+
+*Śiva* means "auspicious, propitious, or gracious; in Indian philosophy, the supreme static consciousness, transcendent reality, and ultimate principle of liberation."
 
 See: [Mandukya Upanishad (Verses 7, 12)](mandukyopanisat.md)
 

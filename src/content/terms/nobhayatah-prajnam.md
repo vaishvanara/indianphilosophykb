@@ -1,6 +1,7 @@
 ---
-lastUpdated: "11-12-26"
+lastUpdated: "12/16/26"
 title: "Nobhayataḥ-prajñaṃ (नोभयतःप्रज्ञं)"
+description: "Nobhayataḥ-prajñaṃ means \"not consciousness of both\" or \"not conscious of both internal and external objects\"; it negates intermediate cognition."
 devanagari: "नोभयतःप्रज्ञं"
 iast: "Nobhayataḥ-prajñaṃ"
 aliases:
@@ -8,7 +9,9 @@ aliases:
   - "नोभयतःप्रज्ञं"
 ---
 
-Meaning: "not consciousness of both" or "not conscious of both internal and external objects;" in the *Māṇḍūkya Upaniṣad*, negating twilight or intermediate cognition between waking and dream.
+## Meaning
+
+*Nobhayataḥ-prajñaṃ* means "not consciousness of both" or "not conscious of both internal and external objects"; it negates intermediate cognition.
 
 See: [Mandukya Upanishad (Verse 7)](mandukyopanisat.md)
 
