@@ -15,7 +15,7 @@ Where appropriate, entries connect concepts to primary sources, traditional comm
 
 ### Indian philosophical schools
 
-Classical Indian philosophical traditions are traditionally grouped into *āstika* (orthodox) systems that accept Vedic authority and *nāstika* (heterodox) systems that do not. The trailing abbreviations are provided as quick reference codes for each entry in the index.
+Classical Indian philosophical schools are traditionally grouped into *āstika* (orthodox) systems that accept Vedic authority and *nāstika* (heterodox) systems that do not. The trailing abbreviations are provided as quick reference codes for each entry in the index.
 
 #### Āstika (orthodox) traditions
 
