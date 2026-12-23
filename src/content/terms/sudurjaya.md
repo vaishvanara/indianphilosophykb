@@ -1,14 +1,14 @@
 ---
 lastUpdated: "10-12-26"
-title: "Sudurjaya (सुदुर्जय)"
-devanagari: "सुदुर्जय"
-iast: "Sudurjaya"
+title: "Sudurjayā (सुदुर्जया)"
+devanagari: "सुदुर्जया"
+iast: "Sudurjayā"
 aliases:
   - "Sudurjaya"
-  - "सुदुर्जय"
+  - "सुदुर्जया"
 ---
 
-**Sudurjaya**
+**Sudurjayā**
 Meaning: “supreme invincibility in meditation”
  
 Reference:

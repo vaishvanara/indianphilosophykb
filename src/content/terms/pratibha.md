@@ -1,14 +1,14 @@
 ---
 lastUpdated: "10-12-26"
-title: "Pratibha (प्रतिभ)"
+title: "Pratibhā (प्रतिभ)"
 devanagari: "प्रतिभ"
-iast: "Pratibha"
+iast: "Pratibhā"
 aliases:
   - "Pratibha"
   - "प्रतिभ"
 ---
 
-**Pratibha** 
+**Pratibhā** 
 Meaning: “special mental power; imaginative insight; intuition; ever creative activity or Consciousness; the spontaneous supreme "I"-consciousness; Parāśakti”
 
 Reference:

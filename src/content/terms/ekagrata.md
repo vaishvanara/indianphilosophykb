@@ -1,14 +1,14 @@
 ---
 lastUpdated: "10-12-26"
-title: "Ekāgrata (एकाग्रत)"
-devanagari: "एकाग्रत"
-iast: "Ekāgrata"
+title: "Ekāgratā (एकाग्रता)"
+devanagari: "एकाग्रता"
+iast: "Ekāgratā"
 aliases:
   - "एकाग्रत"
   - "Ekagrata"
 ---
 
-**Ekāgrata**
+**Ekāgratā**
 Translation: “one-pointedness”
  
 **A Concise Dictionary of Indian Philosophy**

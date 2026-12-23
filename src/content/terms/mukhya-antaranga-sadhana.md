@@ -1,14 +1,14 @@
 ---
 lastUpdated: "10-12-26"
-title: "Mukhya-antaraṇga-sādhana (मुख्यान्तरङ्गसाधन)"
+title: "Mukhyāntaraṅga-sādhana (मुख्यान्तरङ्गसाधन)"
 devanagari: "मुख्यान्तरङ्गसाधन"
-iast: "Mukhya-antaraṇga-sādhana"
+iast: "Mukhyāntaraṅga-sādhana"
 aliases:
   - "मुख्यान्तरङ्गसाधन"
-  - "Mukhya-antaranga-sadhana"
+  - "Mukhyaantaranga-sadhana"
 ---
 
-**Mukhya-Antaraṇga-Sādhana**
+**Mukhyāntaraṅga-sādhana**
 Meaning: "the principal proximate aid to liberation"
 Definition:
 1. According to Advaita Vedanta, the main proximate aid to liberation consists in hearing (Śravaṇa), reflection (Manana), and meditation (Nididhyāsana). After a spiritual aspirant becomes qualified (see Sādhana-Catuṣṭaya), they should hear the Upaniṣadic texts from a qualified teacher, reflect on their truth, and contemplate upon their purport. 

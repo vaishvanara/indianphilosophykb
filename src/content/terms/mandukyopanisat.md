@@ -205,7 +205,7 @@ In the state of deep sleep experience is unified, a mass of consciousness, veril
 16. [Hi - हि](hi.md) - verily  
 17. [Ānanda-Bhuk - आनन्दभुक्](ananda-bhuk.md) - enjoyer of bliss  
 18. [Ceto-Mukhaḥ - चेतोमुखः](ceto-mukhah.md) - whose mouth is consciousness  
-19. [Prajñā - प्रज्ञा](prajna.md) - wisdom/the Self in the state of deep sleep  
+19. [Prājña - प्राज्ञ](prajna.md) - wisdom/the Self in the state of deep sleep  
 20. [Tṛtīya - तृतीय](trtiya.md) - the third  
 21. [Pāda - पाद](pada.md) - quarter
 
@@ -410,7 +410,7 @@ Verily, he who knows this measures all this and becomes the place of merger/diss
 **Word-for-word meaning**
 
 1. [Suṣupta-Sthāna - सुषुप्तस्थान](susupta-sthana.md) - whose field is the state of deep sleep  
-2. [Prajñā - प्रज्ञा](prajna.md) - wisdom/the Self of the sleep state  
+2. [Prājña - प्राज्ञ](prajna.md) - wisdom/the Self of the sleep state  
 3. [Makāra - मकार](makara.md) - the letter M  
 4. [Tṛtīya - तृतीय](trtiya.md) - the third  
 5. [Mātrā - मात्रा](matra.md) - measure  

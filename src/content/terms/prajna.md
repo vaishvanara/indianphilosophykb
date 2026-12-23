@@ -1,9 +1,9 @@
 ---
 lastUpdated: "12/16/26"
-title: "Prajñā (प्रज्ञा)"
+title: "Prājña (प्राज्ञ)"
 description: "Prajñā means \"wisdom\" or \"the Self in the state of deep sleep;\" the third quarter of Ātman, representing unified consciousness in dreamless deep sleep (suṣupti)."
-devanagari: "प्रज्ञा"
-iast: "Prajñā"
+devanagari: "प्राज्ञ"
+iast: "Prājña"
 aliases:
   - "Prajna"
   - "प्रज्ञा"
@@ -19,70 +19,48 @@ See: [Mandukya Upanishad (Verses 5, 11)](mandukyopanisat.md)
 
 ## Definition
 
-In Classical Sanskrit and Vedantic literature, *Prajñā* (Sanskrit: प्रज्ञा) broadly denotes wisdom, heightened intelligence, judgment, or spiritual discernment. However, within the specific textual context of the *Māṇḍūkya Upaniṣad*, the term (along with its nominal masculine form *Prājña*, प्राज्ञ) carries a specialized technical meaning: it designates the third quarter (*pāda*) of the Self (*Ātman*), which corresponds to the state of dreamless deep sleep (*suṣupti*).
+In the structural framework of Advaita Vedānta, *Prājña* (प्राज्ञ) functions both as an adjectival term denoting a wise or conscious entity and as a specialized technical noun designating the third state or quarter (*pāda*) of Ātman presiding over deep dreamless sleep (*suṣupti*) (*Māṇḍūkya Upaniṣad*, v. 5; Grimes, 1996, s.v. "Prājña"). Literarily, the word signifies one possessed of heightened intelligence or wisdom (MacDonell, 1893, s.v. "prajñā"). Within Upaniṣadic psychology, however, *Prājña* represents the consciousness associated with the causal condition (*kāraṇa-upādhi*) of the individual soul (*jīva*), wherein all dualistic manifestations of the waking and dream states are temporarily suspended (Sadānanda, 1931, pp. 30–33).
 
-Unlike the first quarter (*Vaiśvānara*), which experiences gross external objects through the sense organs, and the second quarter (*Taijasa*), which experiences subtle internal mental impressions in dreams, *Prajñā* represents a condition where all dualistic perceptions and desires subside. In this state, cognition is no longer divided into subject and object; rather, experience becomes unified into an undifferentiated mass of consciousness (*prajñāna-ghana*). While dictionary definitions emphasize general intellect or wisdom, the *Māṇḍūkya Upaniṣad* contextualizes *Prajñā* as the unmanifested causal condition of the individual self prior to the emergence of waking and dream projections.
+Advaita Vedānta texts distinguish two primary contextual applications of *Prājña*: the microcosmic (*adhyātma*) and the macrocosmic (*adhidaiva*). Microcosmically, *Prājña* refers to the individual Self identified with the causal body (*kāraṇa-śarīra*) and the sheath of bliss (*ānandamaya-kośa*) (Nikhilananda, 1949, p. 76; Vidyāraṇya, 1912, 1.17). In this state, the sensory organs and the internal organ (*antaḥkaraṇa*) cease their outward and inward projections, dissolving into latent impression seeds (*saṁskāra*) (Sadānanda, 1931, pp. 30–33). Macrocosmically, when viewed in relation to collective ignorance (*samaṣṭi-ajñāna* or *māyā*), *Prājña* is non-different from *Īśvara*, the omniscient Lord and material and efficient cause of the universe (*Māṇḍūkya Upaniṣad*, v. 6; Śaṅkara, *Māṇḍūkyopaniṣad-bhāṣya*, v. 6; Sadānanda, 1931, p. 33).
+
+*Prājña* is distinguished from the other two empirical quarters of Ātman: *Viśva*, who experiences gross physical objects (*sthūla-bhuk*) during the waking state (*jāgrat*), and *Taijasa*, who experiences subtle mental impressions (*pravivikta-bhuk*) during the dream state (*svapna*) (*Māṇḍūkya Upaniṣad*, vv. 3–5; Potter, 1981, p. 106). Unlike *Viśva* and *Taijasa*, *Prājña* experiences neither external objects nor internal mental projections; instead, it remains unified as a mass of non-differentiated consciousness (*prajñānaghana*) and experiences blissful repose (*ānandabhuk*) through subtle ignorance (*avidyā-vṛtti*) (Śaṅkara, *Māṇḍūkyopaniṣad-bhāṣya*, v. 5).
+
 
 ---
 
 ## Etymology
 
-The Sanskrit term *Prajñā* is a feminine abstract noun formed by combining the verbal prefix *pra-* (प्र) with the verbal root *jñā* (ज्ञा).
+The Sanskrit noun *prājña* (प्राज्ञ) is a secondary nominal derivative (*taddhita*) derived from the primary abstract noun *prajñā* (प्रज्ञा, feminine noun meaning wisdom, intellect, or discrimination) (MacDonell, 1893, s.v. "prajñā"; Monier-Williams, 1899, s.v. "prājña"). The primary noun *prajñā* is formed by combining the intensifying prefix *pra-* (प्र-, indicating forward movement, priority, or excellence) with the verbal root *jñā* (ज्ञा, a Class 9 verb meaning to know, perceive, or comprehend) (MacDonell, 1893, s.v. "pra", "jñā"). The affixation of the *taddhita* suffix *aṇ* to *prajñā* causes initial vowel lengthening (*vṛddhi*) of the short vowel *a* to long *ā*, yielding *prājña* (Monier-Williams, 1899, s.v. "prājña"). Grammatically, the derived word functions as a possessive adjective (*prajñā asya asti iti prājñaḥ*, meaning "one who possesses full knowledge") or as a nominalized masculine noun designating the knower par excellence (Śaṅkara, *Māṇḍūkyopaniṣad-bhāṣya*, v. 5).
 
-- **Root:** *jñā* (ज्ञा, 9th class *Parasmaipada*/*Ātmanepada* root), meaning "to know," "to perceive," "to cognize," or "to comprehend."
-- **Prefix:** *pra-* (प्र), a direction indicator and intensifier signifying "forth," "forward," "prominently," or "exceedingly."
-- **Nominal formation:** The primary noun *prajñā* (प्रज्ञा) is formed with the feminine nominal suffix *-ā*, yielding the literal sense of "forth-knowing," "discrimination," or "higher knowledge."
-- **Derivative form:** *Prājña* (प्राज्ञ) is a secondary nominal derivative (*taddhita*) formed by the initial vowel lengthening (*vṛddhi*) of *prajñā*, functioning either as an adjective ("relating to intellect/consciousness") or as a masculine noun designating the conscious self abiding in *prajñā*.
-
-Grammatically, the prefix *pra-* heightens the root meaning of *jñā*, suggesting a primary, focused, or comprehensive capacity for cognition. However, within Advaita Vedānta exegetical tradition, this etymological sense of "heightened knowledge" is understood contextually: in deep sleep, *Prajñā* does not signify active intellectual discrimination (*buddhi-vṛtti*), but rather pure consciousness withdrawn from dualistic objects, standing as the undivided seed (*bīja*) of awareness.
+Commentators in Advaita Vedānta offer two semantic derivations for the technical use of *prājña* in the *Māṇḍūkya Upaniṣad* (Śaṅkara, *Māṇḍūkyopaniṣad-bhāṣya*, v. 5; Potter, 1981, p. 222). First, *prājña* is explained through the causal derivation *prajñātṛtvāt*, designating the Self as the all-cognizing principle that preserves continuous awareness across all three temporal states, having known both waking and dream experiences (Śaṅkara, *Māṇḍūkyopaniṣad-bhāṣya*, v. 5). Second, *prājña* is explained through the essential derivation *prajñapti-mātra-samyañcatvāt* or *prajñāna-mātra-svarūpatvāt*, designating consciousness that has returned to an undifferentiated, non-polarized state (*ghana*) devoid of specific cognitive distinctions (*viśeṣa-jñāna*) (Śaṅkara, *Māṇḍūkyopaniṣad-bhāṣya*, v. 5; Potter, 1981, p. 222).
 
 ---
 
 ## Prajñā in the Māṇḍūkya Upaniṣad
 
-In the *Māṇḍūkya Upaniṣad*, the term occurs primarily in verse 5 (defining the third quarter of Ātman) and verse 11 (correlating this quarter with the sound *M* in the sacred syllable *AUM*).
+The term *prājña* occurs explicitly in verses 5, 6, and 11 of the *Māṇḍūkya Upaniṣad*, where it defines the third quarter (*tṛtīyaḥ pādaḥ*) of Ātman. Verse 5 introduces *Prājña* within the context of deep dreamless sleep (*suṣupti*):
 
-### Textual context and verse analysis
+> Yatra supto na kañcana kāmaṁ kāmayate na kañcana svapnaṁ paśyati tat suṣuptam / suṣuptasthāno ekībhūtaḥ prajñānaghana evānandamayo hyānandabhuk cetomukhaḥ prājñas tṛtīyaḥ pādaḥ // (*Māṇḍūkya Upaniṣad*, v. 5)
 
-Verse 5 of the *Māṇḍūkya Upaniṣad* defines *Prajñā* as follows:
+Grammatically, *prājñaḥ* operates as the principal subject noun in apposition to *tṛtīyaḥ pādaḥ*, modified by six attributes that define its state (*Māṇḍūkya Upaniṣad*, v. 5; Śaṅkara, *Māṇḍūkyopaniṣad-bhāṣya*, v. 5). The first attribute, *suṣuptasthānaḥ*, specifies deep sleep as its sphere of manifestation (*Māṇḍūkya Upaniṣad*, v. 5). The second attribute, *ekībhūtaḥ* (becoming unified), indicates that the dualistic perceptions of waking and dreaming lose their distinction and merge into a single non-differentiated state, just as objects in the physical world become indistinguishable when enveloped by the darkness of night (Śaṅkara, *Māṇḍūkyopaniṣad-bhāṣya*, v. 5). The third attribute, *prajñānaghanaḥ* (a mass of consciousness entire), denotes that cognitive experiences, being forms of thought, consolidate into a single homogenous mass of awareness without internal division (Śaṅkara, *Māṇḍūkyopaniṣad-bhāṣya*, v. 5). The fourth attribute, *ānandamayaḥ*, describes *Prājña* as abounding in bliss, because the mind is temporarily freed from the friction and effort associated with subject-object duality (Śaṅkara, *Māṇḍūkyopaniṣad-bhāṣya*, v. 5). The fifth attribute, *ānandabhuk*, designates *Prājña* as the enjoyer of bliss, experiencing this effortless quietude through subtle ignorance (Śaṅkara, *Māṇḍūkyopaniṣad-bhāṣya*, v. 5; Sadānanda, 1931, p. 33). The sixth attribute, *cetomukhaḥ* (gateway to cognition), identifies *Prājña* as the causal doorway through which consciousness moves into dream and waking perceptions and into which those states return (Śaṅkara, *Māṇḍūkyopaniṣad-bhāṣya*, v. 5; Grimes, 1996, s.v. "Cetomukha").
 
-> *yatra supto na kaṃcana kāmaṃ kāmayate na kaṃcana svapnaṃ paśyati tat suṣuptam / ekībhūtaḥ prajñānaghana evānandamayo hyānandabhug cetomukhaḥ prājñas tṛtīyaḥ pādaḥ //*
-> 
-> ("That is the state of deep sleep wherein one asleep neither desires any object nor sees any dream. The third quarter is *Prajñā*, whose sphere is deep sleep, in whom all experiences become unified, who is, verily, a mass of consciousness, who is full of bliss and experiences bliss, and who is the doorway leading to the knowledge of dreaming and waking.")
+Verse 6 expands the philosophical significance of *Prājña* by equating this third quarter with the Lord of all (*Sarveśvara*), the knower of all (*Sarvajña*), the inner controller (*Antaryāmin*), the source or womb of the cosmos (*Yoni*), and the origin and dissolution of all beings (*Prabhavāpyayau*) (*Māṇḍūkya Upaniṣad*, v. 6). Verse 11 correlates *Prājña* with the sound element *M*, the third mora (*mātrā*) of the sacred syllable *AUM*, on the grounds that *M* serves as the measure (*miti*) into which the preceding sounds *A* (*Viśva*) and *U* (*Taijasa*) merge, and as the state wherein all differentiated sounds become unified (*apīti*) (*Māṇḍūkya Upaniṣad*, v. 11; Śaṅkara, *Māṇḍūkyopaniṣad-bhāṣya*, v. 11).
 
-The *Upaniṣad* establishes five key attributes of *Prajñā*:
+Gauḍapāda systematizes the Upaniṣadic teaching in his *Kārikā* by contrasting *Prājña* with *Viśva*, *Taijasa*, and *Turīya* (Gauḍapāda, *Māṇḍūkya-kārikā*, 1.11–1.15). Gauḍapāda explains that *Viśva* and *Taijasa* are bound by both cause (*kāraṇa*, non-apprehension of reality or *tattvāgrahaṇa*) and effect (*kārya*, misapprehension of reality or *anyathāgrahaṇa*) (Gauḍapāda, *Māṇḍūkya-kārikā*, 1.11). *Prājña*, however, is conditioned by cause alone (*kāraṇa-baddha*), characterized by sleep (*nidrā*, absence of knowledge of reality) without dream (*svapna*, false mental projection) (Gauḍapāda, *Māṇḍūkya-kārikā*, 1.11–1.14; Potter, 1981, p. 106). In contrast, *Turīya* (the fourth) is transcendent, unconditioned by either cause or effect, seeing all eternally without sleep or illusion (Gauḍapāda, *Māṇḍūkya-kārikā*, 1.11–1.15).
 
-1. ***Suṣuptasthāna* (सुषुप्तस्थान):** Its sphere of activity is dreamless sleep (*suṣupti*), defined by the total absence of desire (*kāma*) and dream projections (*svapna*).
-2. ***Ekībhūta* (एकीभूत):** All dualistic experiences of the waking and dream states, which are dispersed as mental modifications (*manovṛtti*), become unified and non-different, analogous to objects enveloped in the darkness of night.
-3. ***Prajñāna-ghana* (प्रज्ञानघन):** It is a homogeneous mass of consciousness without internal differentiation or subject-object division.
-4. ***Ānandamaya* and *Ānandabhuk* (आनन्दमय / आनन्दभुक्):** It is filled with bliss and experiences bliss because the mind is relieved of the exertion and suffering inherent in dualistic perception.
-5. ***Ceto-mukha* (चेतोमुख):** It serves as the gateway or doorway through which consciousness transitions into the dream and waking states.
-
-In verse 11, the *Upaniṣad* identifies *Prajñā* with the letter *M* (मकार), the third mora (*mātrā*) of *AUM*:
-
-> *suṣuptasthāno prājño makāro tṛtīyā mātrā miter apīter vā...*
-> 
-> ("*Prajñā*, whose sphere is deep sleep, is M, the third letter of AUM, because both are the measure (*miti*) and also because in them all become one (*apiti*).")
-
-It is termed *miti* ("measure") because *Prajñā* acts as the container or benchmark into which the waking (*Vaiśvānara*) and dream (*Taijasa*) states submerge during involution and from which they emerge during creation. It is termed *apiti* ("merging") because all distinctions merge into *Prajñā* during deep sleep just as the sound of *A* and *U* merge into *M* at the conclusion of chanting *AUM*.
-
-### Exegetical distinctions in later literature
-
-Advaita Vedānta literature carefully distinguishes the original Upanishadic statement from later systematic formulations:
-
-- **Gauḍapāda’s Kārikā**: Gauḍapāda clarifies the ontological status of *Prajñā* by contrasting it with the other quarters. In *Kārikā* 1.11, he notes that *Prajñā* is bound by cause alone (*kāraṇa-baddha*), defined as the non-apprehension of reality (*tattvāgrahaṇa*), whereas *Vaiśvānara* and *Taijasa* are bound by both cause and effect (non-apprehension as well as misapprehension, *anyathāgrahaṇa*). In *Kārikā* 1.12, Gauḍapāda emphasizes that while *Prajñā* knows neither self nor non-self, truth nor untruth (*prājño na kiṃcana saṃvetti*), the Fourth (*Turīya*) is ever-illumined and omniscient. Furthermore, in *Kārikā* 3.34–35, Gauḍapāda distinguishes the deep sleep of *Prajñā* from the stilled mind of a liberated sage (*jñānī*): in deep sleep, the mind collapses into a seed-state of dark ignorance (*bījabhāva*), whereas the disciplined mind of the sage becomes identical with non-dual, fearless *Brahman*.
-- **Śaṅkara’s commentary**: Śaṅkara explains that *Prajñā* is termed *ānandamaya* ("full of bliss") not because it is the unconditioned Supreme Bliss (*Parama-ānanda*), but because it is free from the agony of mental effort. Śaṅkara equates *Prajñā* with the unmanifested causal state (*avyākṛta* / *kāraṇa-śarīra*), containing the dormant seeds (*bīja*) of future *saṃsāra*.
-- **Later scholastic syntheses**: Works such as the *Tattva Bodha* and *Pañcadaśī* formalize *Prajñā* as the individual self identifying with the causal body (*kāraṇa-śarīra*) and the bliss sheath (*ānandamaya-kośa*), operating as the micro-level counterpart of *Īśvara* (the Lord presiding over unmanifested *māyā*).
+Śaṅkara's commentary emphasizes that *Prājña* represents the causal state (*kāraṇāvasthā*) of existence (Śaṅkara, *Māṇḍūkyopaniṣad-bhāṣya*, v. 6). In deep sleep, the causal seed of ignorance (*avidyā-bīja*) remains intact, which explains why the individual soul wakes again to empirical duality (Śaṅkara, *Māṇḍūkyopaniṣad-bhāṣya*, vv. 5–6). Śaṅkara clarifies that *Prājña* is called *ānandamaya* not because it is the unconditioned Absolute (*Nirguṇa-Brahman*), but because its state is free from the mental distress of waking life, reflecting bliss through the thin sheath of nescience (Śaṅkara, *Māṇḍūkyopaniṣad-bhāṣya*, v. 5).
 
 ---
 
 ## Interpretations and disputes
 
-Within Indian philosophy and Vedantic hermeneutics, several key points of interpretation surround *Prajñā*:
+Philosophical commentaries and modern scholarly analyses record three major areas of interpretation and debate concerning *Prājña* in the *Māṇḍūkya Upaniṣad*.
 
-1. **Causal ignorance vs. pure bliss**: A major interpretive discussion concerns whether *Prajñā* in deep sleep represents liberation or latent nescience (*avidyā*). Śaṅkara emphasizes in both his *Brahmasūtra-bhāṣya* (1.1.12–19) and *Māṇḍūkya-bhāṣya* that *Prajñā* is not liberation (*mukti*). Although the individual experiences bliss (*ānanda*), it is covered by a thin layer of causal ignorance (*tamo-guṇa* / *avidyā*). The fact that an individual awakes from sleep with past latent impressions (*vāsanā*) intact demonstrates that *Prajñā* is a causal state rather than final realization.
-2. ***Prajñā* vs. *Turīya***: Scholars and commentators contrast *Prajñā* (the third state) with *Turīya* (the Fourth). While both share the absence of dualistic object-perception, *Prajñā* is characterized by seed-like oblivion (*nidrā* / *tattvāgrahaṇa*), whereas *Turīya* is transcendent awareness devoid of both oblivion and error.
-3. ***Prajñā* vs. *prajñāna* and *vijñāna***: Grammatically and conceptually, Vedantic texts differentiate *Prajñā* from *Prajñāna* and *Vijñāna*. In the *Aitareya Upaniṣad* (3.1.3), *Prajñāna* refers to Consciousness itself as the ultimate reality (*Prajñānam Brahma*). In contrast, *vijñāna* often refers to empirical, differentiated knowledge or the intellectual sheath (*vijñānamaya-kośa*). In the *Māṇḍūkya Upaniṣad*, *Prajñā* specifically denotes the unified causal consciousness of deep sleep.
+First, commentators debate the exact status of the bliss (*ānanda*) experienced by *Prājña*. In his commentary on the *Brahmasūtra* (1.1.12–19), Śaṅkara addresses an opponent view (*pūrvapakṣa*) that identifies the blissful self (*ānandamaya*) with Supreme Brahman (Śivananda, 1999, pp. 117–118). Śaṅkara refutes this position, arguing that *ānandamaya* designates a finite sheath (*kośa*) subject to structural parts (head, wings, trunk) and varying degrees of pleasure (*priya*, *moda*, *pramoda*) (Śivananda, 1999, pp. 117–118). In his *Māṇḍūkyopaniṣad-bhāṣya*, Śaṅkara affirms that the bliss of *Prājña* is modal bliss (*ābhāsa*), arising from the temporary cessation of mental effort rather than the unconditioned, infinite Bliss of *Nirguṇa-Brahman* (Śaṅkara, *Māṇḍūkyopaniṣad-bhāṣya*, v. 5). Sadānanda and Vidyāraṇya support this distinction, explaining that *Prājña* enjoys reflected bliss through a subtle function of nescience (*sūkṣma-avidyā-vṛtti*) within the bliss sheath (*ānandamaya-kośa*) (Sadānanda, 1931, pp. 33–34; Vidyāraṇya, 1912, 1.64–1.68).
+
+Second, scholars and commentators examine the distinction between *Prājña* as a causal state and *Turīya* as ultimate reality. Gauḍapāda demonstrates that *Prājña* is governed by causal ignorance (*bīja-nidrā*), meaning that deep sleep does not constitute spiritual liberation (*mokṣa*) (Gauḍapāda, *Māṇḍūkya-kārikā*, 1.11–1.14; Potter, 1981, p. 106). Because the seed of ignorance persists in *Prājña*, an unawakened individual returns from sleep to empirical duality (Śaṅkara, *Māṇḍūkyopaniṣad-bhāṣya*, vv. 5–6). Liberation requires the intuitive realization of *Turīya*, which transcends both the causal seed (*kāraṇa*) and its phenomenal manifestations (*kārya*) (Gauḍapāda, *Māṇḍūkya-kārikā*, 1.11–1.15; Nikhilananda, 1949, pp. 76, 228–230).
+
+Third, Vedāntic works address the epistemic problem of how the waking ego remembers deep sleep through the statement "I slept happily, I knew nothing" (*sukham aham asvāpsam na kiñcid avediṣam*). Opponents argue that since the mind and senses do not function in deep sleep, no cognition or memory can occur (Sadānanda, 1931, pp. 33–34). Sadānanda refutes this by establishing that the Witness-Consciousness (*sākṣin*) directly illumines subtle ignorance and reflected bliss in deep sleep without the agency of the active intellect (*buddhi*) (Sadānanda, 1931, pp. 33–34). Upon waking, the intellectual sheath (*vijñānamaya-kośa*) interprets this unmediated witness-experience as a retrospective memory (Sadānanda, 1931, pp. 33–34; Vidyāraṇya, 1912, 1.64–1.65).
 
 ---
 
@@ -102,10 +80,14 @@ Within Indian philosophy and Vedantic hermeneutics, several key points of interp
 
 ## References
 
-1. MacDonell, A. A. (1893). *A Sanskrit-English Dictionary*. Longmans, Green, and Co.
-2. Nikhilananda, S. (Trans.). (1949). *The Māṇḍūkyopaniṣad with Gauḍapāda's Kārikā and Śaṅkara's Commentary*. Sri Ramakrishna Math. (Māṇḍūkya Upaniṣad Mantras 5, 11; Gauḍapāda Kārikā 1.11, 1.12, 3.34–35; Śaṅkara Bhāṣya ad loc.).
-3. Nikhilananda, S. (Trans.). (1952). *The Upanishads: Volume II (Śvetāśvatara, Praśna, and Māṇḍūkya)*. Harper & Brothers.
-4. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian Philosophies, Volume 3: Advaita Vedānta up to Śaṅkara and his Pupils*. Princeton University Press.
-5. Śāstrī, S. S. (Ed.). (n.d.). *Tattva Bodha of Śrī Śaṅkarācārya*. Sri Ramakrishna Math. (Section 13-10).
-6. Sivananda, S. (n.d.). *Brahmasūtra: Sanskrit Text, Transliteration, English Translation, and Commentary*. Divine Life Society. (Adhyāya I, Pāda 1; Adhyāya III, Pāda 2).
-7. Swahananda, S. (Trans.). (1967). *Pañcadaśī of Śrī Vidyāraṇya Svāmī*. Sri Ramakrishna Math. (Chapter I, Verses 67–71).
+- Gauḍapāda. (1949). *Māṇḍūkya-kārikā*. In S. Nikhilananda (Ed. & Trans.), *The Māṇḍūkyopaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (pp. 1–240). Sri Ramakrishna Math.
+- Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English* (Rev. ed.). State University of New York Press.
+- MacDonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green, and Co.
+- *Māṇḍūkya Upaniṣad*. (1949). In S. Nikhilananda (Ed. & Trans.), *The Māṇḍūkyopaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (pp. 1–240). Sri Ramakrishna Math.
+- Monier-Williams, M. (1899). *A Sanskrit-English dictionary*. Clarendon Press.
+- Nikhilananda, S. (Trans.). (1949). *The Upanishads: Volume I* (Katha, Isa, Kena, Mundaka). Harper & Brothers.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils*. Princeton University Press.
+- Sadānanda. (1931). *Vedāntasāra of Sadānanda* (S. Nikhilananda, Trans.). Advaita Ashrama.
+- Śaṅkara. (1949). *Māṇḍūkyopaniṣad-bhāṣya*. In S. Nikhilananda (Ed. & Trans.), *The Māṇḍūkyopaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (pp. 1–240). Sri Ramakrishna Math.
+- Śivananda, S. (1999). *Brahmasūtra: Text, transliteration, English translation and commentary*. Divine Life Society.
+- Vidyāraṇya. (1912). *Pañcadaśī* (S. Swahananda, Trans.). Sri Ramakrishna Math.

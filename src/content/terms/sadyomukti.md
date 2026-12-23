@@ -9,7 +9,7 @@ aliases:
 ---
 
 **Sadyomukti**
-Meaning: “bodiless liberation; immediately on attaining knowledge of the Self (Ātma-Jñāna), one gives up one's physical body”
+Meaning: “liberation immediately on attaining knowledge of the Self (Ātma-Jñāna), one gives up one's physical body”
 Definition: According to Advaita Vedānta, it is complete liberation from the embodied state which occurs upon realization. The embodied existence is dropped the moment liberation occurs.
  
 Reference:

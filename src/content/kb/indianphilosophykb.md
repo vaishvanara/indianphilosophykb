@@ -84,8 +84,8 @@ Classical Indian philosophical schools are traditionally grouped into *āstika* 
 19. [Kevala-jñāna (केवलज्ञान)](kevala-jnana.md) - absolute or supreme omniscience (JAI)
 20. [Māhātmya-jñāna (माहात्म्यज्ञान)](mahatmya-jnana.md) - knowledge of the divine greatness (DV)
 21. [Parā Vidyā (पराविद्या)](para-vidya.md) - supreme or higher spiritual knowledge (VED)
-22. [Prajñā (प्रज्ञा)](prajna.md) - transcendental wisdom; intuitive awareness (BUD)
-23. [Pratibha (प्रतिभा)](pratibha.md) - spontaneous intuition; insight (NYA)
+22. [Prajñā (प्रज्ञा)](prajna.md) - transcendental wisdom; intuitive awareness (VED)
+23. [Pratibhā (प्रतिभा)](pratibha.md) - spontaneous intuition; insight (NYA)
 24. [Pratibhāna-jñāna (प्रतिभानज्ञान)](pratibhana-jnana.md) - intuitive knowledge (VAI)
 25. [Sadvidyā (सद्विद्या)](sadvidya.md) - the wisdom or meditation on pure Being (*Sat*) (VED)
 26. [Sākṣātkāra (साक्षात्कार)](saksatkara.md) - direct realization; immediate perception (VED)
@@ -97,7 +97,7 @@ Classical Indian philosophical schools are traditionally grouped into *āstika* 
 32. [Tattva-jnana (तत्त्वज्ञान)](tattva-jnana.md) - knowledge of the categories (NYA)
 33. [Tattvāvabodha (तत्त्वावबोध)](tattvavabodha.md) - understanding of absolute truth (AV)
 34. [Vidyā (विद्या)](vidya.md) - higher wisdom; sacred knowledge (VED)
-35. [Vijñāna (विज्ञान)](vijnana.md) - realized knowledge; spiritual discernment (BUD)
+35. [Vijñāna (विज्ञान)](vijnana.md) - realized knowledge; spiritual discernment (VED)
 
 ### Pramāṇa (means of valid knowledge)
 
@@ -119,7 +119,7 @@ Classical Indian philosophical schools are traditionally grouped into *āstika* 
 
 1. [Akhaṇḍārtha-vākya (अखण्डार्थवाक्य)](akhandartha-vakya.md) - statement revealing indivisible or impartite meaning (AV)
 2. [Darśana (दर्शन)](darsana.md) - vision; philosophical system; worldview (VED)
-3. [Devanāgarī (देवनागरी)](devanagari.md) - an Indic script used in the Indian subcontinent (VYA)
+3. [Devanāgarī (देवनागरी)](devanagari.md) - an Indic script used in the Indian subcontinent
 4. [Sanskrita (संस्कृत)](sanskrita.md) - the classical, perfected, and well-formed ancient language known globally as Sanskrit (VYA)
 5. [Śāstra (शास्त्र)](sastra.md) - a specialized treatise (PM)
 6. [Siddhārtha-vākya (सिद्धार्थवाक्य)](siddhartha-vakya.md) - statement asserting an already existent fact or reality (AV)
@@ -151,7 +151,8 @@ Classical Indian philosophical schools are traditionally grouped into *āstika* 
 11. [Khyāti (ख्याति)](khyati.md) - theory of perceptual error;  cognitive apprehension (NYA)
 12. [Saṃsarga-abheda (संसर्गाभेद)](samsarga-abheda.md) - relation of non-duality (AV)
 13. [Satkāraṇa-vāda (सत्कारणवाद)](satkarana-vada.md) - the theory that cause alone exists (AV)
-14. [Vivarta-vāda (विवर्तवाद)](vivarta-vada.md) - the theory of apparent change or phenomenal appearance (AV)
+14. [Svabhāva-vāda (स्वभाववाद)](svabhava.md) - the theory of natural causality (CAR)
+15. [Vivarta-vāda (विवर्तवाद)](vivarta-vada.md) - the theory of apparent change or phenomenal appearance (AV)
 
 ### Śabda (sound)
 
@@ -165,7 +166,7 @@ Classical Indian philosophical schools are traditionally grouped into *āstika* 
 
 **The four stages of Śabda (sound)**
 
-1. [Parā (परा)](para.md) - supreme sound (VYA)
+1. [Parā (परा)](para.md) - supreme sound (PRA)
 2. [Paśyantī (पश्यन्ती)](pasyanti.md) - visible sound (VYA)
 3. [Madhyama (मध्यमा)](madhyama.md) - middle sound (VYA)
 4. [Vaikharī (वैखरी)](vaikhari.md) - manifest sound (VYA)
@@ -188,7 +189,7 @@ Classical Indian philosophical schools are traditionally grouped into *āstika* 
 
 *Terms defining the fundamental, birthless, and non-dual nature of the supreme existence*
 
-1. [Adhiṣṭāna (अधिष्टान)](adhistana.md) - substratum; underlying ground; foundation (AV)
+1. [Adhiṣṭhāna (अधिष्ठान)](adhistana.md) - substratum; underlying ground; foundation (AV)
 2. [Advaita (अद्वैत)](advaita.md) - non-dual (AV)
 3. [Advayam-ajātam (अद्वयमजातम्)](advayam-ajatam.md) - the birthless non-dual reality (AV)
 4. [Ānanda (आनन्द)](ananda.md) - bliss, absolute joy, or spiritual happiness (VED)
@@ -204,7 +205,6 @@ Classical Indian philosophical schools are traditionally grouped into *āstika* 
 14. [Saccidānanda (सच्चिदानन्द)](saccidananda.md) - existence-consciousness-bliss (VED)
 15. [Sat (सत्)](sat.md) - being (VED)
 16. [Sattā (सत्ता)](satta.md) - reality (VAI)
-17. [Svabhāva (स्वभाव)](svabhava.md) - essential nature; innate character (CAR)
 
 **Transcendental attributes and attributes of perfection**
 
@@ -244,9 +244,9 @@ Classical Indian philosophical schools are traditionally grouped into *āstika* 
 5. [Kaivalya (कैवल्य)](kaivalya.md) - isolation (SAM)
 6. [Mokṣa (मोक्ष)](moksa.md) - liberation (VED)
 7. [Niravadhikaiśvarya (निरवधिकैश्वर्य)](niravadhikaisvarya.md) - infinite glory (VV)
-8. [Sadyomukti (सद्योमुक्ति)](sadyomukti.md) - bodiless liberation (AV)
+8. [Sadyomukti (सद्योमुक्ति)](sadyomukti.md) - immediate liberation (AV)
 9. [Sāyujya (सायुज्य)](sayujya.md) - united with God (VED)
-10. [Sthitaprajñā (स्थितप्रज्ञा)](sthitaprajna.md) - one established in steadfast wisdom; steady-minded sage (VED)
+10. [Sthitaprajña (स्थितप्रज्ञ)](sthitaprajna.md) - one established in steadfast wisdom; steady-minded sage (VED)
 11. [Vibhūti (विभूति)](vibhuti.md) - divine glory (YOG)
 
 ### Tattva (principle)
@@ -260,7 +260,7 @@ See: [Tattva (तत्त्व)](tattva.md) - principle (SAM)
 
 **Tattva in Sāṅkhya**
 
-1. [Tanmātra (तन्मात्र)](tanmatra.md) - the twenty-five subtle essences (SAM)
+1. [Tanmātra (तन्मात्र)](tanmatra.md) - the five subtle essences (SAM)
 2. [Mahābhūta (महाभूत)](mahabhuta.md) - the five great elements (SAM)
 3. [Karmendriya (कर्मेन्द्रिय)](karmendriya.md) - the five organs of action (SAM)
 4. [Jñānendriya (ज्ञानेन्द्रिय)](jnanendriya.md) - the five organs of knowledge (SAM)
@@ -296,7 +296,7 @@ See: [Brahmapada (ब्रह्मपद)](brahmapada.md) - the abode of *Brah
 
 1. [Vaiśvānara (वैश्वानर)](vaisvanara.md) - the Self in the waking state (VED)
 2. [Taijasa (तैजस)](taijasa.md) - the Self in the dream state (VED)
-3. [Prajñā (प्रज्ञा)](prajna.md) - wisdom; intuitive wisdom; gnosis; the Self in deep sleep (VED)
+3. [Prājña (प्राज्ञ)](prajna.md) - wisdom; intuitive wisdom; gnosis; the Self in deep sleep (VED)
 4. [Turīya (तुरीय)](turiya.md) - the fourth; supreme reality (VED)
 
 ### Sṛṣṭi (creation and cosmic emanation)
@@ -304,25 +304,26 @@ See: [Brahmapada (ब्रह्मपद)](brahmapada.md) - the abode of *Brah
 *Terms describing the origin, structures, and primordial states of the manifested universe*
 
 1. [Abhinnanimittopadāna (अभिन्ननिमित्तोपादान)](abhinnanimittopadana.md) - non-different material and efficient cause (AV)
-2. [Bindu (बिन्दु)](bindu.md) - the primal point of manifestation (PRA)
-3. [Brahmāṇḍa (ब्रह्माण्ड)](brahmanda.md) - the cosmic egg; universe (VED)
-4. [Hiraṇyagarbha (हिरण्यगर्भ)](hiranyagarbha.md) - the golden womb; cosmic subtle mind (VED)
-5. [Jagat (जगत्)](jagat.md) - the moving, changing world (VED)
-6. [Nāma (नाम)](nama.md) - name; designation (VED)
-7. [Nāmarūpa (नामरूप)](namarupa.md) - name and form; the phenomenal world (VED)
-8. [Pariṇāma (परिणाम)](parinama.md) - transformation; actual modification (SAM)
-9. [Prakṛti (प्रकृति)](prakrti.md) - primordial nature; root matter (SAM)
-10. [Sṛṣṭi (सृष्टि)](srsti.md) - creation; manifestation (VED)
-11. [Yoniḥ (योनिः)](yonih.md) - the cosmic matrix; source of origin (VED)
+2. [Aliṅga (अलिङ्ग)](alinga.md) - without any characteristic (SAM)
+3. [Bindu (बिन्दु)](bindu.md) - the primal point of manifestation (PRA)
+4. [Brahmāṇḍa (ब्रह्माण्ड)](brahmanda.md) - the cosmic egg; universe (VED)
+5. [Hiraṇyagarbha (हिरण्यगर्भ)](hiranyagarbha.md) - the golden womb; cosmic subtle mind (VED)
+6. [Jagat (जगत्)](jagat.md) - the moving, changing world (VED)
+7. [Nāma (नाम)](nama.md) - name; designation (VED)
+8. [Nāmarūpa (नामरूप)](namarupa.md) - name and form; the phenomenal world (VED)
+9. [Pariṇāma (परिणाम)](parinama.md) - transformation; actual modification (SAM)
+10. [Prakṛti (प्रकृति)](prakrti.md) - primordial nature; root matter (SAM)
+11. [Sṛṣṭi (सृष्टि)](srsti.md) - creation; manifestation (VED)
+12. [Yoniḥ (योनिः)](yonih.md) - the cosmic matrix; source of origin (VED)
 
 ### Pralaya and vināśa (dissolution, decay, and destruction)
 
 *Terms describing the cosmic dissolution, destruction, and return of the universe into latency*
 
-1. [Ātyantika-pralaya (आत्यन्तिकप्रलय)](atyantika-pralaya.md) - absolute; ultimate dissolution (VED)
-2. [Mahāpralaya (महाप्रलय)](mahapralaya.md) - the great cosmic dissolution (SAM)
+1. [Ātyantika-pralaya (आत्यन्तिकप्रलय)](atyantika-pralaya.md) - absolute, ultimate dissolution; individual liberation from bondage (VED)
+2. [Mahāpralaya (महाप्रलय)](mahapralaya.md) - the great cosmic dissolution at the end of a cosmic cycle (VED)
 3. [Mahāśūnya (महाशून्य)](mahasunya.md) - the great void; pre-creation emptiness (VIR)
-4. [Pralaya (प्रलय)](pralaya.md) - periodical dissolution (SAM)
+4. [Pralaya (प्रलय)](pralaya.md) - periodical cosmic dissolution (VED)
 5. [Prapañcanāśana (प्रपञ्चनाशन)](prapancanasana.md) - destruction of the world of multiplicity (AV)
 6. [Saṃhāra (संहार)](samhara.md) - withdrawal; destruction of manifestation (SS)
 7. [Vināśa (विनाश)](vinasa.md) - destruction; decay (VAI)
@@ -331,16 +332,17 @@ See: [Brahmapada (ब्रह्मपद)](brahmapada.md) - the abode of *Brah
 
 *Terms describing the fundamental forces, divine powers, and temporal dimensions driving existence*
 
-1. [Ānanda Śakti (आनन्दशक्ति)](ananda-sakti.md) - the power of bliss (PRA)
-2. [Ānandamaya (आनन्दमय)](anandamaya.md) - consisting of bliss; the bliss sheath (VED)
-3. [Āvaraṇa (आवरण)](avarana.md) - veiling power; concealment of reality (AV)
-4. [Kāla (काल)](kala.md) - time; death; cosmic process (VAI)
-5. [Mahāmāyā (महामाया)](mahamaya.md) - the great illusion; cosmic creative energy (SS)
-6. [Māyā (माया)](maya.md) - cosmic illusion; the inexplicable power of appearance (VED)
-7. [Māyā Śakti (मायाशक्ति)](maya-sakti.md) - the power of cosmic illusion (AV)
-8. [Mūlāvidyā (मूलविद्या)](mulavidya.md) - primal ignorance; root nescience (AV)
-9. [Saṃsāra (संसार)](samsara.md) - worldly transmigratory existence; the cycle of rebirth (VED)
-10. [Trikāla (त्रिकाल)](trikala.md) - the three time dimensions: past, present, and future (VED)
+1. [Ajñāna (अज्ञान)](ajnana.md) - ignorance; nescience (VED)
+2. [Ānanda Śakti (आनन्दशक्ति)](ananda-sakti.md) - the power of bliss (PRA)
+3. [Ānandamaya (आनन्दमय)](anandamaya.md) - consisting of bliss; the bliss sheath (VED)
+4. [Āvaraṇa (आवरण)](avarana.md) - veiling power; concealment of reality (AV)
+5. [Kāla (काल)](kala.md) - time; death; cosmic process (VAI)
+6. [Mahāmāyā (महामाया)](mahamaya.md) - the great illusion; cosmic creative energy (SS)
+7. [Māyā (माया)](maya.md) - cosmic illusion; the inexplicable power of appearance (VED)
+8. [Māyā Śakti (मायाशक्ति)](maya-sakti.md) - the power of cosmic illusion (AV)
+9. [Mūlāvidyā (मूलविद्या)](mulavidya.md) - primal ignorance; root nescience (AV)
+10. [Saṃsāra (संसार)](samsara.md) - worldly transmigratory existence; the cycle of rebirth (VED)
+11. [Trikāla (त्रिकाल)](trikala.md) - the three time dimensions: past, present, and future (VED)
 
 ---
 
@@ -366,15 +368,14 @@ See: [Brahmapada (ब्रह्मपद)](brahmapada.md) - the abode of *Brah
 
 *The unchanging witness-consciousness and its inherent luminous characteristics*
 
-1. [Aliṅga (अलिङग)](alinga.md) - without any characteristic (SAM)
-2. [Cid-ābhāsa (चिदाभास)](cid-abhasa.md) - reflected consciousness; reflection of pure awareness in the intellect (AV)
-3. [Cidākāśa (चिदाकाश)](cidakasa.md) - space of pure consciousness; mental; spiritual ether (AV)
-4. [Cit (चित्)](cit.md) - pure consciousness; awareness (VED)
-5. [Jyotiṣmatī (ज्योतिष्मती)](jyotismati.md) - effulgent (YOG)
-6. [Praśānta-vāhitā (प्रशान्तवाहिता)](prasanta-vahita.md) - continuity of a tranquil state of mind (YOG)
-7. [Prakāśa (प्रकाश)](prakasa.md) - luminosity; self-shining awareness (PRA)
-8. [Sākṣi-caitanyah (साक्षिचैतन्यः)](saksi-caitanyah.md) - witness-consciousness (AV)
-9. [Sākṣin (साक्षिन्)](saksin.md) - the subjective Witness (AV)
+1. [Cid-ābhāsa (चिदाभास)](cid-abhasa.md) - reflected consciousness; reflection of pure awareness in the intellect (AV)
+2. [Cidākāśa (चिदाकाश)](cidakasa.md) - space of pure consciousness; mental; spiritual ether (AV)
+3. [Cit (चित्)](cit.md) - pure consciousness; awareness (VED)
+4. [Jyotiṣmatī (ज्योतिष्मती)](jyotismati.md) - effulgent (YOG)
+5. [Praśānta-vāhitā (प्रशान्तवाहिता)](prasanta-vahita.md) - continuity of a tranquil state of mind (YOG)
+6. [Prakāśa (प्रकाश)](prakasa.md) - luminosity; self-shining awareness (PRA)
+7. [Sākṣi-caitanyah (साक्षिचैतन्यः)](saksi-caitanyah.md) - witness-consciousness (AV)
+8. [Sākṣin (साक्षिन्)](saksin.md) - the subjective Witness (AV)
 
 ### Antaḥ-karaṇa (internal instruments)
 
@@ -413,29 +414,33 @@ See: [Antaḥ-kāraṇa (अन्तःकारण)](antah-karana.md) - intern
 
 *States of deep concentration, cognitive refinement, and unitive absorption traditionally mapped in Classical Yoga (Patañjali's Yogasūtras), organized from initial mental concentration to ultimate seedless liberation*
 
-1. [Ekāgrata (एकाग्रत)](ekagrata.md) - one-pointedness (YOG)
+See: [Samādhi (समाधि)](samadhi.md) - complete absorption (YOG)
+
+**Preparatory & Sabīja (seeded absorption)**
+
+1. [Ekāgratā (एकाग्रता)](ekagrata.md) - one-pointedness (YOG)
 2. [Samāpatti (समापत्ति)](samapatti.md) - the state of becoming one (YOG)
-3. [Sabīja (सबीज)](sabija.md) - with seed (YOG)
+3. [Sabīja (सबीज)](sabija.md) - *Samādhi* with seed (YOG)
 4. [Savitarkā (सवितर्का)](savitarka.md) - with reasoning (YOG)
 5. [Nirvitarkā (निर्वितर्का)](nirvitarka.md) - without reasoning (YOG)
 6. [Savicārā (सविचारा)](savicara.md) - with judgment (YOG)
 7. [Nirvicārā (निर्विचारा)](nirvicara.md) - without enquiry (YOG)
 8. [Dharma-megha-samādhi (धर्ममेघसमाधि)](dharma-megha-samadhi.md) - the final state of one-pointedness (YOG)
-9. [Nirālambana (निरालम्बन)](niralambana.md) - without support (YOG)
-10. [Samādhi (समाधि)](samadhi.md) - complete absorption (YOG)
-11. [Sabīja (सबीज)](sabija.md) - *Samādhi* with seed (YOG)
-12. [Nirbīja (निर्बीज)](nirbija.md) - *Samādhi* without seed (YOG)
+
+**Nirbīja (seedless absorption)**
+
+1. [Nirālambana (निरालम्बन)](niralambana.md) - without support (YOG)
+2. [Nirbīja (निर्बीज)](nirbija.md) - *Samādhi* without seed (YOG)
 
 ### Kleśa (affliction)
 
 See: [Kleśa (क्लेश)](klesa.md) - affliction (YOG)
 
 1. [Avidyā (अविद्या)](avidya.md) - ignorance (YOG)
-2. [Ajñāna (अज्ञान)](ajnana.md) - ignorance; nescience (VED)
-3. [Asmitā (अस्मिता)](asmita.md) - I-am-ness (YOG)
-4. [Rāgaḥ (रागः)](ragah.md) - attraction (YOG)
-5. [Dveṣaḥ (द्वेषः)](dvesah.md) - aversion (YOG)
-6. [Abhiniveśāḥ (अभिनिवेशाः)](abhinivesah.md) - cinging to life or fear of death (YOG)
+2. [Asmitā (अस्मिता)](asmita.md) - I-am-ness (YOG)
+3. [Rāgaḥ (रागः)](ragah.md) - attraction (YOG)
+4. [Dveṣaḥ (द्वेषः)](dvesah.md) - aversion (YOG)
+5. [Abhiniveśāḥ (अभिनिवेशाः)](abhinivesah.md) - clinging to life or fear of death (YOG)
 
 ### Icchā-śakti (will power)
 
@@ -483,9 +488,9 @@ See: [Kośa (कोश)](kosa.md) - sheath (VED)
 4. [Vijñānamaya-kośa (विज्ञानमयकोश)](vijnanamaya-kosa.md) - the sheath of the intellect; part of *Sūkṣma-Śarīra* (VED)
 5. [Annamaya-kośa (अन्नमयकोश)](annamaya-kosa.md) - the sheath of food; *Sthūla-Śarīra* (VED)
 
-### Bahya-kāraṇa (external instruments)
+### Bāhya-karaṇa (external instruments)
 
-See: [Bahya-kāraṇa (बाह्यकारण)](bahya-karana.md) - external instruments (SAM)
+See: [Bāhya-karaṇa (बाह्यकरण)](bahya-karana.md) - external instruments (SAM)
 
 [Jñānendriya (ज्ञानेन्द्रिय)](jnanendriya.md) - organs of knowledge (SAM)
 
@@ -561,7 +566,7 @@ See: [Kuṇḍalinī (कुण्डलिनी)](kundalini.md) - coiled snake
 6. [Mantra (मन्त्र)](mantra.md) - sacred word or hymn (VED)
 7. [Mantra Yoga (मन्त्र योग)](mantra-yoga.md) - the *Yoga* of the divine word (YOG)
 8. [Mauna (मौन)](mauna.md) - silence (VED)
-9. [Mukhya-antaraṇga-sādhana (मुख्यान्तरङ्गसाधन)](mukhya-antaranga-sadhana.md) - the principal proximate aid to liberation (AV)
+9. [Mukhyāntaraṅga-sādhana (मुख्यान्तरङ्गसाधन)](mukhya-antaranga-sadhana.md) - the principal proximate aid to liberation (AV)
 10. [Nididhyāsana (निदिध्यासन)](nididhyasana.md) - meditation (VED)
 11. [Nididhyāsitavya (निदिध्यासितव्य)](nididhyasitavya.md) - that should be meditated upon, i.e. *Brahman* (VED)
 12. [Nirguṇopāsana (निर्गुणोपासन)](nirgunopasana.md) - contemplation or meditation on the attribute-less *Brahman* (AV)
@@ -629,7 +634,7 @@ See: [Kuṇḍalinī (कुण्डलिनी)](kundalini.md) - coiled snake
 10. [Kṣānti (क्षान्ति)](ksanti.md) - forbearance (BUD)
 11. [Maitrī (मैत्री)](maitri.md) - friendliness (BUD)
 12. [Mārdava (मार्दव)](mardava.md) - kindness (JAI)
-13. [Mudita]( mudita.md) - joy (BUD)
+13. [Mudita (मुदित)](mudita.md) - joy (BUD)
 14. [Mumukṣutva (मुमुक्षुत्व)](mumuksutva.md) - a burning desire for liberation (AV)
 15. [Samarpaṇa (समर्पण)](samarpana.md) - surrender to God (SV)
 16. [Saumanasya (सौमनस्य)](saumanasya.md) - causing gladness or cheerfulness of mind (YOG)
@@ -755,7 +760,7 @@ See: [Mahāvākya (महावाक्य)](mahavakya.md) - great saying (VED)
 23. [Parameśvara (परमेश्वर)](paramesvara.md) - the Supreme Lord (VED)
 24. [Paśupati (पशुपति)](pasupati.md) - Lord of individuals; Lord Shiva; Lord of animals (PAS)
 25. [Rādhā (राधा)](radha.md) - the consort of Krishna (AB)
-26. [Sadaśiva (सदशिव)](sadasiva.md) - the eternally auspicious One; A name for Lord Shiva (SS)
+26. [Sadāśiva (सदाशिव)](sadasiva.md) - the eternally auspicious One; A name for Lord Shiva (SS)
 27. [Sarasvatī (सरस्वती)](sarasvati.md) - the goddess of wisdom (VED)
 28. [Sarveśvaraḥ (सर्वेश्वरः)](sarvesvarah.md) - Lord of all (VED)
 29. [Sādhu (साधु)](sadhu.md) - a monk or ascetic (VED)
@@ -782,5 +787,5 @@ See: [Mahāvākya (महावाक्य)](mahavakya.md) - great saying (VED)
 10. [Divya Cakṣuḥ (दिव्य चक्षुः)](divya-caksuh.md) - divine eye (BUD)
 11. [Nirvāṇa (निर्वाण)](nirvana.md) - extinguishing (BUD)
 12. [Sādhumati (साधुमति)](sadhumati.md) - good intelligence; excellent discernment (BUD)
-13. [Sudurjaya (सुदुर्जय)](sudurjaya.md) - hard to conquer; very difficult to overcome (BUD)
+13. [Sudurjayā (सुदुर्जया)](sudurjaya.md) - hard to conquer; very difficult to overcome (BUD)
 14. [Tathāgata (तथागत)](tathagata.md) - thus gone; thus come; one who has attained suchness (BUD)

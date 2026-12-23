@@ -1,11 +1,11 @@
 ---
-title: "Adhiṣṭāna (अधिष्ठान)"
+title: "Adhiṣṭhāna (अधिष्ठान)"
 description: "The unmoving substrate, locus, or ground underlying all action, illusion, and world-appearance."
 devanagari: "अधिष्ठान"
-iast: "Adhiṣṭāna"
+iast: "Adhiṣṭhāna"
 aliases:
-  - "Adhistana"
-  - "Adhishtana"
+  - "Adhisthana"
+  - "Adhishthana"
   - "अधिष्ठान"
 lastUpdated: "12-16-26"
 ---

@@ -1,18 +1,18 @@
 ---
 lastUpdated: "10-12-26"
-title: "Bahya-kāraṇa (बह्यकारण)"
-devanagari: "बह्यकारण"
-iast: "Bahya-kāraṇa"
+title: "Bāhya-karaṇa (बाह्यकरण)"
+devanagari: "बाह्यकरण"
+iast: "Bāhya-karaṇa"
 aliases:
   - "Bahya-karana"
   - "बह्यकारण"
 ---
 
-**Bahya-Kāraṇa** 
+**Bāhya-karaṇa** 
 Meaning: "External Instruments"
 
-**Bahya-Kāraṇa as defined in The Serpent Power (Arthur Avalon)**
-"Sensations aroused by sense-objects are experienced by means of the outer instruments (Bahya-Kāraṇa) of the Lord of the body, or senses (Indriya), which are the gateways through which the Jīva receives worldly experience. These are ten in number, and are of two classes: viz., the five organs of sensation or perception (Jñānendriya), or ear (hearing), skin (feeling by touch), eye (sight), tongue (taste), and nose (smell); and the five organs of action (Karmendriya), which are the reactive response which the self makes to sensation — namely, mouth, hands, legs, anus, and genitals, whereby speaking, grasping, walking, excretion, and procreation are performed, and through which effect is given to the Jīva's desires. These are afferent and efferent impulses respectively. 
+**Bāhya-karaṇa as defined in The Serpent Power (Arthur Avalon)**
+"Sensations aroused by sense-objects are experienced by means of the outer instruments (Bāhya-karaṇa) of the Lord of the body, or senses (Indriya), which are the gateways through which the Jīva receives worldly experience. These are ten in number, and are of two classes: viz., the five organs of sensation or perception (Jñānendriya), or ear (hearing), skin (feeling by touch), eye (sight), tongue (taste), and nose (smell); and the five organs of action (Karmendriya), which are the reactive response which the self makes to sensation — namely, mouth, hands, legs, anus, and genitals, whereby speaking, grasping, walking, excretion, and procreation are performed, and through which effect is given to the Jīva's desires. These are afferent and efferent impulses respectively. 
 
 The Indriya, or sense, is not the physical organ, but the faculty of mind operating through that organ as its instrument. The outward sense-organs are the usual means whereby on the physical plane the functions of hearing and so forth are accomplished. But as they are mere instruments and their power is derived from the mind, a Yogi may accomplish by the mind only all that may be done by means of these physical organs without the use of the latter. 
 

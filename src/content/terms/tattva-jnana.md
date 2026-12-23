@@ -1,8 +1,8 @@
 ---
 lastUpdated: "10-12-26"
-title: "Tattva-jnana (तत्त्वज्ञान)"
+title: "Tattva-jñāna (तत्त्वज्ञान)"
 devanagari: "तत्त्वज्ञान"
-iast: "Tattva-jnana"
+iast: "Tattva-jñāna"
 aliases:
   - "Tattva-jnana"
   - "तत्त्वज्ञान"

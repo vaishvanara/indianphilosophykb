@@ -1,15 +1,15 @@
 ---
 lastUpdated: "10-12-26"
-title: "Sadaśiva (सदशिव)"
-devanagari: "सदशिव"
-iast: "Sadaśiva"
+title: "Sadāśiva (सदाशिव)"
+devanagari: "सदाशिव"
+iast: "Sadāśiva"
 aliases:
   - "Sadasiva"
   - "Sadashiva"
-  - "सदशिव"
+  - "सदाशिव"
 ---
 
-**Sadaśiva**
+**Sadāśiva**
 Meaning: “eternally happy or prosperous”
 Definition: A name for Siva, the eternally auspicious One. 
  
