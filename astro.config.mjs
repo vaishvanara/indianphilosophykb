@@ -1,4 +1,5 @@
 import { defineConfig } from 'astro/config';
+import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 import { unified } from '@astrojs/markdown-remark';
 import { visit } from 'unist-util-visit';
@@ -77,6 +78,8 @@ function rehypeExternalLinks() {
 export default defineConfig({
   site: 'https://vaishvanara.github.io',
   base: '/indianphilosophykb',
+
+  integrations: [sitemap()],
 
   devToolbar: {
     enabled: false,
