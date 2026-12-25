@@ -1,7 +1,7 @@
 ---
-title: "Māhātmya-jñāna (महात्म्यज्ञान)"
+title: "Mahātmya-jñāna (महात्म्यज्ञान)"
 devanagari: "महात्म्यज्ञान"
-iast: "Māhātmya-jñāna"
+iast: "Mahātmya-jñāna"
 aliases:
   - "महात्म्यज्ञान"
   - "Mahatmya-jnana"
@@ -10,13 +10,13 @@ lastUpdated: "12-25-26"
 
 ## Meaning
 
-_Māhātmya-jñāna_ refers to the profound knowledge of divine majesty, infinite power, and divine perfection that inspires unshakeable devotion in Dvaita Vedānta.
+_Mahātmya-jñāna_ refers to the profound knowledge of divine majesty, infinite power, and divine perfection that inspires unshakeable devotion in Dvaita Vedānta.
 
 ---
 
 ## Definition
 
-In ordinary Sanskrit usage, the compound _māhātmya-jñāna_ denotes the cognitive awareness or apprehension of greatness, majesty, grandeur, and noble attributes. The initial component _māhātmya_ signifies magnitude, glory, sublimity, or exalted status, while _jñāna_ signifies knowledge, comprehension, or consciousness (MacDonell, n.d., s.v. "jñāna").
+In ordinary Sanskrit usage, the compound _mahātmya-jñāna_ denotes the cognitive awareness or apprehension of greatness, majesty, grandeur, and noble attributes. The initial component _māhātmya_ signifies magnitude, glory, sublimity, or exalted status, while _jñāna_ signifies knowledge, comprehension, or consciousness (MacDonell, n.d., s.v. "jñāna").
 
 In Indian philosophical literature, particularly within Vedāntic theology, the term acquires an extended technical definition. It denotes the structured, reflective knowledge of the supreme majesty and absolute perfection of the Personal God (_Īśvara_ or Viṣṇu). This knowledge encompasses God as the possessor of infinite auspicious attributes (_ananta-kalyāṇa-guṇa_), the sole independent reality (_svatantra_), the creator, sustainer, and dissolver of the universe, and the ultimate source of all grace (Nikhilananda, n.d., p. 24).
 
