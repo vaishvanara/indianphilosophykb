@@ -90,7 +90,7 @@ In the Advaita Vedānta tradition of Śaṅkara and Gauḍapāda, *na prajñaṃ
 
 ## References
 
-1. MacDonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green, and Co.
-2. Nikhilananda, S. (Trans.). (1952). *The Upanishads: A new translation* (Vol. 2). Harper & Brothers.
-3. Nikhilananda, S. (Trans.). (1955). *The Mandikyopanishad with Gaudapada's Karika and Sankara's commentary*. Advaita Ashrama.
-4. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils*. Princeton University Press.
+- MacDonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green, and Co.
+- Nikhilananda, S. (Trans.). (1952). *The Upanishads: A new translation* (Vol. 2). Harper & Brothers.
+- Nikhilananda, S. (Trans.). (1955). *The Mandikyopanishad with Gaudapada's Karika and Sankara's commentary*. Advaita Ashrama.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils*. Princeton University Press.

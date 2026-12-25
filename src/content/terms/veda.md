@@ -78,12 +78,12 @@ Furthermore, unlike dualistic (*Dvaita*) or qualified non-dualistic (*Viśiṣ�
 
 ## References
 
-1. MacDonell, A. A. (1893). *A Sanskrit-English dictionary with transliterated Devanagari alphabet, etymology, and cognate terms throughout* (Headwords: *veda*, *vid*, *vedānta*, pp. 272, 282–283, 298). Longmans, Green, and Co.
-2. Monier-Williams, M. (1877). *A practical grammar of the Sanskrit language* (4th ed., p. 127). Clarendon Press.
-3. Nikhilananda, S. (Trans.). (1952). *The Upanishads: Vol. 2. Śvetāśvatara, Praśna, and Māṇḍūkya with Gauḍapāda's Kārikā and Śaṅkarācārya's commentary* (Māṇḍūkya Upaniṣad with Gauḍapāda Kārikā and Śaṅkara Bhāṣya 3.1, 3.14). Harper & Brothers.
-4. Nikhilananda, S. (Trans.). (1956). *The Upanishads: Vol. 3. Aitareya and Bṛhadāraṇyaka with Śaṅkarācārya's commentary* (Bṛhadāraṇyaka Upaniṣad 2.4.10, p. 46). Harper & Brothers.
-5. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils* (pp. 564–565). Princeton University Press; Motilal Banarsidass.
-6. Sadananda, S. (1949). *Vedāntasāra: Sanskrit text with English translation and notes* (S. Nikhilananda, Trans.; p. 3). Advaita Ashrama.
-7. Śaṅkarācārya. (1978). *Upadeśasāhasrī: A thousand teachings* (S. Jagadananda, Trans.; 18.174–178). Sri Ramakrishna Math.
-8. Śaṅkarācārya. (1979). *Vivekacūḍāmaṇi* (A. P. Caitanya, Trans.; vv. 475–476). Advaitin.net.
-9. Sivananda, S. (1999). *Brahma Sutras: Sanskrit text, transliteration, word-for-word meaning, English translation, and commentary* (Brahma Sūtras 1.3.28–29, 1.4.23). Divine Life Society.
+- MacDonell, A. A. (1893). *A Sanskrit-English dictionary with transliterated Devanagari alphabet, etymology, and cognate terms throughout* (Headwords: *veda*, *vid*, *vedānta*, pp. 272, 282–283, 298). Longmans, Green, and Co.
+- Monier-Williams, M. (1877). *A practical grammar of the Sanskrit language* (4th ed., p. 127). Clarendon Press.
+- Nikhilananda, S. (Trans.). (1952). *The Upanishads: Vol. 2. Śvetāśvatara, Praśna, and Māṇḍūkya with Gauḍapāda's Kārikā and Śaṅkarācārya's commentary* (Māṇḍūkya Upaniṣad with Gauḍapāda Kārikā and Śaṅkara Bhāṣya 3.1, 3.14). Harper & Brothers.
+- Nikhilananda, S. (Trans.). (1956). *The Upanishads: Vol. 3. Aitareya and Bṛhadāraṇyaka with Śaṅkarācārya's commentary* (Bṛhadāraṇyaka Upaniṣad 2.4.10, p. 46). Harper & Brothers.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils* (pp. 564–565). Princeton University Press; Motilal Banarsidass.
+- Sadananda, S. (1949). *Vedāntasāra: Sanskrit text with English translation and notes* (S. Nikhilananda, Trans.; p. 3). Advaita Ashrama.
+- Śaṅkarācārya. (1978). *Upadeśasāhasrī: A thousand teachings* (S. Jagadananda, Trans.; 18.174–178). Sri Ramakrishna Math.
+- Śaṅkarācārya. (1979). *Vivekacūḍāmaṇi* (A. P. Caitanya, Trans.; vv. 475–476). Advaitin.net.
+- Sivananda, S. (1999). *Brahma Sutras: Sanskrit text, transliteration, word-for-word meaning, English translation, and commentary* (Brahma Sūtras 1.3.28–29, 1.4.23). Divine Life Society.

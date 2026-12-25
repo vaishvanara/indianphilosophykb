@@ -134,9 +134,9 @@ Significant doctrinal and textual disputes surround the conception of *Śiva*:
 
 ## References
 
-1. Avalon, A. (Ed. & Trans.). (1913). *Tantra of the great liberation (Mahānirvāṇa Tantra)* (pp. xxiv–xxix, lvii–lxiii, 1–8, 33–40). Luzac & Co.
-2. Avalon, A. (1919). *The serpent power: Being the Ṣaṭ-cakra-nirūpaṇa and Pādukā-pañcaka: Two works on Laya-Yoga* (pp. 1–48, 80–145, 183–250, 386–476). Luzac & Co.
-3. Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English* (New and rev. ed., pp. 12, 14, 82, 93, 105, 158, 168, 171, 175, 180, 183). State University of New York Press.
-4. Jha, G. (Trans.). (1984). *The Nyāya-sūtras of Gautama: With the Bhāṣya of Vātsyāyana and the Vārtika of Uddyotakara* (Vol. 1, pp. x, xviii). Motilal Banarsidass.
-5. Monier-Williams, M. (1899). *A Sanskrit-English dictionary: Etymologically and philologically arranged with special reference to cognate Indo-European languages* (p. 1074). Clarendon Press.
-6. Pūrṇānanda Svāmī. (1919). Ṣaṭ-cakra-nirūpaṇa (with the commentaries of Śaṅkara and Viśvanātha). In A. Avalon (Ed. & Trans.), *The serpent power* (pp. 318–485, vv. 29–30, 41–42, 49–51). Luzac & Co.
+- Avalon, A. (Ed. & Trans.). (1913). *Tantra of the great liberation (Mahānirvāṇa Tantra)* (pp. xxiv–xxix, lvii–lxiii, 1–8, 33–40). Luzac & Co.
+- Avalon, A. (1919). *The serpent power: Being the Ṣaṭ-cakra-nirūpaṇa and Pādukā-pañcaka: Two works on Laya-Yoga* (pp. 1–48, 80–145, 183–250, 386–476). Luzac & Co.
+- Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English* (New and rev. ed., pp. 12, 14, 82, 93, 105, 158, 168, 171, 175, 180, 183). State University of New York Press.
+- Jha, G. (Trans.). (1984). *The Nyāya-sūtras of Gautama: With the Bhāṣya of Vātsyāyana and the Vārtika of Uddyotakara* (Vol. 1, pp. x, xviii). Motilal Banarsidass.
+- Monier-Williams, M. (1899). *A Sanskrit-English dictionary: Etymologically and philologically arranged with special reference to cognate Indo-European languages* (p. 1074). Clarendon Press.
+- Pūrṇānanda Svāmī. (1919). Ṣaṭ-cakra-nirūpaṇa (with the commentaries of Śaṅkara and Viśvanātha). In A. Avalon (Ed. & Trans.), *The serpent power* (pp. 318–485, vv. 29–30, 41–42, 49–51). Luzac & Co.

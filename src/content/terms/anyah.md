@@ -39,11 +39,11 @@ As a pronominal stem, it exhibits distinct pronominal declension patterns rather
 
 ## References
 
-1. Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English* (Rev. ed.). State University of New York Press. (Headwords: *Anyathā-khyāti*, p. 46; *Anyatva-bhāvanā*, p. 46)
-2. Larson, G. J., & Bhattacharya, R. S. (Eds.). (1987). *Encyclopedia of Indian philosophies: Vol. 4. Sāṃkhya: A dualist tradition in Indian philosophy*. Princeton University Press. (pp. 87, 343)
-3. Macdonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green, and Co. (Headword: *anya*, Part 1, p. 18, col. 2)
-4. Monier-Williams, M. (1899). *A Sanskrit-English dictionary*. Clarendon Press. (Headword: *anya*, Part 1, p. 45, col. 2)
-5. Potter, K. H. (Ed.). (1977). *Encyclopedia of Indian philosophies: Vol. 2. Indian metaphysics and epistemology: The tradition of Nyāya-Vaiśeṣika up to Gaṅgeśa*. Motilal Banarsidass. (pp. 52–53, 167)
-6. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṃkara and his pupils*. Princeton University Press. (pp. 147, 247, 381)
-7. Sivananda, S. (1973). *Glossary of Sanskrit terms*. The Divine Life Society. (Headwords: *Anyat*, p. 17; *Anyathakhyati*, p. 17)
-8. Wilson, H. H. (1841). *An introduction to the grammar of the Sanskrit language*. Wm. H. Allen and Co. (p. 98)
+- Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English* (Rev. ed.). State University of New York Press. (Headwords: *Anyathā-khyāti*, p. 46; *Anyatva-bhāvanā*, p. 46)
+- Larson, G. J., & Bhattacharya, R. S. (Eds.). (1987). *Encyclopedia of Indian philosophies: Vol. 4. Sāṃkhya: A dualist tradition in Indian philosophy*. Princeton University Press. (pp. 87, 343)
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green, and Co. (Headword: *anya*, Part 1, p. 18, col. 2)
+- Monier-Williams, M. (1899). *A Sanskrit-English dictionary*. Clarendon Press. (Headword: *anya*, Part 1, p. 45, col. 2)
+- Potter, K. H. (Ed.). (1977). *Encyclopedia of Indian philosophies: Vol. 2. Indian metaphysics and epistemology: The tradition of Nyāya-Vaiśeṣika up to Gaṅgeśa*. Motilal Banarsidass. (pp. 52–53, 167)
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṃkara and his pupils*. Princeton University Press. (pp. 147, 247, 381)
+- Sivananda, S. (1973). *Glossary of Sanskrit terms*. The Divine Life Society. (Headwords: *Anyat*, p. 17; *Anyathakhyati*, p. 17)
+- Wilson, H. H. (1841). *An introduction to the grammar of the Sanskrit language*. Wm. H. Allen and Co. (p. 98)

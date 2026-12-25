@@ -98,9 +98,9 @@ The interpretation of *Vaiśvānara* has been a focal point of doctrinal and exe
 
 ## References
 
-1. MacDonell, A. A. (1892). *A practical Sanskrit dictionary with transliteration, accentuation, and etymological analysis throughout* (Headword: *vaiśvā-nará*, p. 301). Longmans, Green and Co.
-2. Nikhilananda, S. (Trans.). (1949). *The Upanishads: A new translation: Vol. III. Māṇḍūkya Upanishad with Gauḍapāda's Kārikā and Śaṅkara's commentary*. Harper & Brothers.
-3. Nikhilananda, S. (Trans.). (1956). *The Upanishads: A new translation: Vol. I. Chāndogya Upanishad*. Harper & Brothers.
-4. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. III. Advaita Vedānta up to Śaṁkara and his pupils*. Princeton University Press; Motilal Banarsidass.
-5. Sadānanda, S. (1934). *Vedāntasāra: Sanskrit text with English translation* (S. Nikhilananda, Trans.). Advaita Ashrama.
-6. Sivananda, S. (1949). *Brahma sutras: Text, word-for-word meaning, translation, and commentary*. The Divine Life Society.
+- MacDonell, A. A. (1892). *A practical Sanskrit dictionary with transliteration, accentuation, and etymological analysis throughout* (Headword: *vaiśvā-nará*, p. 301). Longmans, Green and Co.
+- Nikhilananda, S. (Trans.). (1949). *The Upanishads: A new translation: Vol. III. Māṇḍūkya Upanishad with Gauḍapāda's Kārikā and Śaṅkara's commentary*. Harper & Brothers.
+- Nikhilananda, S. (Trans.). (1956). *The Upanishads: A new translation: Vol. I. Chāndogya Upanishad*. Harper & Brothers.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. III. Advaita Vedānta up to Śaṁkara and his pupils*. Princeton University Press; Motilal Banarsidass.
+- Sadānanda, S. (1934). *Vedāntasāra: Sanskrit text with English translation* (S. Nikhilananda, Trans.). Advaita Ashrama.
+- Sivananda, S. (1949). *Brahma sutras: Text, word-for-word meaning, translation, and commentary*. The Divine Life Society.

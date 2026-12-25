@@ -68,9 +68,9 @@ In his *Māṇḍūkyopaniṣad-bhāṣya*, Śaṅkara corroborates Gauḍapāda
 
 ## References
 
-1. Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English* (Headwords: *Advaita*, p. 15; *Gauḍapāda*, p. 128; *Māṇḍūkya Upanishad*, p. 185). State University of New York Press.
-2. Kale, M. R. (1918). *A higher Sanskrit grammar for the use of schools and colleges* (pp. 189–196). Gopal Narayen & Co.
-3. MacDonell, A. A. (1893). *A Sanskrit-English dictionary* (Headwords: *bhū*, p. 202; *na*, p. 135; *māṇḍūka*, p. 224). Longmans, Green and Co.
-4. Monier-Williams, M. (1899). *A practical grammar of the Sanskrit language* (4th ed., pp. 58–62). Oxford University Press.
-5. Nikhilananda, S. (Trans.). (1949). *The Māṇḍūkyopaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (pp. 1–50, 145–198). Advaita Ashrama.
-6. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils* (pp. 103–114, 308–312). Princeton University Press.
+- Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English* (Headwords: *Advaita*, p. 15; *Gauḍapāda*, p. 128; *Māṇḍūkya Upanishad*, p. 185). State University of New York Press.
+- Kale, M. R. (1918). *A higher Sanskrit grammar for the use of schools and colleges* (pp. 189–196). Gopal Narayen & Co.
+- MacDonell, A. A. (1893). *A Sanskrit-English dictionary* (Headwords: *bhū*, p. 202; *na*, p. 135; *māṇḍūka*, p. 224). Longmans, Green and Co.
+- Monier-Williams, M. (1899). *A practical grammar of the Sanskrit language* (4th ed., pp. 58–62). Oxford University Press.
+- Nikhilananda, S. (Trans.). (1949). *The Māṇḍūkyopaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (pp. 1–50, 145–198). Advaita Ashrama.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils* (pp. 103–114, 308–312). Princeton University Press.

@@ -104,10 +104,10 @@ Commentators compare *prajñāna-ghana* with the *Bṛhadāraṇyaka Upaniṣad*
 
 ## References
 
-1. MacDonell, A. A. (1893). *A Sanskrit-English dictionary* (Part 1 & Part 2). Longmans, Green and Co. (Entry: *prajñāna*, p. 172).
-2. Nikhilananda, S. (Trans.). (1956). *The Upaniṣads: A New Translation* (Vol. III: Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkarācārya's Commentary). Harper & Brothers; Advaita Ashrama. (Māṇḍūkya Upaniṣad, Verse 5, pp. 22–24; Śaṅkara's Commentary on Verse 5, 6, 11; Kārikā I.12–13).
-3. Nikhilananda, S. (Trans.). (1956). *The Upaniṣads: A New Translation* (Vol. III: Bṛhadāraṇyaka Upaniṣad). Harper & Brothers; Advaita Ashrama. (Bṛhadāraṇyaka Upaniṣad II.iv.12, p. 182; IV.v.13).
-4. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian Philosophies* (Vol. III: Advaita Vedānta up to Śaṁkara and His Pupils). Motilal Banarsidass. (pp. 173, 272).
-5. Ramana Maharshi, Ś. (n.d.). *Talks with Sri Ramana Maharshi* (Complete). Sri Ramanasramam. (Talk 481).
-6. Śaṅkarācārya, Ś. (n.d.). *Vivekacūḍāmaṇi* (Sanskrit Text with Word-for-Word English Translation by Ācārya Praṇipāta Caitanya; S. Dhiman, Ed.). (Verses 237, 562).
-7. Vidyāraṇya Svāmi, Ś. (n.d.). *Pañcadaśī* (English Translation by Svāmi Swahānanda). Sri Ramakrishna Math. (Chapter I, Verse 68).
+- MacDonell, A. A. (1893). *A Sanskrit-English dictionary* (Part 1 & Part 2). Longmans, Green and Co. (Entry: *prajñāna*, p. 172).
+- Nikhilananda, S. (Trans.). (1956). *The Upaniṣads: A New Translation* (Vol. III: Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkarācārya's Commentary). Harper & Brothers; Advaita Ashrama. (Māṇḍūkya Upaniṣad, Verse 5, pp. 22–24; Śaṅkara's Commentary on Verse 5, 6, 11; Kārikā I.12–13).
+- Nikhilananda, S. (Trans.). (1956). *The Upaniṣads: A New Translation* (Vol. III: Bṛhadāraṇyaka Upaniṣad). Harper & Brothers; Advaita Ashrama. (Bṛhadāraṇyaka Upaniṣad II.iv.12, p. 182; IV.v.13).
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian Philosophies* (Vol. III: Advaita Vedānta up to Śaṁkara and His Pupils). Motilal Banarsidass. (pp. 173, 272).
+- Ramana Maharshi, Ś. (n.d.). *Talks with Sri Ramana Maharshi* (Complete). Sri Ramanasramam. (Talk 481).
+- Śaṅkarācārya, Ś. (n.d.). *Vivekacūḍāmaṇi* (Sanskrit Text with Word-for-Word English Translation by Ācārya Praṇipāta Caitanya; S. Dhiman, Ed.). (Verses 237, 562).
+- Vidyāraṇya Svāmi, Ś. (n.d.). *Pañcadaśī* (English Translation by Svāmi Swahānanda). Sri Ramakrishna Math. (Chapter I, Verse 68).

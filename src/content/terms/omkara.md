@@ -96,11 +96,11 @@ In earlier Vedic ritual contexts (such as the *Chāndogya* and *Taittirīya* Upa
 
 ## References
 
-1. Gauḍapāda. (1956). Gauḍapāda Kārikā (Āgama Prakaraṇa) (Swami Nikhilananda, Trans.). In *The Upanishads: A New Translation* (Vol. III). Harper & Brothers.
-2. Kale, M. R. (n.d.). *A higher Sanskrit grammar for the use of schools and colleges*. Gopal Narayen & Co.
-3. MacDonell, A. A. (1893). *A Sanskrit-English dictionary* (Part 1 & Part 2). Longmans, Green and Co.
-4. Māṇḍūkya Upaniṣad. (1956) (Swami Nikhilananda, Trans.). In *The Upanishads: A New Translation* (Vol. III). Harper & Brothers.
-5. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies, volume III: Advaita Vedānta up to Śaṅkara and his pupils*. Princeton University Press.
-6. Śaṅkarācārya. (n.d.). *Brahmasūtra-bhāṣya* (Swami Sivananda, Trans.). The Divine Life Society.
-7. Śaṅkarācārya. (1955). *Māṇḍūkyopaniṣad-bhāṣya & Gauḍapādakārikā-bhāṣya* (Swami Nikhilananda, Trans.). Sri Ramakrishna Math.
-8. Veda Vyāsa. (n.d.). *Rāma Gītā: English translation and commentary*.
+- Gauḍapāda. (1956). Gauḍapāda Kārikā (Āgama Prakaraṇa) (Swami Nikhilananda, Trans.). In *The Upanishads: A New Translation* (Vol. III). Harper & Brothers.
+- Kale, M. R. (n.d.). *A higher Sanskrit grammar for the use of schools and colleges*. Gopal Narayen & Co.
+- MacDonell, A. A. (1893). *A Sanskrit-English dictionary* (Part 1 & Part 2). Longmans, Green and Co.
+- Māṇḍūkya Upaniṣad. (1956) (Swami Nikhilananda, Trans.). In *The Upanishads: A New Translation* (Vol. III). Harper & Brothers.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies, volume III: Advaita Vedānta up to Śaṅkara and his pupils*. Princeton University Press.
+- Śaṅkarācārya. (n.d.). *Brahmasūtra-bhāṣya* (Swami Sivananda, Trans.). The Divine Life Society.
+- Śaṅkarācārya. (1955). *Māṇḍūkyopaniṣad-bhāṣya & Gauḍapādakārikā-bhāṣya* (Swami Nikhilananda, Trans.). Sri Ramakrishna Math.
+- Veda Vyāsa. (n.d.). *Rāma Gītā: English translation and commentary*.

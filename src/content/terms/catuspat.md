@@ -52,7 +52,7 @@ Scriptural tradition also notes that describing *Brahman* as having four quarter
 
 ## References
 
-1. MacDonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green, and Co. (Headwords: *catur*, p. 91, col. 1; *catuṣpad*, p. 91, col. 2; *pad*, p. 151, col. 3; *pada*, p. 152, col. 2; *pāda*, p. 160, col. 1).
-2. Nikhilananda, S. (Trans.). (1956). *The Upanishads: Māṇḍūkya Upaniṣad (with Gauḍapāda's Kārikā and Śaṅkara's commentary)* (Vol. 3). Harper & Brothers. (Mantras 2, 3, 4, 5, 12).
-3. Śaṅkarācārya. (1936). *The Māṇḍūkyopanishad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (S. Nikhilananda, Trans.). Sri Ramakrishna Math. (Commentary on Mantras 2, 3, 5, 7, 12).
-4. Sivananda, S. (1949). *Brahmasūtra: Sanskrit text, transliteration, word-for-word meaning, English translation, and commentary*. The Divine Life Society. (Commentary on Adhyāya III, Pāda 2, Sūtra 33, pp. 360–361).
+- MacDonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green, and Co. (Headwords: *catur*, p. 91, col. 1; *catuṣpad*, p. 91, col. 2; *pad*, p. 151, col. 3; *pada*, p. 152, col. 2; *pāda*, p. 160, col. 1).
+- Nikhilananda, S. (Trans.). (1956). *The Upanishads: Māṇḍūkya Upaniṣad (with Gauḍapāda's Kārikā and Śaṅkara's commentary)* (Vol. 3). Harper & Brothers. (Mantras 2, 3, 4, 5, 12).
+- Śaṅkarācārya. (1936). *The Māṇḍūkyopanishad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (S. Nikhilananda, Trans.). Sri Ramakrishna Math. (Commentary on Mantras 2, 3, 5, 7, 12).
+- Sivananda, S. (1949). *Brahmasūtra: Sanskrit text, transliteration, word-for-word meaning, English translation, and commentary*. The Divine Life Society. (Commentary on Adhyāya III, Pāda 2, Sūtra 33, pp. 360–361).

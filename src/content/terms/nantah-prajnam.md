@@ -85,8 +85,8 @@ In the *Āgama Prakaraṇa* of his *Kārikā* (1.11), Gauḍapāda highlights th
 
 ## References
 
-1. Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English* (Rev. ed.). State University of New York Press. (Headword *Antaḥ-prajñā*, p. 38).
-2. MacDonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green, and Co. (Headwords *nam*, p. 136; *prajñā*, p. 172).
-3. Nikhilananda, S. (Trans.). (1936). *The Māṇḍūkyopaniṣad with Gauḍapāda's Kārikā and Śankara's commentary*. Sri Ramakrishna Ashrama. (Māṇḍūkya Upaniṣad 1.7, pp. 50–60).
-4. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils*. Princeton University Press. (pp. 311–312).
+- Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English* (Rev. ed.). State University of New York Press. (Headword *Antaḥ-prajñā*, p. 38).
+- MacDonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green, and Co. (Headwords *nam*, p. 136; *prajñā*, p. 172).
+- Nikhilananda, S. (Trans.). (1936). *The Māṇḍūkyopaniṣad with Gauḍapāda's Kārikā and Śankara's commentary*. Sri Ramakrishna Ashrama. (Māṇḍūkya Upaniṣad 1.7, pp. 50–60).
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils*. Princeton University Press. (pp. 311–312).
 

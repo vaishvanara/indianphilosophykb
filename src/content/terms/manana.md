@@ -20,5 +20,5 @@ Even though the central message is received from the guru, the intellect will ha
 
 ----------------------------
 Reference:
-1. Grimes, John (1996). A Concise Dictionary of Indian Philosophy: Sanskrit Terms Defined in English. Albany: State University of New York Press
-2. Mandukya Upanisad with Karikra – Svāmi Paramarthananda
+- Grimes, John (1996). A Concise Dictionary of Indian Philosophy: Sanskrit Terms Defined in English. Albany: State University of New York Press
+- Mandukya Upanisad with Karikra – Svāmi Paramarthananda

@@ -39,8 +39,8 @@ Grammatically, *eva* is classified as an indeclinable (*avyaya*) particle or adv
 
 ## References
 
-1. Coward, H. G., & Potter, K. H. (Eds.). (1990). *Encyclopedia of Indian Philosophies: Vol. 5. The Philosophy of the Grammarians*. Princeton University Press. (Headword: *eva*, p. 521).
-2. Grimes, J. (1996). *A Concise Dictionary of Indian Philosophy: Sanskrit Terms Defined in English*. State University of New York Press. (Headword: *Eva*, p. 125).
-3. MacDonell, A. A. (1893). *A Sanskrit-English Dictionary*. Longmans, Green, and Co. (Headword: *eva*, p. 59, cols. 1–2).
-4. Monier-Williams, M. (1877). *A Practical Grammar of the Sanskrit Language, Arranged with Reference to the Classical and Sacred Literature of the Indo-Aryans* (4th ed.). Clarendon Press. (Headword: *eva*, p. 22).
-5. Monier-Williams, M. (1899). *A Sanskrit-English Dictionary: Etymologically and Philologically Arranged with Special Reference to Cognate Indo-European Languages*. Clarendon Press. (Headword: *eva*, p. 232, col. 1).
+- Coward, H. G., & Potter, K. H. (Eds.). (1990). *Encyclopedia of Indian Philosophies: Vol. 5. The Philosophy of the Grammarians*. Princeton University Press. (Headword: *eva*, p. 521).
+- Grimes, J. (1996). *A Concise Dictionary of Indian Philosophy: Sanskrit Terms Defined in English*. State University of New York Press. (Headword: *Eva*, p. 125).
+- MacDonell, A. A. (1893). *A Sanskrit-English Dictionary*. Longmans, Green, and Co. (Headword: *eva*, p. 59, cols. 1–2).
+- Monier-Williams, M. (1877). *A Practical Grammar of the Sanskrit Language, Arranged with Reference to the Classical and Sacred Literature of the Indo-Aryans* (4th ed.). Clarendon Press. (Headword: *eva*, p. 22).
+- Monier-Williams, M. (1899). *A Sanskrit-English Dictionary: Etymologically and Philologically Arranged with Special Reference to Cognate Indo-European Languages*. Clarendon Press. (Headword: *eva*, p. 232, col. 1).

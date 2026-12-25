@@ -41,7 +41,7 @@ The homonymous root derivations are philologically cognate with Avestan *aêsha*
 
 ## References
 
-1. Cappeller, C. (1891). *A Sanskrit-English Dictionary*. Strassburg: Karl J. Trübner. (Headword: *eṣa*, p. 58).
-2. MacDonell, A. A. (1893). *A Practical Sanskrit Dictionary*. London: Longmans, Green and Co. (Headwords: *etad*, p. 58, col. 3; *eṣa*, p. 59, col. 3).
-3. Monier-Williams, M. (1857). *A Practical Grammar of the Sanskrit Language, Arranged with Reference to the Classical Languages of Europe, for the Use of English Students* (2nd ed.). Oxford: Oxford University Press. (Section 223, p. 97).
-4. Monier-Williams, M. (1899). *A Sanskrit-English Dictionary: Etymologically and Philologically Arranged with Special Reference to Cognate Indo-European Languages* (2nd ed.). Oxford: Clarendon Press. (Headwords: *eṣa*, p. 232, col. 3 & p. 233, col. 1; *etad*, pp. 232–233).
+- Cappeller, C. (1891). *A Sanskrit-English Dictionary*. Strassburg: Karl J. Trübner. (Headword: *eṣa*, p. 58).
+- MacDonell, A. A. (1893). *A Practical Sanskrit Dictionary*. London: Longmans, Green and Co. (Headwords: *etad*, p. 58, col. 3; *eṣa*, p. 59, col. 3).
+- Monier-Williams, M. (1857). *A Practical Grammar of the Sanskrit Language, Arranged with Reference to the Classical Languages of Europe, for the Use of English Students* (2nd ed.). Oxford: Oxford University Press. (Section 223, p. 97).
+- Monier-Williams, M. (1899). *A Sanskrit-English Dictionary: Etymologically and Philologically Arranged with Special Reference to Cognate Indo-European Languages* (2nd ed.). Oxford: Clarendon Press. (Headwords: *eṣa*, p. 232, col. 3 & p. 233, col. 1; *etad*, pp. 232–233).

@@ -101,7 +101,7 @@ Modern scholarship has noted historical debates regarding the relationship betwe
 
 ## References
 
-1. Macdonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green; Oxford University Press. (Entries for *supta*, p. 353; *suṣupta*, p. 356; *sthāna*, p. 365).
-2. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils*. Princeton University Press; Motilal Banarsidass. (pp. 14, 105–108, 308–311).
-3. Śaṅkarācārya, & Gauḍapāda. (1955). *The Māṇḍūkyopaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (S. Nikhilānanda, Trans.). Sri Ramakrishna Ashrama; Ramakrishna-Vivekananda Center. (Original work published 1936) (Māṇḍūkya Upaniṣad Mantra 5, pp. 22–25; Gauḍapāda Kārikā I.1, I.15, pp. 28, 241; Śaṅkara Bhāṣya on Mantra 5 & Kārikā IV.89, pp. 22–25, 317).
-4. Vidyāraṇya Svāmī. (1967). *Pañcadaśī of Śrī Vidyāraṇya Svāmī* (S. Swahānanda, Trans.). Sri Ramakrishna Math. (Chapter I, verses 11, 67–68, pp. 6, 131).
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green; Oxford University Press. (Entries for *supta*, p. 353; *suṣupta*, p. 356; *sthāna*, p. 365).
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils*. Princeton University Press; Motilal Banarsidass. (pp. 14, 105–108, 308–311).
+- Śaṅkarācārya, & Gauḍapāda. (1955). *The Māṇḍūkyopaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (S. Nikhilānanda, Trans.). Sri Ramakrishna Ashrama; Ramakrishna-Vivekananda Center. (Original work published 1936) (Māṇḍūkya Upaniṣad Mantra 5, pp. 22–25; Gauḍapāda Kārikā I.1, I.15, pp. 28, 241; Śaṅkara Bhāṣya on Mantra 5 & Kārikā IV.89, pp. 22–25, 317).
+- Vidyāraṇya Svāmī. (1967). *Pañcadaśī of Śrī Vidyāraṇya Svāmī* (S. Swahānanda, Trans.). Sri Ramakrishna Math. (Chapter I, verses 11, 67–68, pp. 6, 131).

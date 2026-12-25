@@ -117,10 +117,10 @@ The surrounding text systematically negates all empirical attributes: *Turīya* 
 
 ## References
 
-1. Kale, M. R. (1972). *A higher Sanskrit grammar for the use of schools and colleges* (pp. 182–184, 190). Motilal Banarsidass. (Original work published 1894)
-2. MacDonell, A. A. (1893). *A Sanskrit-English dictionary* (Part 1, pp. 54, 145, 175, 182; Part 2, pp. 194, 280, 335, 337). Longmans, Green, and Co.; Oxford University Press.
-3. Müller, F. M. (Trans.). (1884). *Sacred books of the East, vol. 15: The Upanishads, part 2* (pp. 27–45, 188–193). Clarendon Press.
-4. Nikhilananda, S. (Trans.). (1946). *Ātma Bodha (Self-knowledge)* (pp. 63–64). Ramakrishna-Vivekananda Center.
-5. Nikhilananda, S. (Trans.). (1949). *The Māṇḍūkyopaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (pp. 6, 22, 28, 42, 72, 136, 333). Sri Ramakrishna Ashrama.
-6. Nikhilananda, S. (Trans.). (1956). *The Upanishads: A new translation* (Vol. II: Śvetāśvatara, Praśna, Māṇḍūkya, pp. 223–230). Harper & Brothers; Bonanza Books.
-7. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies, volume 3: Advaita Vedānta up to Śaṅkara and his pupils* (pp. 12–14, 103–105, 308–312, 45–48, 385, 386, 389–391). Princeton University Press; Motilal Banarsidass.
+- Kale, M. R. (1972). *A higher Sanskrit grammar for the use of schools and colleges* (pp. 182–184, 190). Motilal Banarsidass. (Original work published 1894)
+- MacDonell, A. A. (1893). *A Sanskrit-English dictionary* (Part 1, pp. 54, 145, 175, 182; Part 2, pp. 194, 280, 335, 337). Longmans, Green, and Co.; Oxford University Press.
+- Müller, F. M. (Trans.). (1884). *Sacred books of the East, vol. 15: The Upanishads, part 2* (pp. 27–45, 188–193). Clarendon Press.
+- Nikhilananda, S. (Trans.). (1946). *Ātma Bodha (Self-knowledge)* (pp. 63–64). Ramakrishna-Vivekananda Center.
+- Nikhilananda, S. (Trans.). (1949). *The Māṇḍūkyopaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (pp. 6, 22, 28, 42, 72, 136, 333). Sri Ramakrishna Ashrama.
+- Nikhilananda, S. (Trans.). (1956). *The Upanishads: A new translation* (Vol. II: Śvetāśvatara, Praśna, Māṇḍūkya, pp. 223–230). Harper & Brothers; Bonanza Books.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies, volume 3: Advaita Vedānta up to Śaṅkara and his pupils* (pp. 12–14, 103–105, 308–312, 45–48, 385, 386, 389–391). Princeton University Press; Motilal Banarsidass.

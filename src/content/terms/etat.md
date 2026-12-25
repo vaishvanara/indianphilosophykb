@@ -39,8 +39,8 @@ In traditional Indian linguistic philosophy, following Pāṇini and Gārgya, pr
 
 ## References
 
-1. Coward, H. G., & Potter, K. H. (Eds.). (1990). *Encyclopedia of Indian Philosophies: Vol. 5. The Philosophy of the Grammarians*. Princeton University Press. (Derivation of Nominal Bases, p. 14).
-2. Kale, M. R. (1969). *A Higher Sanskrit Grammar for the Use of Schools and Colleges*. Motilal Banarsidass. (Demonstrative Pronouns: *etat*, pp. 98–100).
-3. Macdonell, A. A. (1893). *A Sanskrit-English Dictionary: Being a Practical Handbook with Transliteration, Accentuation, and Etymological Analysis Throughout*. Longmans, Green, and Co. (Headword: *etad*, p. 58).
-4. Monier-Williams, M. (1877). *A Practical Grammar of the Sanskrit Language, Arranged with Reference to the Classical and Sacred Literature of the Hindus* (4th ed.). The Clarendon Press. (Demonstrative Personal Pronouns: *etat*, pp. 96–97).
-5. Monier-Williams, M. (1899). *A Sanskrit-English Dictionary: Etymologically and Philologically Arranged with Special Reference to Cognate Indo-European Languages*. The Clarendon Press. (Headword: *etad*, p. 232).
+- Coward, H. G., & Potter, K. H. (Eds.). (1990). *Encyclopedia of Indian Philosophies: Vol. 5. The Philosophy of the Grammarians*. Princeton University Press. (Derivation of Nominal Bases, p. 14).
+- Kale, M. R. (1969). *A Higher Sanskrit Grammar for the Use of Schools and Colleges*. Motilal Banarsidass. (Demonstrative Pronouns: *etat*, pp. 98–100).
+- Macdonell, A. A. (1893). *A Sanskrit-English Dictionary: Being a Practical Handbook with Transliteration, Accentuation, and Etymological Analysis Throughout*. Longmans, Green, and Co. (Headword: *etad*, p. 58).
+- Monier-Williams, M. (1877). *A Practical Grammar of the Sanskrit Language, Arranged with Reference to the Classical and Sacred Literature of the Hindus* (4th ed.). The Clarendon Press. (Demonstrative Personal Pronouns: *etat*, pp. 96–97).
+- Monier-Williams, M. (1899). *A Sanskrit-English Dictionary: Etymologically and Philologically Arranged with Special Reference to Cognate Indo-European Languages*. The Clarendon Press. (Headword: *etad*, p. 232).

@@ -43,9 +43,9 @@ Because it is an indeclinable, *iti* is uninflected and does not undergo declens
 
 ## References
 
-1. Coward, H. G., & Raja, K. K. (Eds.). (1990). *Encyclopedia of Indian Philosophies: Vol. 5. The Philosophy of the Grammarians*. Motilal Banarsidass. (pp. 6, 12).
-2. Grimes, J. (1996). *A Concise Dictionary of Indian Philosophy: Sanskrit Terms Defined in English*. State University of New York Press. (Headword: *Iti*, p. 143).
-3. Kale, M. R. (1969). *A Higher Sanskrit Grammar for the Use of Schools and Colleges*. Motilal Banarsidass. (Sections 232, 970, pp. 154, 573).
-4. MacDonell, A. A. (1893). *A Sanskrit-English Dictionary*. Longmans, Green, and Co. (Headword: *iti*, p. 45, col. 2).
-5. Monier-Williams, M. (1899). *A Sanskrit-English Dictionary: Etymologically and Philologically Arranged with Special Reference to Cognate Indo-European Languages*. Clarendon Press. (Headword: *iti*, p. 163, col. 3; p. 165, col. 1).
-6. Sivananda, S. (1984). *Glossary of Sanskrit Terms*. Divine Life Society. (Headword: *Iti*, p. 57).
+- Coward, H. G., & Raja, K. K. (Eds.). (1990). *Encyclopedia of Indian Philosophies: Vol. 5. The Philosophy of the Grammarians*. Motilal Banarsidass. (pp. 6, 12).
+- Grimes, J. (1996). *A Concise Dictionary of Indian Philosophy: Sanskrit Terms Defined in English*. State University of New York Press. (Headword: *Iti*, p. 143).
+- Kale, M. R. (1969). *A Higher Sanskrit Grammar for the Use of Schools and Colleges*. Motilal Banarsidass. (Sections 232, 970, pp. 154, 573).
+- MacDonell, A. A. (1893). *A Sanskrit-English Dictionary*. Longmans, Green, and Co. (Headword: *iti*, p. 45, col. 2).
+- Monier-Williams, M. (1899). *A Sanskrit-English Dictionary: Etymologically and Philologically Arranged with Special Reference to Cognate Indo-European Languages*. Clarendon Press. (Headword: *iti*, p. 163, col. 3; p. 165, col. 1).
+- Sivananda, S. (1984). *Glossary of Sanskrit Terms*. Divine Life Society. (Headword: *Iti*, p. 57).

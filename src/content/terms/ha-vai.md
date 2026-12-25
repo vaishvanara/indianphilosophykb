@@ -40,7 +40,7 @@ Sanskrit grammarians and philosophers of language (such as Pāṇini, Patanjali,
 
 ## References
 
-1. Coward, H. G., & Potter, K. H. (Eds.). (1990). *Encyclopedia of Indian Philosophies: Vol. 5. The Philosophy of the Grammarians*. Princeton University Press. (Headwords: *nipāta*, *avyaya*, pp. 119, 508–510).
-2. MacDonell, A. A. (1893). *A Sanskrit-English Dictionary*. Longmans, Green, and Co. (Headwords: *vai*, p. 301, col. 3; *yathā*, p. 239, cols. 2–3; *yadi*, p. 239, col. 3).
-3. Monier-Williams, M. (1899). *A Sanskrit-English Dictionary: Etymologically and Philologically Arranged with Special Reference to Cognate Indo-European Languages*. Clarendon Press. (Headwords: *ha*, p. 1286, col. 2; *vai*, p. 1020, col. 1; *vāva*, p. 947, col. 1; *yathā*, p. 841, col. 3).
-4. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian Philosophies: Vol. 3. Advaita Vedānta up to Śaṃkara and His Pupils*. Princeton University Press. (Headword: *Bṛhadāraṇyakopaniṣadbhāṣya*, p. 516).
+- Coward, H. G., & Potter, K. H. (Eds.). (1990). *Encyclopedia of Indian Philosophies: Vol. 5. The Philosophy of the Grammarians*. Princeton University Press. (Headwords: *nipāta*, *avyaya*, pp. 119, 508–510).
+- MacDonell, A. A. (1893). *A Sanskrit-English Dictionary*. Longmans, Green, and Co. (Headwords: *vai*, p. 301, col. 3; *yathā*, p. 239, cols. 2–3; *yadi*, p. 239, col. 3).
+- Monier-Williams, M. (1899). *A Sanskrit-English Dictionary: Etymologically and Philologically Arranged with Special Reference to Cognate Indo-European Languages*. Clarendon Press. (Headwords: *ha*, p. 1286, col. 2; *vai*, p. 1020, col. 1; *vāva*, p. 947, col. 1; *yathā*, p. 841, col. 3).
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian Philosophies: Vol. 3. Advaita Vedānta up to Śaṃkara and His Pupils*. Princeton University Press. (Headword: *Bṛhadāraṇyakopaniṣadbhāṣya*, p. 516).

@@ -89,9 +89,9 @@ Gauḍapāda, in his *Kārikā* on the *Āgama Prakaraṇa*, focuses on establis
 
 ## References
 
-1. MacDonell, A. A. (1893). *A Sanskrit-English dictionary* (p. 335, entry *saptāṅga*). Longmans, Green, and Co.
-2. Nikhilananda, S. (Trans.). (1936). *The Māndūkyopanishad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (Māṇḍūkya Upaniṣad, Mantra 3, pp. 14–17; Śaṅkara's Commentary and Notes, pp. 1–3, 14–17). Sri Ramakrishna Ashrama.
-3. Nikhilananda, S. (Trans.). (1959). *The Upanishads: A new translation: Vol. IV. Taittirīya and Chhāndogya* (Chāndogya Upaniṣad, Chapter V, Section 18, Verse 2, p. 91). Harper & Brothers.
-4. Nikhilananda, S. (Trans.). (1931). *Vedāntasāra of Sadānanda* (Sections 115–116, pp. 68–69). Advaita Ashrama.
-5. Sivananda, S. (1949). *Brahmasūtra: Sanskrit text, transliteration, word-for-word meaning, English translation, and commentary* (Adhikaraṇa VII, Sūtras I.2.24–32, pp. 43–44). The Divine Life Society.
-6. Thibaut, G. (Trans.). (1890). *The Vedānta-Sūtras with the commentary by Śaṅkarācārya: Part 1* (Sacred Books of the East, Vol. 34; Adhikaraṇa VII, Sūtras I.2.24–32, pp. 143–153). Clarendon Press.
+- MacDonell, A. A. (1893). *A Sanskrit-English dictionary* (p. 335, entry *saptāṅga*). Longmans, Green, and Co.
+- Nikhilananda, S. (Trans.). (1936). *The Māndūkyopanishad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (Māṇḍūkya Upaniṣad, Mantra 3, pp. 14–17; Śaṅkara's Commentary and Notes, pp. 1–3, 14–17). Sri Ramakrishna Ashrama.
+- Nikhilananda, S. (Trans.). (1959). *The Upanishads: A new translation: Vol. IV. Taittirīya and Chhāndogya* (Chāndogya Upaniṣad, Chapter V, Section 18, Verse 2, p. 91). Harper & Brothers.
+- Nikhilananda, S. (Trans.). (1931). *Vedāntasāra of Sadānanda* (Sections 115–116, pp. 68–69). Advaita Ashrama.
+- Sivananda, S. (1949). *Brahmasūtra: Sanskrit text, transliteration, word-for-word meaning, English translation, and commentary* (Adhikaraṇa VII, Sūtras I.2.24–32, pp. 43–44). The Divine Life Society.
+- Thibaut, G. (Trans.). (1890). *The Vedānta-Sūtras with the commentary by Śaṅkarācārya: Part 1* (Sacred Books of the East, Vol. 34; Adhikaraṇa VII, Sūtras I.2.24–32, pp. 143–153). Clarendon Press.

@@ -43,7 +43,7 @@ Grammatically, the word is structured as a genitive determinative compound (*ṣ
 
 ## References
 
-1. Kale, M. R. (1900). *A higher Sanskrit grammar for the use of schools and colleges* (2nd ed., Compound Classification, § 202, p. 131; Rules of Sandhi, § 24, p. 12). Gopal Narayen & Co.
-2. Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout* (Headwords: *īś*, p. 47, col. 3; *īśvara*, p. 47, col. 3; *sarva*, p. 341, col. 2; *sarveśvara*, p. 342, col. 2). Longmans, Green, and Co.
-3. Nikhilananda, S. (Trans.). (1936). *The Mandukyopanishad with Gaudapada's Karika and Sankara's commentary* (Māṇḍūkya Upaniṣad, Mantra 6, pp. 26–27). Sri Ramakrishna Ashrama.
-4. Sadananda, S. (1931). *Vedantasara of Sadananda* (S. Nikhilananda, Trans.; Section 38, p. 28). Advaita Ashrama.
+- Kale, M. R. (1900). *A higher Sanskrit grammar for the use of schools and colleges* (2nd ed., Compound Classification, § 202, p. 131; Rules of Sandhi, § 24, p. 12). Gopal Narayen & Co.
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout* (Headwords: *īś*, p. 47, col. 3; *īśvara*, p. 47, col. 3; *sarva*, p. 341, col. 2; *sarveśvara*, p. 342, col. 2). Longmans, Green, and Co.
+- Nikhilananda, S. (Trans.). (1936). *The Mandukyopanishad with Gaudapada's Karika and Sankara's commentary* (Māṇḍūkya Upaniṣad, Mantra 6, pp. 26–27). Sri Ramakrishna Ashrama.
+- Sadananda, S. (1931). *Vedantasara of Sadananda* (S. Nikhilananda, Trans.; Section 38, p. 28). Advaita Ashrama.

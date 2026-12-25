@@ -40,13 +40,13 @@ In grammatical terminology, *antaḥstha* (literally "standing in between") desi
 
 ## References
 
-1. Abhyankar, K. V. (1961). *A dictionary of Sanskrit grammar*. Oriental Institute. (Headwords: *Antaḥ-kārya*, p. 26, col. 1; *Antaḥ-stha*, p. 26, col. 2; *Antaraṅga*, p. 26, col. 2)
-2. Coward, H. G. (1990). *Encyclopedia of Indian philosophies: Vol. 5. The philosophy of the grammarians*. Princeton University Press. (p. 3)
-3. Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English* (Rev. ed.). State University of New York Press. (Headwords: *Anta*, p. 37; *Antaḥ-karaṇa*, p. 37; *Antaḥ-prajñā*, p. 38; *Antar-yāmin*, p. 39)
-4. Larson, G. J., & Bhattacharya, R. S. (Eds.). (1987). *Encyclopedia of Indian philosophies: Vol. 4. Sāṃkhya: A dualist tradition in Indian philosophy*. Princeton University Press. (p. 158)
-5. Macdonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green, and Co. (Headwords: *anta*, Part 1, p. 17, col. 2; *antar*, Part 1, p. 17, col. 2–3; *bahiraṅga*, Part 2, p. 193, col. 3; *bāhya-karaṇa*, Part 2, p. 196, col. 1)
-6. Potter, K. H. (Ed.). (1977). *Encyclopedia of Indian philosophies: Vol. 2. Indian metaphysics and epistemology: The tradition of Nyāya-Vaiśeṣika up to Gaṅgeśa*. Motilal Banarsidass. (pp. 93–94)
-7. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṃkara and his pupils*. Princeton University Press. (p. 319)
-8. Sivananda, S. (1973). *Glossary of Sanskrit terms*. The Divine Life Society. (Headwords: *Anta*, p. 13; *Antaḥkarana*, p. 13; *Antaḥ-prajna*, p. 14; *Antar*, p. 14)
-9. Sri Aurobindo Ashram. (1978). *Glossary to the record of Yoga*. Sri Aurobindo Ashram Trust. (Headwords: *antah.*, p. 19; *antahkarana*, p. 19; *antahsukha*, p. 19)
-10. Wilson, H. H. (1841). *An introduction to the grammar of the Sanskrit language*. Wm. H. Allen and Co. (p. 98)
+- Abhyankar, K. V. (1961). *A dictionary of Sanskrit grammar*. Oriental Institute. (Headwords: *Antaḥ-kārya*, p. 26, col. 1; *Antaḥ-stha*, p. 26, col. 2; *Antaraṅga*, p. 26, col. 2)
+- Coward, H. G. (1990). *Encyclopedia of Indian philosophies: Vol. 5. The philosophy of the grammarians*. Princeton University Press. (p. 3)
+- Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English* (Rev. ed.). State University of New York Press. (Headwords: *Anta*, p. 37; *Antaḥ-karaṇa*, p. 37; *Antaḥ-prajñā*, p. 38; *Antar-yāmin*, p. 39)
+- Larson, G. J., & Bhattacharya, R. S. (Eds.). (1987). *Encyclopedia of Indian philosophies: Vol. 4. Sāṃkhya: A dualist tradition in Indian philosophy*. Princeton University Press. (p. 158)
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green, and Co. (Headwords: *anta*, Part 1, p. 17, col. 2; *antar*, Part 1, p. 17, col. 2–3; *bahiraṅga*, Part 2, p. 193, col. 3; *bāhya-karaṇa*, Part 2, p. 196, col. 1)
+- Potter, K. H. (Ed.). (1977). *Encyclopedia of Indian philosophies: Vol. 2. Indian metaphysics and epistemology: The tradition of Nyāya-Vaiśeṣika up to Gaṅgeśa*. Motilal Banarsidass. (pp. 93–94)
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṃkara and his pupils*. Princeton University Press. (p. 319)
+- Sivananda, S. (1973). *Glossary of Sanskrit terms*. The Divine Life Society. (Headwords: *Anta*, p. 13; *Antaḥkarana*, p. 13; *Antaḥ-prajna*, p. 14; *Antar*, p. 14)
+- Sri Aurobindo Ashram. (1978). *Glossary to the record of Yoga*. Sri Aurobindo Ashram Trust. (Headwords: *antah.*, p. 19; *antahkarana*, p. 19; *antahsukha*, p. 19)
+- Wilson, H. H. (1841). *An introduction to the grammar of the Sanskrit language*. Wm. H. Allen and Co. (p. 98)

@@ -103,9 +103,9 @@ Translators and commentators differ subtly in rendering the two common grounds (
 
 ## References
 
-1. Kale, M. R. (1918). *A higher Sanskrit grammar for the use of schools and colleges*. Gopal Narayen & Co.
-2. MacDonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green and Co.
-3. Monier-Williams, M. (1877). *A practical grammar of the Sanskrit language* (4th ed.). Clarendon Press.
-4. Nikhilananda, S. (Trans.). (1949). *The Māndūkyopanishad with Gauḍapāda's Kārikā and Śaṅkara's commentary*. Sri Ramakrishna Ashrama. (Māṇḍūkya Upaniṣad, Mantra 10, pp. 76–78; Gauḍapāda Kārikā 1.20, 1.23, pp. 79–81).
-5. Nikhilananda, S. (Trans.). (1955). *The Upanishads: A new translation* (Vol. 2: Śvetāśvatara, Praśna, and Māṇḍūkya with Gauḍapāda's Kārikā and Śaṅkara's commentary). Harper & Brothers. (Māṇḍūkya Upaniṣad, Mantra 10, pp. 223–236).
-6. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṁkara and his pupils*. Motilal Banarsidass. (Discussion of Gauḍapāda, Māṇḍūkya Upaniṣad, and Māṇḍūkyakārikābhāṣya, pp. 103–105, 308–312).
+- Kale, M. R. (1918). *A higher Sanskrit grammar for the use of schools and colleges*. Gopal Narayen & Co.
+- MacDonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green and Co.
+- Monier-Williams, M. (1877). *A practical grammar of the Sanskrit language* (4th ed.). Clarendon Press.
+- Nikhilananda, S. (Trans.). (1949). *The Māndūkyopanishad with Gauḍapāda's Kārikā and Śaṅkara's commentary*. Sri Ramakrishna Ashrama. (Māṇḍūkya Upaniṣad, Mantra 10, pp. 76–78; Gauḍapāda Kārikā 1.20, 1.23, pp. 79–81).
+- Nikhilananda, S. (Trans.). (1955). *The Upanishads: A new translation* (Vol. 2: Śvetāśvatara, Praśna, and Māṇḍūkya with Gauḍapāda's Kārikā and Śaṅkara's commentary). Harper & Brothers. (Māṇḍūkya Upaniṣad, Mantra 10, pp. 223–236).
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṁkara and his pupils*. Motilal Banarsidass. (Discussion of Gauḍapāda, Māṇḍūkya Upaniṣad, and Māṇḍūkyakārikābhāṣya, pp. 103–105, 308–312).

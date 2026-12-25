@@ -55,6 +55,6 @@ The indeclinable particle is homonymous with, but distinct from, the verbal root
 
 ## References
 
-1. Coward, H. G., & Raja, K. K. (Eds.). (1990). *Encyclopedia of Indian Philosophies: Vol. 5. The Philosophy of the Grammarians*. Princeton University Press. (Headwords: *Nipāta*, pp. 119, 205).
-2. MacDonell, A. A. (1893). *A Sanskrit-English Dictionary*. Longmans, Green, and Co. (Headwords: *hi* (particle), pp. 377–378, col. 3–1; *hi* (root), p. 377, col. 3).
-3. Monier-Williams, M. (1899). *A Sanskrit-English Dictionary: Etymologically and Philologically Arranged with Special Reference to Cognate Indo-European Languages*. Clarendon Press. (Headwords: *hi* (particle), p. 1297, col. 3; *hi* (root), p. 1297, col. 2–3).
+- Coward, H. G., & Raja, K. K. (Eds.). (1990). *Encyclopedia of Indian Philosophies: Vol. 5. The Philosophy of the Grammarians*. Princeton University Press. (Headwords: *Nipāta*, pp. 119, 205).
+- MacDonell, A. A. (1893). *A Sanskrit-English Dictionary*. Longmans, Green, and Co. (Headwords: *hi* (particle), pp. 377–378, col. 3–1; *hi* (root), p. 377, col. 3).
+- Monier-Williams, M. (1899). *A Sanskrit-English Dictionary: Etymologically and Philologically Arranged with Special Reference to Cognate Indo-European Languages*. Clarendon Press. (Headwords: *hi* (particle), p. 1297, col. 3; *hi* (root), p. 1297, col. 2–3).

@@ -92,9 +92,9 @@ Significant textual and philosophical discussions regarding *caturthaḥ* in the
 
 ## References
 
-1. MacDonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green, and Co.
-2. Nikhilananda, S. (Trans.). (1952). *The Upanishads: Volume II (Śvetāśvatara, Praśna, and Māṇḍūkya with Gauḍapāda's Kārikā and Śaṅkara's commentary)*. Harper & Brothers.
-3. Nikhilananda, S. (Trans.). (1956). *The Upanishads: Volume III (Aitareya and Brihadāraṇyaka)*. Harper & Brothers.
-4. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian Philosophies, Vol. 3: Advaita Vedānta up to Śaṅkara and his pupils*. Princeton University Press / Motilal Banarsidass.
-5. Sadhu Om, S., & Muruganar, Ś. (n.d.). *Guru Vāchaka Kovai (The garland of guru's sayings) of Bhagavan Śrī Ramana Maharshi*. Sri Ramanasramam.
-6. Sadananda, S. (1931). *Vedāntasāra: Sanskrit text with English translation by Swami Nikhilananda*. Advaita Ashrama.
+- MacDonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green, and Co.
+- Nikhilananda, S. (Trans.). (1952). *The Upanishads: Volume II (Śvetāśvatara, Praśna, and Māṇḍūkya with Gauḍapāda's Kārikā and Śaṅkara's commentary)*. Harper & Brothers.
+- Nikhilananda, S. (Trans.). (1956). *The Upanishads: Volume III (Aitareya and Brihadāraṇyaka)*. Harper & Brothers.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian Philosophies, Vol. 3: Advaita Vedānta up to Śaṅkara and his pupils*. Princeton University Press / Motilal Banarsidass.
+- Sadhu Om, S., & Muruganar, Ś. (n.d.). *Guru Vāchaka Kovai (The garland of guru's sayings) of Bhagavan Śrī Ramana Maharshi*. Sri Ramanasramam.
+- Sadananda, S. (1931). *Vedāntasāra: Sanskrit text with English translation by Swami Nikhilananda*. Advaita Ashrama.

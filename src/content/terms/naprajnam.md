@@ -79,6 +79,6 @@ Having systematically negated all empirical and causal modes of awareness, namel
 
 ## References
 
-1. MacDonell, A. A. (1893). *A Sanskrit-English dictionary: With references to the best material of Sanskrit literature*. Longmans, Green, and Co. (Headwords: *a-*, p. 1; *na*, p. 138; *pra-jña*, p. 172).
-2. Nikhilananda, S. (Trans.). (1949). *The Mandukyopanishad with Gaudapada's Karika and Sankara's Commentary*. Sri Ramakrishna Math. (Mantra 7, pp. 50–57).
-3. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils*. Princeton University Press. (p. 312).
+- MacDonell, A. A. (1893). *A Sanskrit-English dictionary: With references to the best material of Sanskrit literature*. Longmans, Green, and Co. (Headwords: *a-*, p. 1; *na*, p. 138; *pra-jña*, p. 172).
+- Nikhilananda, S. (Trans.). (1949). *The Mandukyopanishad with Gaudapada's Karika and Sankara's Commentary*. Sri Ramakrishna Math. (Mantra 7, pp. 50–57).
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils*. Princeton University Press. (p. 312).

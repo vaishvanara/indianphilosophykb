@@ -111,10 +111,10 @@ Exegetes address the paradox that while *jāgarita-sthāna* represents an ignora
 
 ## References
 
-1. Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English*. State University of New York Press. (Headwords *Avasthā*, p. 74; *Jāgrat*, p. 144; *Vaiśvānara*, p. 334).
-2. Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green and Co. (Headwords *jāgarita*, p. 100, col. 2; *sthāna*, p. 365, col. 2).
-3. Monier-Williams, M. (1877). *A practical grammar of the Sanskrit language, arranged with reference to the classical languages of Europe* (4th ed.). Clarendon Press.
-4. Nikhilananda, Swami (Trans.). (1947). *Vedāntasāra of Sadānanda*. Advaita Ashrama. (§ 111–115, pp. 67–68).
-5. Nikhilananda, Swami (Trans.). (1952). *The Upanishads: A new translation* (Vol. 2: Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's Commentary). Harper & Brothers / Advaita Ashrama. (Māṇḍūkya Upaniṣad, Mantras 3, 9, pp. 223–225, 235–236; Śaṅkara's Commentary on Mantra 3, pp. 224–225; Gauḍapāda Kārikā I.1–5, II.1–15, IV.33–40, pp. 24–35, 37–45, 266–272).
-6. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies* (Vol. 3: Advaita Vedānta up to Śaṃkara and his pupils). Motilal Banarsidass. (pp. 311–313).
-7. Sastri, A. M. (Trans.). (1923). *Tattva Bodha of Śrī Śaṅkarācārya*. Central Chinmaya Mission Trust. (§ 13.3–13.5).
+- Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English*. State University of New York Press. (Headwords *Avasthā*, p. 74; *Jāgrat*, p. 144; *Vaiśvānara*, p. 334).
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green and Co. (Headwords *jāgarita*, p. 100, col. 2; *sthāna*, p. 365, col. 2).
+- Monier-Williams, M. (1877). *A practical grammar of the Sanskrit language, arranged with reference to the classical languages of Europe* (4th ed.). Clarendon Press.
+- Nikhilananda, Swami (Trans.). (1947). *Vedāntasāra of Sadānanda*. Advaita Ashrama. (§ 111–115, pp. 67–68).
+- Nikhilananda, Swami (Trans.). (1952). *The Upanishads: A new translation* (Vol. 2: Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's Commentary). Harper & Brothers / Advaita Ashrama. (Māṇḍūkya Upaniṣad, Mantras 3, 9, pp. 223–225, 235–236; Śaṅkara's Commentary on Mantra 3, pp. 224–225; Gauḍapāda Kārikā I.1–5, II.1–15, IV.33–40, pp. 24–35, 37–45, 266–272).
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies* (Vol. 3: Advaita Vedānta up to Śaṃkara and his pupils). Motilal Banarsidass. (pp. 311–313).
+- Sastri, A. M. (Trans.). (1923). *Tattva Bodha of Śrī Śaṅkarācārya*. Central Chinmaya Mission Trust. (§ 13.3–13.5).

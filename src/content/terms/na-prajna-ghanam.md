@@ -92,7 +92,7 @@ Commentators highlight the pedagogical structure of the *Upaniṣad*: verse 5 su
 
 ## References
 
-1. Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout* (Headwords: *ghana*, p. 89, col. 1; *prajñā*, p. 176, col. 2). Longmans, Green, and Co.
-2. Nikhilananda, S. (Trans.). (1936). *The Māndūkyopanishad with Gauḍāpada's Kārikā and Śankara's commentary* (Mantras 5 & 7, pp. 33–35, 50–54). Sri Ramakrishna Ashrama.
-3. Nikhilananda, S. (Trans.). (1955). *The Upanishads: A new translation: Vol. II. Śvetāśvatara, Praśna, and Māṇḍūkya with Gauḍapāda's Kārikā and Śaṅkara's commentary* (Mantras 5 & 7, pp. 228–229, 231–234). Phoenix House.
-4. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. III. Advaita Vedānta up to Śaṅkara and his pupils* (pp. 14–16). Princeton University Press; Motilal Banarsidass.
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout* (Headwords: *ghana*, p. 89, col. 1; *prajñā*, p. 176, col. 2). Longmans, Green, and Co.
+- Nikhilananda, S. (Trans.). (1936). *The Māndūkyopanishad with Gauḍāpada's Kārikā and Śankara's commentary* (Mantras 5 & 7, pp. 33–35, 50–54). Sri Ramakrishna Ashrama.
+- Nikhilananda, S. (Trans.). (1955). *The Upanishads: A new translation: Vol. II. Śvetāśvatara, Praśna, and Māṇḍūkya with Gauḍapāda's Kārikā and Śaṅkara's commentary* (Mantras 5 & 7, pp. 228–229, 231–234). Phoenix House.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. III. Advaita Vedānta up to Śaṅkara and his pupils* (pp. 14–16). Princeton University Press; Motilal Banarsidass.

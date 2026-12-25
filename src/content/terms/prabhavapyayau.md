@@ -109,7 +109,7 @@ Thus, while *prabhavāpyayau* establishes *Īśvara* as the sole material and ef
 
 ## References
 
-1. MacDonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green, and Co. (Entries on *prabhava*, *apyaya*, *samāsa*, *bhū*).
-2. Nikhilananda, S. (Trans.). (1936). *The māṇḍūkyopanishad with Gauḍapāda's kārikā and Śaṅkara's commentary*. Sri Ramakrishna Math. (*Māṇḍūkya Upaniṣad*, verse 6, pp. 38–42; Gauḍapāda *Kārikā* 1.6–1.9, pp. 40–46).
-3. Nikhilananda, S. (Trans.). (1952). *Upanishads volume II: Śvetāśvatara, praśna, and māṇḍukya with Gauḍapāda's kārikā*. Harper & Brothers.
-4. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies, vol. 3: Advaita Vedānta up to Śaṅkara and his pupils*. Motilal Banarsidass. (Exegesis on *Māṇḍūkya Upaniṣad* and *Gauḍapādīya-Kārikā*, pp. 233–245, 350–351).
+- MacDonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green, and Co. (Entries on *prabhava*, *apyaya*, *samāsa*, *bhū*).
+- Nikhilananda, S. (Trans.). (1936). *The māṇḍūkyopanishad with Gauḍapāda's kārikā and Śaṅkara's commentary*. Sri Ramakrishna Math. (*Māṇḍūkya Upaniṣad*, verse 6, pp. 38–42; Gauḍapāda *Kārikā* 1.6–1.9, pp. 40–46).
+- Nikhilananda, S. (Trans.). (1952). *Upanishads volume II: Śvetāśvatara, praśna, and māṇḍukya with Gauḍapāda's kārikā*. Harper & Brothers.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies, vol. 3: Advaita Vedānta up to Śaṅkara and his pupils*. Motilal Banarsidass. (Exegesis on *Māṇḍūkya Upaniṣad* and *Gauḍapādīya-Kārikā*, pp. 233–245, 350–351).

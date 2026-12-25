@@ -43,8 +43,8 @@ Grammatically, *bhūtānām* (Sanskrit: भूतानाम्) is the inflect
 
 ## References
 
-1. Besant, A., & Das, B. (Trans.). (1905). *Bhagavad Gītā: Sanskrit Text with English Translation*. Theosophical Publishing Society. (pp. 3, 10, 153).
-2. Grimes, J. (1996). *A Concise Dictionary of Indian Philosophy: Sanskrit Terms Defined in English* (Rev. ed.). State University of New York Press. (Headword *Bhūta*, p. 91).
-3. Macdonell, A. A. (1893). *A Sanskrit-English Dictionary: Being a Practical Handbook with Transliteration, Accentuation, and Etymological Analysis Throughout*. Longmans, Green, and Co. (Headwords *bhū*, p. 207, col. 3; *bhūta*, p. 208, col. 1; *bhūta-yoni*, p. 208, col. 1).
-4. Monier-Williams, M. (1857). *A Practical Grammar of the Sanskrit Language, Arranged with Reference to the Classical Languages of Europe, for the Use of English Students* (2nd ed.). Oxford University Press. (pp. 57, 61).
-5. Nikhilananda, S. (Trans.). (1949). *The Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śankara's Commentary*. Advaita Ashrama. (Mantra 6 & Commentary, pp. 32–40).
+- Besant, A., & Das, B. (Trans.). (1905). *Bhagavad Gītā: Sanskrit Text with English Translation*. Theosophical Publishing Society. (pp. 3, 10, 153).
+- Grimes, J. (1996). *A Concise Dictionary of Indian Philosophy: Sanskrit Terms Defined in English* (Rev. ed.). State University of New York Press. (Headword *Bhūta*, p. 91).
+- Macdonell, A. A. (1893). *A Sanskrit-English Dictionary: Being a Practical Handbook with Transliteration, Accentuation, and Etymological Analysis Throughout*. Longmans, Green, and Co. (Headwords *bhū*, p. 207, col. 3; *bhūta*, p. 208, col. 1; *bhūta-yoni*, p. 208, col. 1).
+- Monier-Williams, M. (1857). *A Practical Grammar of the Sanskrit Language, Arranged with Reference to the Classical Languages of Europe, for the Use of English Students* (2nd ed.). Oxford University Press. (pp. 57, 61).
+- Nikhilananda, S. (Trans.). (1949). *The Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śankara's Commentary*. Advaita Ashrama. (Mantra 6 & Commentary, pp. 32–40).

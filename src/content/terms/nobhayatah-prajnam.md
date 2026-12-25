@@ -93,9 +93,9 @@ Advaita Vedānta scholars emphasize the pedagogical necessity of including *nobh
 
 ## References
 
-1. Kale, M. R. (1972). *A higher Sanskrit grammar for the use of schools and colleges*. Motilal Banarsidass.
-2. Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green, and Co. (Headwords: *ubhaya*, p. 55, col. 1; *ubhayatas*, p. 55, col. 1; *prajñā*, p. 176, col. 2).
-3. Nikhilananda, S. (Trans.). (1936). *The Māndūkyopanishad with Gauḍāpada's Kārikā and Śankara's commentary*. Sri Ramakrishna Ashrama. (Mantra 7, pp. 50–53, 58).
-4. Nikhilananda, S. (Trans.). (1955). *The Upanishads: A new translation (Volume II: Śvetāśvatara, Praśna, and Māṇḍūkya with Gauḍapāda's Kārikā and Śaṅkara's commentary)*. Phoenix House. (Mantra 7, pp. 231–233).
-5. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies (Volume III: Advaita Vedānta up to Śaṅkara and his pupils)*. Princeton University Press / Motilal Banarsidass. (pp. 14–16).
-6. Williams, M. (1877). *A practical grammar of the Sanskrit language arranged with reference to the classical languages of Europe for the use of English students*. Clarendon Press.
+- Kale, M. R. (1972). *A higher Sanskrit grammar for the use of schools and colleges*. Motilal Banarsidass.
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green, and Co. (Headwords: *ubhaya*, p. 55, col. 1; *ubhayatas*, p. 55, col. 1; *prajñā*, p. 176, col. 2).
+- Nikhilananda, S. (Trans.). (1936). *The Māndūkyopanishad with Gauḍāpada's Kārikā and Śankara's commentary*. Sri Ramakrishna Ashrama. (Mantra 7, pp. 50–53, 58).
+- Nikhilananda, S. (Trans.). (1955). *The Upanishads: A new translation (Volume II: Śvetāśvatara, Praśna, and Māṇḍūkya with Gauḍapāda's Kārikā and Śaṅkara's commentary)*. Phoenix House. (Mantra 7, pp. 231–233).
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies (Volume III: Advaita Vedānta up to Śaṅkara and his pupils)*. Princeton University Press / Motilal Banarsidass. (pp. 14–16).
+- Williams, M. (1877). *A practical grammar of the Sanskrit language arranged with reference to the classical languages of Europe for the use of English students*. Clarendon Press.

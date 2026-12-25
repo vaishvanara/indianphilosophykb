@@ -54,12 +54,12 @@ Mantra 5 defines the third quarter of the Self: "That is the state of deep sleep
 
 ## References
 
-1. Gauḍapāda. (1949). *Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's Commentary* (S. Nikhilananda, Trans.). Sri Ramakrishna Math.
-2. Grimes, J. (1996). *A Concise Dictionary of Indian Philosophy: Sanskrit Terms Defined in English* (Rev. ed.). State University of New York Press.
-3. Nikhilananda, Swami. (Trans.). (1955). *The Upaniṣads: A New Translation* (Vol. 2: Śvetāśvatara, Praśna, and Māṇḍukya with Gauḍapāda's Kārikā). Harper & Brothers.
-4. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian Philosophies: Vol. 3. Advaita Vedānta up to Śaṁkara and His Pupils*. Motilal Banarsidass.
-5. Sadananda, Śrī. (1934). *Vedāntasāra* (S. Nikhilananda, Trans.). Advaita Ashrama.
-6. Śaṅkarācārya. (1947). *Vivekacūḍāmaṇi* (S. Madhavananda, Trans.). Advaita Ashrama.
-7. Śaṅkarācārya. (1949). *Ātma Bodha (Self-Knowledge)* (S. Nikhilananda, Trans. & Ed.). Sri Ramakrishna Math.
-8. Sivananda, Swami. (1949). *Brahma Sūtras: Text, Word-for-Word Meaning, Translation, and Commentary*. Divine Life Society.
-9. Vidyāraṇya Svāmī, Śrī. (1967). *Pañcadaśī* (S. Swahananda, Trans.). Sri Ramakrishna Math.
+- Gauḍapāda. (1949). *Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's Commentary* (S. Nikhilananda, Trans.). Sri Ramakrishna Math.
+- Grimes, J. (1996). *A Concise Dictionary of Indian Philosophy: Sanskrit Terms Defined in English* (Rev. ed.). State University of New York Press.
+- Nikhilananda, Swami. (Trans.). (1955). *The Upaniṣads: A New Translation* (Vol. 2: Śvetāśvatara, Praśna, and Māṇḍukya with Gauḍapāda's Kārikā). Harper & Brothers.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian Philosophies: Vol. 3. Advaita Vedānta up to Śaṁkara and His Pupils*. Motilal Banarsidass.
+- Sadananda, Śrī. (1934). *Vedāntasāra* (S. Nikhilananda, Trans.). Advaita Ashrama.
+- Śaṅkarācārya. (1947). *Vivekacūḍāmaṇi* (S. Madhavananda, Trans.). Advaita Ashrama.
+- Śaṅkarācārya. (1949). *Ātma Bodha (Self-Knowledge)* (S. Nikhilananda, Trans. & Ed.). Sri Ramakrishna Math.
+- Sivananda, Swami. (1949). *Brahma Sūtras: Text, Word-for-Word Meaning, Translation, and Commentary*. Divine Life Society.
+- Vidyāraṇya Svāmī, Śrī. (1967). *Pañcadaśī* (S. Swahananda, Trans.). Sri Ramakrishna Math.

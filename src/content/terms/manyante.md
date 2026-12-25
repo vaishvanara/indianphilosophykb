@@ -46,8 +46,8 @@ Related nominal and participial derivatives from the same root *man* in classica
 
 ## References
 
-1. Kale, M. R. (1972). *A higher Sanskrit grammar for the use of schools and colleges*. Motilal Banarsidass.
-2. Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout* (Headword: *man*, p. 217, col. 3). Longmans, Green, and Co.
-3. Nikhilananda, S. (Trans.). (1936). *The Māndūkyopanishad with Gauḍāpada's Kārikā and Śankara's Commentary* (Mantra 7, pp. 50–52). Sri Ramakrishna Ashrama.
-4. Nikhilananda, S. (Trans.). (1955). *The Upanishads: A new translation (Volume II: Śvetāśvatara, Praśna, and Māṇḍūkya with Gauḍapāda's Kārikā and Śaṅkara's Commentary)* (Mantra 7, pp. 231–233). Phoenix House.
-5. Williams, M. (1877). *A practical grammar of the Sanskrit language arranged with reference to the classical languages of Europe for the use of English students*. Clarendon Press.
+- Kale, M. R. (1972). *A higher Sanskrit grammar for the use of schools and colleges*. Motilal Banarsidass.
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout* (Headword: *man*, p. 217, col. 3). Longmans, Green, and Co.
+- Nikhilananda, S. (Trans.). (1936). *The Māndūkyopanishad with Gauḍāpada's Kārikā and Śankara's Commentary* (Mantra 7, pp. 50–52). Sri Ramakrishna Ashrama.
+- Nikhilananda, S. (Trans.). (1955). *The Upanishads: A new translation (Volume II: Śvetāśvatara, Praśna, and Māṇḍūkya with Gauḍapāda's Kārikā and Śaṅkara's Commentary)* (Mantra 7, pp. 231–233). Phoenix House.
+- Williams, M. (1877). *A practical grammar of the Sanskrit language arranged with reference to the classical languages of Europe for the use of English students*. Clarendon Press.

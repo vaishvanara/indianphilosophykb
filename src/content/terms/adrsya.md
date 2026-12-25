@@ -42,9 +42,9 @@ Morphologically, *a-* + *dṛś* + *-ya* literally signifies "that which is not 
 
 ## References
 
-1. Cappeller, C. (1891). *A Sanskrit-English dictionary*. Karl J. Trübner. (Headword: a-dṛśya, p. 12).
-2. Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English*. State University of New York Press. (Headword: Adṛṣya, p. 15).
-3. Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green, and Co. (Headword: a-dṛśya, p. 9, col. 1).
-4. Monier-Williams, M. (1899). *A Sanskrit-English dictionary: Etymologically and philologically arranged with special reference to cognate Indo-European languages*. Clarendon Press. (Headword: a-dṛśya, p. 18, col. 3).
-5. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṁkara and his pupils*. Motilal Banarsidass. (Headword: Muṇḍaka Upaniṣad 1.1.6 commentary, p. 135, p. 283).
-6. Sivananda, S. (1946). *Glossary of Sanskrit terms*. Divine Life Society. (Headword: Adrisya, p. 5).
+- Cappeller, C. (1891). *A Sanskrit-English dictionary*. Karl J. Trübner. (Headword: a-dṛśya, p. 12).
+- Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English*. State University of New York Press. (Headword: Adṛṣya, p. 15).
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green, and Co. (Headword: a-dṛśya, p. 9, col. 1).
+- Monier-Williams, M. (1899). *A Sanskrit-English dictionary: Etymologically and philologically arranged with special reference to cognate Indo-European languages*. Clarendon Press. (Headword: a-dṛśya, p. 18, col. 3).
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṁkara and his pupils*. Motilal Banarsidass. (Headword: Muṇḍaka Upaniṣad 1.1.6 commentary, p. 135, p. 283).
+- Sivananda, S. (1946). *Glossary of Sanskrit terms*. Divine Life Society. (Headword: Adrisya, p. 5).

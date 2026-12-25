@@ -93,10 +93,10 @@ Commentators debate whether dream perception by *Taijasa* is merely memory recal
 
 ## References
 
-1. MacDonell, A. A. (1893). *A Sanskrit-English dictionary* (Parts 1–2; Entries for √*tij*, *tejas*, *taijasa*). Longmans, Green and Co.
-2. Nikhilananda, S. (Trans.). (1936). *The Māṇḍūkyopaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (Māṇḍūkya Upaniṣad Mantras 4, 20; Gauḍapāda Kārikā 1.1, 1.11, 1.14, 1.15, 1.20, 4.40, 4.42; Śaṅkara's Commentary on Mantra 4 and Kārikās). Sri Ramakrishna Ashrama.
-3. Nikhilananda, S. (Trans.). (1931). *Vedāntasāra of Sadānanda* (Paras. 38, 95, 146). Advaita Ashrama.
-4. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils* (pp. 14, 312, 313, 562). Princeton University Press.
-5. Śaṅkarācārya. (n.d.). *Tattva bodha: Text with English translation* (Section on Svapnāvasthā and Taijasa, 13-7).
-6. Śaṅkarācārya. (1941). *Upadeśasāhasrī* (S. Jagadananda, Trans.; Chapter 17, Verse 24). Sri Ramakrishna Math.
-7. Sivananda, S. (n.d.). *Brahmasūtra: Sanskrit text, transliteration, word-for-word meaning, English translation, and commentary* (Adhyāya III, Pāda 2, Sūtras 1–4). Divine Life Society.
+- MacDonell, A. A. (1893). *A Sanskrit-English dictionary* (Parts 1–2; Entries for √*tij*, *tejas*, *taijasa*). Longmans, Green and Co.
+- Nikhilananda, S. (Trans.). (1936). *The Māṇḍūkyopaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (Māṇḍūkya Upaniṣad Mantras 4, 20; Gauḍapāda Kārikā 1.1, 1.11, 1.14, 1.15, 1.20, 4.40, 4.42; Śaṅkara's Commentary on Mantra 4 and Kārikās). Sri Ramakrishna Ashrama.
+- Nikhilananda, S. (Trans.). (1931). *Vedāntasāra of Sadānanda* (Paras. 38, 95, 146). Advaita Ashrama.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils* (pp. 14, 312, 313, 562). Princeton University Press.
+- Śaṅkarācārya. (n.d.). *Tattva bodha: Text with English translation* (Section on Svapnāvasthā and Taijasa, 13-7).
+- Śaṅkarācārya. (1941). *Upadeśasāhasrī* (S. Jagadananda, Trans.; Chapter 17, Verse 24). Sri Ramakrishna Math.
+- Sivananda, S. (n.d.). *Brahmasūtra: Sanskrit text, transliteration, word-for-word meaning, English translation, and commentary* (Adhyāya III, Pāda 2, Sūtras 1–4). Divine Life Society.

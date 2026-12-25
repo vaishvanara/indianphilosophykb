@@ -150,25 +150,25 @@ In Mahāyāna scriptures, particularly the *Laṅkāvatāra Sūtra* (translated 
 
 ## References
 
-1. Avalon, A. (Ed. & Trans.). (1919). *The Serpent Power: Being the Ṣaṭ-Cakra-Nīrūpaṇa and Pādukā-Pañcaka*. Luzac & Co.
-2. Bhikkhu Bodhi, & Narada Maha Thera. (Eds.). (1993). *A Comprehensive Manual of Abhidhamma: The Abhidhammattha Sangaha of Ācariya Anuruddha*. Buddhist Publication Society.
-3. Buddharakkhita, A. (Trans.). (1985). *The Dhammapada: The Buddha's Path of Wisdom*. Buddhist Publication Society.
-4. Coward, H. G., & Kunjunni Raja, K. (Eds.). (1990). *Encyclopedia of Indian Philosophies: Vol. 5. The Philosophy of the Grammarians*. Motilal Banarsidass.
-5. Hartranft, C. (Trans.). (2003). *The Yoga-Sūtra of Patañjali: A New Translation with Commentary*. Shambhala Publications.
-6. Jha, G. (Trans.). (1912–1919). *The Nyāya-Sūtras of Gautama with the Bhāṣya of Vātsyāyana and the Vārtika of Uddyotakara* (Vols. 1–4). Motilal Banarsidass (Reprint 1984).
-7. Kale, M. R. (1969). *A Higher Sanskrit Grammar for the Use of Schools and Colleges*. Motilal Banarsidass.
-8. Larson, G. J., & Bhattacharya, R. S. (Eds.). (1987). *Encyclopedia of Indian Philosophies: Vol. 4. Sāṃkhya: A Dualist Tradition in Indian Philosophy*. Princeton University Press / Motilal Banarsidass.
-9. MacDonell, A. A. (1893). *A Sanskrit-English Dictionary* (Part 1 & Part 2). Longmans, Green & Co.
-10. Mendis, N. K. G. (1985). *The Abhidhamma in Practice*. Buddhist Publication Society.
-11. Monier-Williams, M. (1857). *A Practical Grammar of the Sanskrit Language* (2nd ed.). Oxford University Press.
-12. Narada Maha Thera. (1975). *The Abhidhamma*. Vajirarama.
-13. Ñāṇamoli, B. (Trans.). (1956). *The Path of Purification (Visuddhimagga) by Bhadantācariya Buddhaghosa*. R. Semage.
-14. Nikhilananda, Swami. (Trans.). (1952). *The Upanishads: Volume II (Śvetāśvatara, Praśna, and Māṇḍūkya with Gauḍapāda's Kārikā and Śaṅkara's Commentary)*. Harper & Brothers.
-15. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian Philosophies: Vol. 3. Advaita Vedānta up to Śaṃkara and His Pupils*. Princeton University Press / Motilal Banarsidass.
-16. Potter, K. H. (Ed.). (1999). *Encyclopedia of Indian Philosophies: Vol. 8. Buddhist Philosophy from 100 to 350 A.D.* Motilal Banarsidass.
-17. Potter, K. H. (Ed.). (2003). *Encyclopedia of Indian Philosophies: Vol. 9. Buddhist Philosophy from 350 to 600 A.D.* Motilal Banarsidass.
-18. Śaṅkarācārya. (Attributed). *Vivekacūḍāmaṇi (With Word-for-Word English Translation by Ācārya Praṇipāta Caitanya)* (Verses 352, 382, 446, 515, 573).
-19. Sivananda, Swami. (1949). *Brahmasūtra: Sanskrit Text, Transliteration, Word-for-Word Meaning, English Translation, and Commentary* (Commentary on Sūtras II.2.18, II.2.22, II.3.6). The Divine Life Society.
-20. Suzuki, D. T. (Trans.). (1932). *The Lankavatara Sutra: A Mahayana Text*. Routledge & Kegan Paul.
-21. Taimni, I. K. (1961). *The Science of Yoga: The Yoga-Sūtras of Patañjali in Sanskrit with Transliteration in Roman, Translation and Commentary in English*. Theosophical Publishing House.
-22. Thanissaro Bhikkhu. (Trans.). (1995). *Maha-Satipatthana Sutta: The Great Frames of Reference (Dīgha Nikāya 22)*. Metta Forest Monastery.
+- Avalon, A. (Ed. & Trans.). (1919). *The Serpent Power: Being the Ṣaṭ-Cakra-Nīrūpaṇa and Pādukā-Pañcaka*. Luzac & Co.
+- Bhikkhu Bodhi, & Narada Maha Thera. (Eds.). (1993). *A Comprehensive Manual of Abhidhamma: The Abhidhammattha Sangaha of Ācariya Anuruddha*. Buddhist Publication Society.
+- Buddharakkhita, A. (Trans.). (1985). *The Dhammapada: The Buddha's Path of Wisdom*. Buddhist Publication Society.
+- Coward, H. G., & Kunjunni Raja, K. (Eds.). (1990). *Encyclopedia of Indian Philosophies: Vol. 5. The Philosophy of the Grammarians*. Motilal Banarsidass.
+- Hartranft, C. (Trans.). (2003). *The Yoga-Sūtra of Patañjali: A New Translation with Commentary*. Shambhala Publications.
+- Jha, G. (Trans.). (1912–1919). *The Nyāya-Sūtras of Gautama with the Bhāṣya of Vātsyāyana and the Vārtika of Uddyotakara* (Vols. 1–4). Motilal Banarsidass (Reprint 1984).
+- Kale, M. R. (1969). *A Higher Sanskrit Grammar for the Use of Schools and Colleges*. Motilal Banarsidass.
+- Larson, G. J., & Bhattacharya, R. S. (Eds.). (1987). *Encyclopedia of Indian Philosophies: Vol. 4. Sāṃkhya: A Dualist Tradition in Indian Philosophy*. Princeton University Press / Motilal Banarsidass.
+- MacDonell, A. A. (1893). *A Sanskrit-English Dictionary* (Part 1 & Part 2). Longmans, Green & Co.
+- Mendis, N. K. G. (1985). *The Abhidhamma in Practice*. Buddhist Publication Society.
+- Monier-Williams, M. (1857). *A Practical Grammar of the Sanskrit Language* (2nd ed.). Oxford University Press.
+- Narada Maha Thera. (1975). *The Abhidhamma*. Vajirarama.
+- Ñāṇamoli, B. (Trans.). (1956). *The Path of Purification (Visuddhimagga) by Bhadantācariya Buddhaghosa*. R. Semage.
+- Nikhilananda, Swami. (Trans.). (1952). *The Upanishads: Volume II (Śvetāśvatara, Praśna, and Māṇḍūkya with Gauḍapāda's Kārikā and Śaṅkara's Commentary)*. Harper & Brothers.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian Philosophies: Vol. 3. Advaita Vedānta up to Śaṃkara and His Pupils*. Princeton University Press / Motilal Banarsidass.
+- Potter, K. H. (Ed.). (1999). *Encyclopedia of Indian Philosophies: Vol. 8. Buddhist Philosophy from 100 to 350 A.D.* Motilal Banarsidass.
+- Potter, K. H. (Ed.). (2003). *Encyclopedia of Indian Philosophies: Vol. 9. Buddhist Philosophy from 350 to 600 A.D.* Motilal Banarsidass.
+- Śaṅkarācārya. (Attributed). *Vivekacūḍāmaṇi (With Word-for-Word English Translation by Ācārya Praṇipāta Caitanya)* (Verses 352, 382, 446, 515, 573).
+- Sivananda, Swami. (1949). *Brahmasūtra: Sanskrit Text, Transliteration, Word-for-Word Meaning, English Translation, and Commentary* (Commentary on Sūtras II.2.18, II.2.22, II.3.6). The Divine Life Society.
+- Suzuki, D. T. (Trans.). (1932). *The Lankavatara Sutra: A Mahayana Text*. Routledge & Kegan Paul.
+- Taimni, I. K. (1961). *The Science of Yoga: The Yoga-Sūtras of Patañjali in Sanskrit with Transliteration in Roman, Translation and Commentary in English*. Theosophical Publishing House.
+- Thanissaro Bhikkhu. (Trans.). (1995). *Maha-Satipatthana Sutta: The Great Frames of Reference (Dīgha Nikāya 22)*. Metta Forest Monastery.

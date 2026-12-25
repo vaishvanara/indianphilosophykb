@@ -87,12 +87,12 @@ Scholarship has debated Gauḍapāda's use of vocabulary shared with Mahāyāna 
 
 ## References
 
-1. MacDonell, A. A. (1893). *A Sanskrit-English dictionary* (Parts 1 & 2, entries for *catur*, *caturtha*, *turīya*, *turya*). Longmans, Green, and Co.
-2. Nikhilananda, S. (Trans.). (1955). *The Upanishads: Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (Vol. 3, pp. 1–80). Harper & Brothers; Bonanza Books.
-3. Nikhilananda, S. (Trans.). (1956). *The Upanishads: Bṛhadāraṇyaka Upaniṣad* (Vol. 3, Adhyāya 5, Brāhmaṇa 14, Verses 3–4, pp. 465–466). Harper & Brothers.
-4. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils* (pp. 13–14, 105–109, 308–313). Princeton University Press; Motilal Banarsidass.
-5. Sadhu Om, S. (1980). *Śrī Ramanopadesa Noonmalai* (Commentary on Śrī Ramana Maharshi's Works; Guru Vachaka Kovai v. 302; Ulladu Narpadu v. 14 commentary). Sri Ramanasramam.
-6. Sivananda, S. (Trans.). (1949). *Brahmasūtra: Sanskrit text, transliteration, word-for-word meaning, English translation, and commentary*. The Divine Life Society.
-7. Sadānanda, S. (1931). *Vedāntasāra* (S. Nikhilananda, Trans.; pp. 31–33). Advaita Ashrama.
-8. Śaṅkarācārya. (1938). *Aparokṣānubhūti (Self-realization)* (S. Vimuktananda, Trans.). Advaita Ashrama.
-9. Śaṅkarācārya. (1947). *Ātma bodha (Self-knowledge)* (S. Nikhilananda, Trans.; Introductory essay, pp. 63–65). Sri Ramakrishna Math.
+- MacDonell, A. A. (1893). *A Sanskrit-English dictionary* (Parts 1 & 2, entries for *catur*, *caturtha*, *turīya*, *turya*). Longmans, Green, and Co.
+- Nikhilananda, S. (Trans.). (1955). *The Upanishads: Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (Vol. 3, pp. 1–80). Harper & Brothers; Bonanza Books.
+- Nikhilananda, S. (Trans.). (1956). *The Upanishads: Bṛhadāraṇyaka Upaniṣad* (Vol. 3, Adhyāya 5, Brāhmaṇa 14, Verses 3–4, pp. 465–466). Harper & Brothers.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils* (pp. 13–14, 105–109, 308–313). Princeton University Press; Motilal Banarsidass.
+- Sadhu Om, S. (1980). *Śrī Ramanopadesa Noonmalai* (Commentary on Śrī Ramana Maharshi's Works; Guru Vachaka Kovai v. 302; Ulladu Narpadu v. 14 commentary). Sri Ramanasramam.
+- Sivananda, S. (Trans.). (1949). *Brahmasūtra: Sanskrit text, transliteration, word-for-word meaning, English translation, and commentary*. The Divine Life Society.
+- Sadānanda, S. (1931). *Vedāntasāra* (S. Nikhilananda, Trans.; pp. 31–33). Advaita Ashrama.
+- Śaṅkarācārya. (1938). *Aparokṣānubhūti (Self-realization)* (S. Vimuktananda, Trans.). Advaita Ashrama.
+- Śaṅkarācārya. (1947). *Ātma bodha (Self-knowledge)* (S. Nikhilananda, Trans.; Introductory essay, pp. 63–65). Sri Ramakrishna Math.

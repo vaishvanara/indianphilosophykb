@@ -61,6 +61,6 @@ In Gauḍapāda's *Kārikā* (*Āgama Prakaraṇa*) and Śaṅkara's commentary 
 
 ## References
 
-1. Macdonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green, and Co.
-2. Nikhilananda, S. (Trans.). (1952). *The Upanishads: Volume II (Svetasvatara, Prasna, and Mandukya with Gaudapada's Karika and Sankara's commentary)*. Harper & Brothers.
-3. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils*. Princeton University Press.
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green, and Co.
+- Nikhilananda, S. (Trans.). (1952). *The Upanishads: Volume II (Svetasvatara, Prasna, and Mandukya with Gaudapada's Karika and Sankara's commentary)*. Harper & Brothers.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils*. Princeton University Press.

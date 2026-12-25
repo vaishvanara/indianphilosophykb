@@ -155,16 +155,16 @@ Commenting on this *sūtra*, Vātsyāyana’s *Nyāyasūtrabhāṣya* and Uddyot
 
 ## References
 
-1. Avalon, A. (Ed. & Trans.). (1913). *Tantra of the great liberation (Mahānirvāṇa Tantra)* (pp. 220–221). Luzac & Co.
-2. Avalon, A. (1974). *The serpent power: Being the Ṣaṭ-cakra-nirūpaṇa and Pādukā-pañcaka* (7th ed., pp. 76–78, 120–121, 124). Ganesh & Co.
-3. Evans-Wentz, W. Y. (Ed.). (1960). *The Tibetan book of the dead: Or the after-death experiences on the Bardo plane, according to Lāma Kazi Dawa-Samdup’s English rendering* (p. 91, n. 4). Oxford University Press.
-4. Hartranft, C. (2003). *The Yoga-sūtra of Patañjali: A new translation and commentary* (pp. 44, 179). Shambhala Publications.
-5. Jha, G. (Trans.). (1915). *The Nyāya-sūtras of Gautama: With the bhāṣya of Vātsyāyana and the vārtika of Uddyotakara* (Vol. 1, pp. 304–307). Panini Office.
-6. Larson, G. J., & Bhattacharya, R. S. (Eds.). (1987). *Encyclopedia of Indian philosophies: Vol. 4. Sāṃkhya: A dualist tradition in Indian philosophy* (pp. 60–61, 66–69, 73–76). Princeton University Press.
-7. Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout* (p. 337). Longmans, Green, and Co.
-8. Monier-Williams, M. (1899). *A Sanskrit-English dictionary: Etymologically and philologically arranged with special reference to cognate Indo-European languages* (Headwords *sam-āna*, p. 1154, col. 2; *samāna*, p. 1160, col. 1). The Clarendon Press.
-9. Nikhilananda, S. (Trans.). (1936). *The Māṇḍūkyopanishad with Gauḍapāda’s kārikā and Śaṅkara’s commentary* (Mantra 10, text, translation, and commentary, pp. 76–77; Kārikās 1.20–1.22, pp. 80–81). Sri Ramakrishna Ashrama.
-10. Nikhilananda, S. (Trans.). (1952). *The Upanishads: A new translation: Vol. 2. Śvetāśvatara, Praśna, and Māṇḍukya with Gauḍapāda’s kārikā* (Māṇḍūkya Upaniṣad, Mantra 10, pp. 240–241). Harper & Brothers.
-11. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṃkara and his pupils* (pp. 44, 47, 49–51). Princeton University Press.
-12. Taimni, I. K. (1961). *The science of yoga: The Yoga-sūtras of Patañjali in Sanskrit with transliteration in Roman, translation in English and commentary* (pp. 320–322, Sūtras III.40–41). The Theosophical Publishing House.
-13. Virupakshananda, S. (Trans.). (1995). *Sāṅkhyakārikā of Īśvarakṛṣṇa with the tattva-kaumudī of Vācaspati Miśra* (pp. 74–75, Kārikā 29). Sri Ramakrishna Math.
+- Avalon, A. (Ed. & Trans.). (1913). *Tantra of the great liberation (Mahānirvāṇa Tantra)* (pp. 220–221). Luzac & Co.
+- Avalon, A. (1974). *The serpent power: Being the Ṣaṭ-cakra-nirūpaṇa and Pādukā-pañcaka* (7th ed., pp. 76–78, 120–121, 124). Ganesh & Co.
+- Evans-Wentz, W. Y. (Ed.). (1960). *The Tibetan book of the dead: Or the after-death experiences on the Bardo plane, according to Lāma Kazi Dawa-Samdup’s English rendering* (p. 91, n. 4). Oxford University Press.
+- Hartranft, C. (2003). *The Yoga-sūtra of Patañjali: A new translation and commentary* (pp. 44, 179). Shambhala Publications.
+- Jha, G. (Trans.). (1915). *The Nyāya-sūtras of Gautama: With the bhāṣya of Vātsyāyana and the vārtika of Uddyotakara* (Vol. 1, pp. 304–307). Panini Office.
+- Larson, G. J., & Bhattacharya, R. S. (Eds.). (1987). *Encyclopedia of Indian philosophies: Vol. 4. Sāṃkhya: A dualist tradition in Indian philosophy* (pp. 60–61, 66–69, 73–76). Princeton University Press.
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout* (p. 337). Longmans, Green, and Co.
+- Monier-Williams, M. (1899). *A Sanskrit-English dictionary: Etymologically and philologically arranged with special reference to cognate Indo-European languages* (Headwords *sam-āna*, p. 1154, col. 2; *samāna*, p. 1160, col. 1). The Clarendon Press.
+- Nikhilananda, S. (Trans.). (1936). *The Māṇḍūkyopanishad with Gauḍapāda’s kārikā and Śaṅkara’s commentary* (Mantra 10, text, translation, and commentary, pp. 76–77; Kārikās 1.20–1.22, pp. 80–81). Sri Ramakrishna Ashrama.
+- Nikhilananda, S. (Trans.). (1952). *The Upanishads: A new translation: Vol. 2. Śvetāśvatara, Praśna, and Māṇḍukya with Gauḍapāda’s kārikā* (Māṇḍūkya Upaniṣad, Mantra 10, pp. 240–241). Harper & Brothers.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṃkara and his pupils* (pp. 44, 47, 49–51). Princeton University Press.
+- Taimni, I. K. (1961). *The science of yoga: The Yoga-sūtras of Patañjali in Sanskrit with transliteration in Roman, translation in English and commentary* (pp. 320–322, Sūtras III.40–41). The Theosophical Publishing House.
+- Virupakshananda, S. (Trans.). (1995). *Sāṅkhyakārikā of Īśvarakṛṣṇa with the tattva-kaumudī of Vācaspati Miśra* (pp. 74–75, Kārikā 29). Sri Ramakrishna Math.

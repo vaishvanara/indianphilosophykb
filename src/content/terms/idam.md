@@ -43,10 +43,10 @@ Lexicographers note Indo-European cognates in Latin *is*, *ea*, *id*, and *idem*
 
 ## References
 
-1. Kale, M. R. (1931). *A Higher Sanskrit Grammar for the Use of Schools and Colleges*. Motilal Banarsidass. (Sections 134–135, pp. 96–100).
-2. MacDonell, A. A. (1893). *A Sanskrit-English Dictionary*. Longmans, Green, and Co. (Headwords *a*, p. 1, col. 1; *idaṁ-rūpa*, p. 45, col. 3; *idam*, p. 45, col. 3; *ihá*, p. 46, col. 3).
-3. Monier-Williams, M. (1877). *A Practical Grammar of the Sanskrit Language, Arranged with Reference to the Classical and Vedic Dialects* (4th ed.). Clarendon Press. (Sections 223–224, p. 97).
-4. Monier-Williams, M. (1899). *A Sanskrit-English Dictionary: Etymologically and Philologically Arranged with Special Reference to Cognate Indo-European Languages*. Clarendon Press. (Headwords *ena*, p. 232, col. 1; *idam*, p. 165, col. 3; *itas*, p. 170, col. 1).
-5. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian Philosophies, Vol. 3: Advaita Vedānta up to Śaṁkara and His Pupils*. Princeton University Press / Motilal Banarsidass. (pp. 259, 518, 572).
+- Kale, M. R. (1931). *A Higher Sanskrit Grammar for the Use of Schools and Colleges*. Motilal Banarsidass. (Sections 134–135, pp. 96–100).
+- MacDonell, A. A. (1893). *A Sanskrit-English Dictionary*. Longmans, Green, and Co. (Headwords *a*, p. 1, col. 1; *idaṁ-rūpa*, p. 45, col. 3; *idam*, p. 45, col. 3; *ihá*, p. 46, col. 3).
+- Monier-Williams, M. (1877). *A Practical Grammar of the Sanskrit Language, Arranged with Reference to the Classical and Vedic Dialects* (4th ed.). Clarendon Press. (Sections 223–224, p. 97).
+- Monier-Williams, M. (1899). *A Sanskrit-English Dictionary: Etymologically and Philologically Arranged with Special Reference to Cognate Indo-European Languages*. Clarendon Press. (Headwords *ena*, p. 232, col. 1; *idam*, p. 165, col. 3; *itas*, p. 170, col. 1).
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian Philosophies, Vol. 3: Advaita Vedānta up to Śaṁkara and His Pupils*. Princeton University Press / Motilal Banarsidass. (pp. 259, 518, 572).
 
  

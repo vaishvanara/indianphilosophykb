@@ -118,16 +118,16 @@ Significant philosophical disputes exist both between Vedantic schools and withi
 
 ## References
 
-1. Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Etymologically and philologically arranged with special reference to cognate Indo-European languages*. Longmans, Green, and Co.
-2. Nikhilananda, S. (Trans.). (1947). *Atmabodha (Self-knowledge) of Sri Sankaracharya*. Sri Ramakrishna Math.
-3. Nikhilananda, S. (Trans.). (1949a). *Mandikyopanishad with Gaudapada's Karika and Sankara's commentary*. Sri Ramakrishna Math.
-4. Nikhilananda, S. (Trans.). (1949b). *The Upanishads: Katha, Isa, Kena, and Mundaka* (Vol. 1). Harper & Brothers.
-5. Nikhilananda, S. (Trans.). (1952). *The Upanishads: Svetasvatara, Prasna, and Mandukya* (Vol. 2). Harper & Brothers.
-6. Nikhilananda, S. (Trans.). (1956). *The Upanishads: Aitareya and Brihadaranyaka* (Vol. 3). Harper & Brothers.
-7. Nikhilananda, S. (Trans.). (1959). *The Upanishads: Taittiriya and Chhandogya* (Vol. 4). Harper & Brothers.
-8. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṁkara and his pupils*. Princeton University Press.
-9. Rāmānuja. (1904). *The Vedānta-Sūtras with the commentary of Rāmānuja* (G. Thibaut, Trans.; Sacred Books of the East, Vol. 48). Clarendon Press.
-10. Sadananda. (1931). *Vedāntasāra: Sanskrit text with English translation and notes* (Swami Nikhilananda, Trans.). Advaita Ashrama.
-11. Śaṅkarācārya. (1904). *The Vedānta-Sūtras with the commentary by Śaṅkarācārya* (G. Thibaut, Trans.; Sacred Books of the East, Vols. 34 & 38). Clarendon Press.
-12. Sivananda, S. (1999). *Brahma sutras: Text, word-for-word meaning, translation and commentary*. The Divine Life Society.
-13. Vidyaranya, S. (1967). *Pancadasi of Sri Vidyaranya Swami* (Swami Swahananda, Trans.). Sri Ramakrishna Math.
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Etymologically and philologically arranged with special reference to cognate Indo-European languages*. Longmans, Green, and Co.
+- Nikhilananda, S. (Trans.). (1947). *Atmabodha (Self-knowledge) of Sri Sankaracharya*. Sri Ramakrishna Math.
+- Nikhilananda, S. (Trans.). (1949a). *Mandikyopanishad with Gaudapada's Karika and Sankara's commentary*. Sri Ramakrishna Math.
+- Nikhilananda, S. (Trans.). (1949b). *The Upanishads: Katha, Isa, Kena, and Mundaka* (Vol. 1). Harper & Brothers.
+- Nikhilananda, S. (Trans.). (1952). *The Upanishads: Svetasvatara, Prasna, and Mandukya* (Vol. 2). Harper & Brothers.
+- Nikhilananda, S. (Trans.). (1956). *The Upanishads: Aitareya and Brihadaranyaka* (Vol. 3). Harper & Brothers.
+- Nikhilananda, S. (Trans.). (1959). *The Upanishads: Taittiriya and Chhandogya* (Vol. 4). Harper & Brothers.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṁkara and his pupils*. Princeton University Press.
+- Rāmānuja. (1904). *The Vedānta-Sūtras with the commentary of Rāmānuja* (G. Thibaut, Trans.; Sacred Books of the East, Vol. 48). Clarendon Press.
+- Sadananda. (1931). *Vedāntasāra: Sanskrit text with English translation and notes* (Swami Nikhilananda, Trans.). Advaita Ashrama.
+- Śaṅkarācārya. (1904). *The Vedānta-Sūtras with the commentary by Śaṅkarācārya* (G. Thibaut, Trans.; Sacred Books of the East, Vols. 34 & 38). Clarendon Press.
+- Sivananda, S. (1999). *Brahma sutras: Text, word-for-word meaning, translation and commentary*. The Divine Life Society.
+- Vidyaranya, S. (1967). *Pancadasi of Sri Vidyaranya Swami* (Swami Swahananda, Trans.). Sri Ramakrishna Math.

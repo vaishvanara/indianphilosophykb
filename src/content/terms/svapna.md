@@ -108,16 +108,16 @@ While Advaita admits that dreams can be prophetic (*sūcaka*) of future events w
 
 ## References
 
-1. Jagadananda, S. (Trans.). (1941). *Upadeśasāhasrī of Śrī Śaṅkarācārya* (Chapter 17, Verses 24–25, pp. 180–182). Sri Ramakrishna Math.
-2. Kale, M. R. (1918). *A higher Sanskrit grammar for the use of schools and colleges* (§ 502, p. 327). Gopal Narayan & Co.
-3. MacDonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout* (pp. 370, 373). Longmans, Green, and Co.
-4. Madhavananda, S. (Trans.). (1935). *Vedāntasāra of Sadānanda* (Verses 94–95, pp. 59–61). Advaita Ashrama.
-5. Nikhilananda, S. (Trans.). (1931). *Dṛg-dṛśya vivekaḥ of Śrī Sadāśiva Brahmendra* (Verse 10, pp. 14, 55–57). Sri Ramakrishna Ashrama.
-6. Nikhilananda, S. (Trans.). (1944). *Atmabodha (Self-knowledge) of Śrī Śaṅkarācārya* (Invocation & pp. 64–65). Sri Ramakrishna Math.
-7. Nikhilananda, S. (Trans.). (1949). *The Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (Mantras 4–5, pp. 19–26; Kārikā II.1–15, pp. 93–111). Sri Ramakrishna Ashrama.
-8. Nikhilananda, S. (Trans.). (1956). *The Upanishads: A new translation: Vol. III. Aitareya and Brihadaranyaka* (pp. 159, 164–167). Harper & Brothers.
-9. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṃkara and his pupils* (pp. 14, 56–59). Princeton University Press.
-10. Pranipata Chaitanya, A. (Trans.). (n.d.). *Vivekacūḍāmaṇi of Śrī Śaṅkarācārya* (Verses 98–99, 170, pp. 121, 186).
-11. Sivananda, S. (1949). *Brahma sutras: Text, word-for-word meaning, translation, and commentary* (Adhyāya III, Pāda 2, Sūtras 1–6, pp. 331–335). Divine Life Society.
-12. Swahananda, S. (Trans.). (1967). *Pañcadaśī of Śrī Vidyāraṇya Svāmi* (Chapter 1, Verses 67–69; Chapter 8, Verses 86–90). Sri Ramakrishna Math.
-13. Vimuktananda, S. (Trans.). (1938). *Aparokṣānubhūti (Self-realization) of Śrī Śaṅkarācārya* (Verse 57, p. 27). Advaita Ashrama.
+- Jagadananda, S. (Trans.). (1941). *Upadeśasāhasrī of Śrī Śaṅkarācārya* (Chapter 17, Verses 24–25, pp. 180–182). Sri Ramakrishna Math.
+- Kale, M. R. (1918). *A higher Sanskrit grammar for the use of schools and colleges* (§ 502, p. 327). Gopal Narayan & Co.
+- MacDonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout* (pp. 370, 373). Longmans, Green, and Co.
+- Madhavananda, S. (Trans.). (1935). *Vedāntasāra of Sadānanda* (Verses 94–95, pp. 59–61). Advaita Ashrama.
+- Nikhilananda, S. (Trans.). (1931). *Dṛg-dṛśya vivekaḥ of Śrī Sadāśiva Brahmendra* (Verse 10, pp. 14, 55–57). Sri Ramakrishna Ashrama.
+- Nikhilananda, S. (Trans.). (1944). *Atmabodha (Self-knowledge) of Śrī Śaṅkarācārya* (Invocation & pp. 64–65). Sri Ramakrishna Math.
+- Nikhilananda, S. (Trans.). (1949). *The Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (Mantras 4–5, pp. 19–26; Kārikā II.1–15, pp. 93–111). Sri Ramakrishna Ashrama.
+- Nikhilananda, S. (Trans.). (1956). *The Upanishads: A new translation: Vol. III. Aitareya and Brihadaranyaka* (pp. 159, 164–167). Harper & Brothers.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṃkara and his pupils* (pp. 14, 56–59). Princeton University Press.
+- Pranipata Chaitanya, A. (Trans.). (n.d.). *Vivekacūḍāmaṇi of Śrī Śaṅkarācārya* (Verses 98–99, 170, pp. 121, 186).
+- Sivananda, S. (1949). *Brahma sutras: Text, word-for-word meaning, translation, and commentary* (Adhyāya III, Pāda 2, Sūtras 1–6, pp. 331–335). Divine Life Society.
+- Swahananda, S. (Trans.). (1967). *Pañcadaśī of Śrī Vidyāraṇya Svāmi* (Chapter 1, Verses 67–69; Chapter 8, Verses 86–90). Sri Ramakrishna Math.
+- Vimuktananda, S. (Trans.). (1938). *Aparokṣānubhūti (Self-realization) of Śrī Śaṅkarācārya* (Verse 57, p. 27). Advaita Ashrama.

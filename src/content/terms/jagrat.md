@@ -90,9 +90,9 @@ Scholars note a shift between the core Upanishadic text, which uses *Vaiśvānar
 
 ## References
 
-1. Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English*. State University of New York Press. (Headwords *Avasthā*, p. 74; *Jāgrat*, p. 144; *Vaiśvānara*, p. 334).
-2. Kale, M. R. (1903). *A higher Sanskrit grammar for the use of schools and colleges*. Gopal Narayen & Co. (§ 480, p. 315; § 524, p. 348).
-3. Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green and Co. (Headwords *jāgṛ*, p. 100, col. 2; *jāgrat*, p. 100, col. 2).
-4. Monier-Williams, M. (1877). *A practical grammar of the Sanskrit language, arranged with reference to the classical languages of Europe* (4th ed.). Clarendon Press. (§ 480, p. 245; § 524, p. 278).
-5. Nikhilananda, Swami (Trans.). (1952). *The Upanishads: A new translation* (Vol. 2: Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's Commentary). Harper & Brothers / Advaita Ashrama. (Māṇḍūkya Upaniṣad, Mantras 3, 9, pp. 223–225, 235–236; Śaṅkara's Commentary on Mantra 3, pp. 224–225; Gauḍapāda Kārikā I.1–5, I.14–16, II.1–15, pp. 24–35, 37–45).
-6. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies* (Vol. 3: Advaita Vedānta up to Śaṃkara and his pupils). Motilal Banarsidass. (pp. 105–107, 308–312).
+- Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English*. State University of New York Press. (Headwords *Avasthā*, p. 74; *Jāgrat*, p. 144; *Vaiśvānara*, p. 334).
+- Kale, M. R. (1903). *A higher Sanskrit grammar for the use of schools and colleges*. Gopal Narayen & Co. (§ 480, p. 315; § 524, p. 348).
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green and Co. (Headwords *jāgṛ*, p. 100, col. 2; *jāgrat*, p. 100, col. 2).
+- Monier-Williams, M. (1877). *A practical grammar of the Sanskrit language, arranged with reference to the classical languages of Europe* (4th ed.). Clarendon Press. (§ 480, p. 245; § 524, p. 278).
+- Nikhilananda, Swami (Trans.). (1952). *The Upanishads: A new translation* (Vol. 2: Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's Commentary). Harper & Brothers / Advaita Ashrama. (Māṇḍūkya Upaniṣad, Mantras 3, 9, pp. 223–225, 235–236; Śaṅkara's Commentary on Mantra 3, pp. 224–225; Gauḍapāda Kārikā I.1–5, I.14–16, II.1–15, pp. 24–35, 37–45).
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies* (Vol. 3: Advaita Vedānta up to Śaṃkara and his pupils). Motilal Banarsidass. (pp. 105–107, 308–312).

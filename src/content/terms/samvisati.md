@@ -45,6 +45,6 @@ Within the *Māṇḍūkya Upaniṣad* (verse 12), the word occurs in the sandhi
 
 ## References
 
-1. Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout* (Entry for root *viś* with prefix *sam*, p. 289, col. 3). Longmans, Green, and Co.
-2. Nikhilananda, S. (Trans.). (1936). *The Māndūkyopanishad with Gauḍāpada’s Kārikā and Śaṅkara’s commentary* (Verse 12, pp. 82–85). Sri Ramakrishna Ashrama.
-3. Nikhilananda, S. (Trans.). (1952). *The Upanishads: A new translation* (Vol. 2, Māṇḍūkya Upaniṣad, Verse 12, p. 246). Harper & Brothers.
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout* (Entry for root *viś* with prefix *sam*, p. 289, col. 3). Longmans, Green, and Co.
+- Nikhilananda, S. (Trans.). (1936). *The Māndūkyopanishad with Gauḍāpada’s Kārikā and Śaṅkara’s commentary* (Verse 12, pp. 82–85). Sri Ramakrishna Ashrama.
+- Nikhilananda, S. (Trans.). (1952). *The Upanishads: A new translation* (Vol. 2, Māṇḍūkya Upaniṣad, Verse 12, p. 246). Harper & Brothers.

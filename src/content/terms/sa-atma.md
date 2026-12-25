@@ -83,8 +83,8 @@ In later Advaita Vedānta literature (such as Sadananda's *Vedāntasāra* and Vi
 
 ## References
 
-1. Nikhilananda, S. (Trans.). (1949). *The Māṇḍūkyopaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (3rd ed.). Sri Ramakrishna Ashrama. (Contains Sanskrit text, English translation, and notes for Māṇḍūkya Upaniṣad Mantras 2 and 7, Śaṅkara's *Māṇḍūkyopaniṣad-bhāṣya*, and Gauḍapāda's *Kārikā* 1.10–1.18, 1.28–1.29)
-2. Müller, F. M. (Trans.). (1884). *The sacred books of the East: Vol. 15. The Upanishads (Part 2 of 2)*. Clarendon Press. (Māṇḍūkya Upaniṣad translation and introduction, pp. 27–28)
-3. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṁkara and his pupils*. Princeton University Press; Motilal Banarsidass. (Analysis of Gauḍapāda's *Gauḍapādīyakārikāḥ* and Śaṅkara's *Māṇḍūkyopaniṣadbhāṣya*, pp. 103–114, 308–312)
-4. Kale, M. R. (1894). *A higher Sanskrit grammar for the use of schools and colleges*. Sharada Krshna Depository. (Sanskrit Sandhi rules on visarga elision, §12, §108, §183)
-5. Macdonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green and Co. (Grammatical derivations for *tad* / *saḥ* and *ātman*)
+- Nikhilananda, S. (Trans.). (1949). *The Māṇḍūkyopaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (3rd ed.). Sri Ramakrishna Ashrama. (Contains Sanskrit text, English translation, and notes for Māṇḍūkya Upaniṣad Mantras 2 and 7, Śaṅkara's *Māṇḍūkyopaniṣad-bhāṣya*, and Gauḍapāda's *Kārikā* 1.10–1.18, 1.28–1.29)
+- Müller, F. M. (Trans.). (1884). *The sacred books of the East: Vol. 15. The Upanishads (Part 2 of 2)*. Clarendon Press. (Māṇḍūkya Upaniṣad translation and introduction, pp. 27–28)
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṁkara and his pupils*. Princeton University Press; Motilal Banarsidass. (Analysis of Gauḍapāda's *Gauḍapādīyakārikāḥ* and Śaṅkara's *Māṇḍūkyopaniṣadbhāṣya*, pp. 103–114, 308–312)
+- Kale, M. R. (1894). *A higher Sanskrit grammar for the use of schools and colleges*. Sharada Krshna Depository. (Sanskrit Sandhi rules on visarga elision, §12, §108, §183)
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green and Co. (Grammatical derivations for *tad* / *saḥ* and *ātman*)

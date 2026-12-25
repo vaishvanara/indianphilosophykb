@@ -112,8 +112,8 @@ Alternative traditions (including commentators within the Dvaita and Viśiṣṭ
 
 ## References
 
-1. Kale, M. R. (n.d.). *A higher Sanskrit grammar for the use of schools and colleges* (Compound classifications: *dvigu*, *tatpuruṣa*, *samāsa* rules). Motilal Banarsidass.
-2. Macdonell, A. A. (1893). *A Sanskrit-English dictionary* (Entries for *tri-kāla*, *atīta*, p. 113). Longmans, Green and Co.
-3. Nikhilananda, S. (Trans.). (1952). *The Upanishads: A new translation* (Vol. 2: Śvetāśvatara, Praśna, and Māṇḍūkya with Gauḍapāda's Kārikā and Śaṅkarācārya's commentary; *Māṇḍūkya Upaniṣad*, Mantra 1, pp. 223–225; Kārikā & commentary, pp. 226–240). Harper & Brothers; Advaita Ashrama.
-4. Nikhilananda, S. (Ed. & Trans.). (1936). *The Māṇḍūkyopaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (Mantra 1 & commentary, pp. 1–12). Sri Ramakrishna Ashrama.
-5. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṁkara and his pupils* (Gauḍapādakārikās and Māṇḍūkyopaniṣadbhāṣya, pp. 103–114, 308–312). Princeton University Press; Motilal Banarsidass.
+- Kale, M. R. (n.d.). *A higher Sanskrit grammar for the use of schools and colleges* (Compound classifications: *dvigu*, *tatpuruṣa*, *samāsa* rules). Motilal Banarsidass.
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary* (Entries for *tri-kāla*, *atīta*, p. 113). Longmans, Green and Co.
+- Nikhilananda, S. (Trans.). (1952). *The Upanishads: A new translation* (Vol. 2: Śvetāśvatara, Praśna, and Māṇḍūkya with Gauḍapāda's Kārikā and Śaṅkarācārya's commentary; *Māṇḍūkya Upaniṣad*, Mantra 1, pp. 223–225; Kārikā & commentary, pp. 226–240). Harper & Brothers; Advaita Ashrama.
+- Nikhilananda, S. (Ed. & Trans.). (1936). *The Māṇḍūkyopaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (Mantra 1 & commentary, pp. 1–12). Sri Ramakrishna Ashrama.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṁkara and his pupils* (Gauḍapādakārikās and Māṇḍūkyopaniṣadbhāṣya, pp. 103–114, 308–312). Princeton University Press; Motilal Banarsidass.

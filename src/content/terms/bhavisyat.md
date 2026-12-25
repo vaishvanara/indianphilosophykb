@@ -85,9 +85,9 @@ In Vedantic exegesis, the interpretation of *bhaviṣyat* and its place within t
 
 ## References
 
-1. MacDonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green, and Co.
-2. Nikhilananda, S. (Trans.). (1949). *Māṇḍūkya Upaniṣad (with Gauḍapāda Kārikā)*. Ramakrishna-Vivekananda Center.
-3. Nikhilananda, S. (Trans.). (1936). *The Māndūkyopanishad with Gauḍapāda's Kārikā and Śaṅkara's commentary*. Sri Ramakrishna Math.
-4. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies* (Vol. 3: *Advaita Vedānta up to Śaṅkara and his pupils*). Princeton University Press.
-5. Radhakrishnan, S. (Trans.). (1948). *Bhagavad Gītā – With an introductory essay, transliteration, English translation, and notes*. George Allen & Unwin.
-6. Śaṅkarācārya. (1936). *Māṇḍūkyopaniṣad-bhāṣya* (S. Nikhilananda, Trans.). Sri Ramakrishna Math.
+- MacDonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green, and Co.
+- Nikhilananda, S. (Trans.). (1949). *Māṇḍūkya Upaniṣad (with Gauḍapāda Kārikā)*. Ramakrishna-Vivekananda Center.
+- Nikhilananda, S. (Trans.). (1936). *The Māndūkyopanishad with Gauḍapāda's Kārikā and Śaṅkara's commentary*. Sri Ramakrishna Math.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies* (Vol. 3: *Advaita Vedānta up to Śaṅkara and his pupils*). Princeton University Press.
+- Radhakrishnan, S. (Trans.). (1948). *Bhagavad Gītā – With an introductory essay, transliteration, English translation, and notes*. George Allen & Unwin.
+- Śaṅkarācārya. (1936). *Māṇḍūkyopaniṣad-bhāṣya* (S. Nikhilananda, Trans.). Sri Ramakrishna Math.

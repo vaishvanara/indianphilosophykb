@@ -123,24 +123,24 @@ In his commentary on the *Bṛhadāraṇyaka Upaniṣad* (IV.3.19–22), the ear
 
 ## References
 
-1. Nityaswarupananda, S. (Trans.). (n.d.). *Aṣṭavakra gītā*. Advaita Ashrama.
-2. Ramana Maharshi, Ś. (n.d.). *Talks with Sri Ramana Maharshi*. Sri Ramanasramam.
-3. Sivananda, S. (Trans. & Comm.). (n.d.). *Brahmasūtra (Prasthāna-traya)*. The Divine Life Society.
-4. MacDonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green, and Co.
-5. Monier-Williams, M. (1877). *A practical grammar of the Sanskrit language* (4th ed.). Clarendon Press.
-6. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils*. Motilal Banarsidass.
-7. Śrī Sadāśiva Brahmendra. (n.d.). *Dṛg-dṛśya vivekaḥ* (S. Nikhilānanda, Trans. & Notes). Sri Ramakrishna Ashrama.
-8. Śrī Śaṅkarācārya. (n.d.). *Aparokṣānubhūti (Self-realization)* (S. Vimuktananda, Trans.). Advaita Ashrama.
-9. Śrī Śaṅkarācārya. (n.d.). *Tattva bodha*. Central Chinmaya Mission Trust.
-10. Śrī Śaṅkarācārya. (n.d.). *Upadeśasāhasrī* (S. Jagadananda, Trans.). Sri Ramakrishna Math.
-11. Śrī Śaṅkarācārya. (n.d.). *Vivekacūḍāmaṇi* (Ā. P. Caitanya, Trans.).
-12. Śrī Vidyāraṇya Svāmi. (n.d.). *Pañcadaśī* (S. Swahananda, Trans.). Sri Ramakrishna Math.
-13. Nikhilānanda, S. (Trans.). (1936). *The Māṇḍūkyopaniṣad with Gauḍapāda's kārikā and Śaṅkara's commentary*. Sri Ramakrishna Ashrama.
-14. Müller, F. M. (Trans.). (1879). *The sacred books of the East: Vol. 1. The Upanishads (Part 1)* (Chāndogya Upaniṣad). Clarendon Press.
-15. Müller, F. M. (Trans.). (1884). *The sacred books of the East: Vol. 15. The Upanishads (Part 2)* (Bṛhadāraṇyaka Upaniṣad, Praṣna Upaniṣad). Clarendon Press.
-16. Thibaut, G. (Trans.). (1890). *The sacred books of the East: Vol. 34. The Vedânta-Sûtras with the commentary by Śaṅkarācārya (Part 1)*. Clarendon Press.
-17. Thibaut, G. (Trans.). (1896). *The sacred books of the East: Vol. 38. The Vedânta-Sûtras with the commentary by Śaṅkarācārya (Part 2)*. Clarendon Press.
-18. Thibaut, G. (Trans.). (1904). *The sacred books of the East: Vol. 48. The Vedânta-Sûtras with the commentary of Rāmānuja (Part 3)*. Clarendon Press.
-19. Ramanananda Saraswathi, S. (Trans.). (n.d.). *Tripura rahasya (The mystery beyond the trinity)*. Sri Ramanasramam.
-20. Nikhilananda, S. (Trans.). (n.d.). *Vedāntasāra*. Advaita Ashrama.
-21. Valmiki. (1891). *Yoga Vāsiṣṭha of Valmiki* (V. L. Mitra, Trans.). Kahnu Charan Banerjee.
+- Nityaswarupananda, S. (Trans.). (n.d.). *Aṣṭavakra gītā*. Advaita Ashrama.
+- Ramana Maharshi, Ś. (n.d.). *Talks with Sri Ramana Maharshi*. Sri Ramanasramam.
+- Sivananda, S. (Trans. & Comm.). (n.d.). *Brahmasūtra (Prasthāna-traya)*. The Divine Life Society.
+- MacDonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green, and Co.
+- Monier-Williams, M. (1877). *A practical grammar of the Sanskrit language* (4th ed.). Clarendon Press.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils*. Motilal Banarsidass.
+- Śrī Sadāśiva Brahmendra. (n.d.). *Dṛg-dṛśya vivekaḥ* (S. Nikhilānanda, Trans. & Notes). Sri Ramakrishna Ashrama.
+- Śrī Śaṅkarācārya. (n.d.). *Aparokṣānubhūti (Self-realization)* (S. Vimuktananda, Trans.). Advaita Ashrama.
+- Śrī Śaṅkarācārya. (n.d.). *Tattva bodha*. Central Chinmaya Mission Trust.
+- Śrī Śaṅkarācārya. (n.d.). *Upadeśasāhasrī* (S. Jagadananda, Trans.). Sri Ramakrishna Math.
+- Śrī Śaṅkarācārya. (n.d.). *Vivekacūḍāmaṇi* (Ā. P. Caitanya, Trans.).
+- Śrī Vidyāraṇya Svāmi. (n.d.). *Pañcadaśī* (S. Swahananda, Trans.). Sri Ramakrishna Math.
+- Nikhilānanda, S. (Trans.). (1936). *The Māṇḍūkyopaniṣad with Gauḍapāda's kārikā and Śaṅkara's commentary*. Sri Ramakrishna Ashrama.
+- Müller, F. M. (Trans.). (1879). *The sacred books of the East: Vol. 1. The Upanishads (Part 1)* (Chāndogya Upaniṣad). Clarendon Press.
+- Müller, F. M. (Trans.). (1884). *The sacred books of the East: Vol. 15. The Upanishads (Part 2)* (Bṛhadāraṇyaka Upaniṣad, Praṣna Upaniṣad). Clarendon Press.
+- Thibaut, G. (Trans.). (1890). *The sacred books of the East: Vol. 34. The Vedânta-Sûtras with the commentary by Śaṅkarācārya (Part 1)*. Clarendon Press.
+- Thibaut, G. (Trans.). (1896). *The sacred books of the East: Vol. 38. The Vedânta-Sûtras with the commentary by Śaṅkarācārya (Part 2)*. Clarendon Press.
+- Thibaut, G. (Trans.). (1904). *The sacred books of the East: Vol. 48. The Vedânta-Sûtras with the commentary of Rāmānuja (Part 3)*. Clarendon Press.
+- Ramanananda Saraswathi, S. (Trans.). (n.d.). *Tripura rahasya (The mystery beyond the trinity)*. Sri Ramanasramam.
+- Nikhilananda, S. (Trans.). (n.d.). *Vedāntasāra*. Advaita Ashrama.
+- Valmiki. (1891). *Yoga Vāsiṣṭha of Valmiki* (V. L. Mitra, Trans.). Kahnu Charan Banerjee.

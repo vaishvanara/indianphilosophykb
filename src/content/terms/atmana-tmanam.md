@@ -50,8 +50,8 @@ Doctrinally, *ātmanā’tmānaṃ* also characterizes the direct, non-relationa
 
 ## References
 
-1. Caitanya, A. P. (Trans.). (2009). *Vivekacūḍāmaṇi of Śrī Śaṅkarācārya*. Advaitin.
-2. Gauḍapāda. (1951). *Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (S. Nikhilananda, Trans.). Ramakrishna-Vivekananda Center.
-3. Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English*. State University of New York Press.
-4. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies, volume 3: Advaita Vedānta up to Śaṁkara and his pupils*. Princeton University Press.
-5. Vimuktananda, S. (Trans.). (1938). *Aparokṣānubhūti (Self-realization) of Śrī Śaṅkarācārya*. Advaita Ashrama.
+- Caitanya, A. P. (Trans.). (2009). *Vivekacūḍāmaṇi of Śrī Śaṅkarācārya*. Advaitin.
+- Gauḍapāda. (1951). *Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary* (S. Nikhilananda, Trans.). Ramakrishna-Vivekananda Center.
+- Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English*. State University of New York Press.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies, volume 3: Advaita Vedānta up to Śaṁkara and his pupils*. Princeton University Press.
+- Vimuktananda, S. (Trans.). (1938). *Aparokṣānubhūti (Self-realization) of Śrī Śaṅkarācārya*. Advaita Ashrama.

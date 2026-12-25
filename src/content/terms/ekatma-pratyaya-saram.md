@@ -120,8 +120,8 @@ Differences in translation, grammatical parsing, and philosophical interpretatio
 
 ## References
 
-1. Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English*. State University of New York Press.
-2. Macdonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green and Co.
-3. Nikhilananda, Swami (Trans.). (1947). *Vedāntasāra of Sadānanda*. Advaita Ashrama.
-4. Nikhilananda, Swami (Trans.). (1952). *The Upanishads: A new translation* (Vol. 2: Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's Commentary). Harper & Brothers / Advaita Ashrama.
-5. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies* (Vol. 3: Advaita Vedānta up to Śaṃkara and his pupils). Motilal Banarsidass.
+- Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English*. State University of New York Press.
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary*. Longmans, Green and Co.
+- Nikhilananda, Swami (Trans.). (1947). *Vedāntasāra of Sadānanda*. Advaita Ashrama.
+- Nikhilananda, Swami (Trans.). (1952). *The Upanishads: A new translation* (Vol. 2: Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's Commentary). Harper & Brothers / Advaita Ashrama.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies* (Vol. 3: Advaita Vedānta up to Śaṃkara and his pupils). Motilal Banarsidass.

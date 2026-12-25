@@ -84,9 +84,9 @@ In his *Māṇḍūkyopaniṣad-bhāṣya*, Śaṅkarācārya clarifies that in 
 
 ## References
 
-1. Macdonell, A. A. (1892). *A Sanskrit-English dictionary: With transliteration, accentuation, and etymological analysis throughout*. Longmans, Green, and Co.
-2. Nikhilananda, S. (Trans.). (1949). *The Upanishads: A new translation* (Vol. 2: Śvetāśvatara, Praśna, and Māṇḍūkya with Gauḍapāda's Kārikā and Śaṅkara's commentary). Harper & Brothers.
-3. Nikhilananda, S. (Trans.). (1968). *Vedāntasāra of Sadānanda: Sanskrit text with English translation and notes*. Advaita Ashrama.
-4. Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils*. Princeton University Press.
-5. Sivananda, S. (1998). *Brahma Sūtras: Sanskrit text, transliteration, word-for-word meaning, English translation, and commentary*. Divine Life Society.
-6. Vimuktananda, S. (Trans.). (1938). *Aparokṣānubhūti (Self-realization) of Śrī Śaṅkarācārya*. Advaita Ashrama.
+- Macdonell, A. A. (1892). *A Sanskrit-English dictionary: With transliteration, accentuation, and etymological analysis throughout*. Longmans, Green, and Co.
+- Nikhilananda, S. (Trans.). (1949). *The Upanishads: A new translation* (Vol. 2: Śvetāśvatara, Praśna, and Māṇḍūkya with Gauḍapāda's Kārikā and Śaṅkara's commentary). Harper & Brothers.
+- Nikhilananda, S. (Trans.). (1968). *Vedāntasāra of Sadānanda: Sanskrit text with English translation and notes*. Advaita Ashrama.
+- Potter, K. H. (Ed.). (1981). *Encyclopedia of Indian philosophies: Vol. 3. Advaita Vedānta up to Śaṅkara and his pupils*. Princeton University Press.
+- Sivananda, S. (1998). *Brahma Sūtras: Sanskrit text, transliteration, word-for-word meaning, English translation, and commentary*. Divine Life Society.
+- Vimuktananda, S. (Trans.). (1938). *Aparokṣānubhūti (Self-realization) of Śrī Śaṅkarācārya*. Advaita Ashrama.

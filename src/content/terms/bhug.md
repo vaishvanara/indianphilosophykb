@@ -39,8 +39,8 @@ The underlying nominal stem is *bhuj*. Under standard Sanskrit phonological rule
 
 ## References
 
-1. Kale, M. R. (1972). *A higher Sanskrit grammar for the use of schools and colleges*. Motilal Banarsidass.
-2. Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green, and Co. (Headwords *bhuj*, p. 206, col. 3; *bhukta*, p. 206, col. 2).
-3. Monier-Williams, M. (1857). *A practical grammar of the Sanskrit language, arranged with reference to the classical languages of Europe, for the use of English students* (2nd ed.). Oxford University Press. (pp. 132, 341).
-4. Nikhilananda, S. (Trans.). (1949). *The Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary*. Advaita Ashrama. (Mantras 3–5, pp. 16–24).
-5. Vidyaranya, S. (1967). *Pañcadaśī* (S. Swahananda, Trans.). Sri Ramakrishna Math. (Chapter XI, verse 67).
+- Kale, M. R. (1972). *A higher Sanskrit grammar for the use of schools and colleges*. Motilal Banarsidass.
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green, and Co. (Headwords *bhuj*, p. 206, col. 3; *bhukta*, p. 206, col. 2).
+- Monier-Williams, M. (1857). *A practical grammar of the Sanskrit language, arranged with reference to the classical languages of Europe, for the use of English students* (2nd ed.). Oxford University Press. (pp. 132, 341).
+- Nikhilananda, S. (Trans.). (1949). *The Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary*. Advaita Ashrama. (Mantras 3–5, pp. 16–24).
+- Vidyaranya, S. (1967). *Pañcadaśī* (S. Swahananda, Trans.). Sri Ramakrishna Math. (Chapter XI, verse 67).

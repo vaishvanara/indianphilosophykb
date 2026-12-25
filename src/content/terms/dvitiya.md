@@ -37,8 +37,8 @@ Classical Sanskrit grammarians classify *dvitīya* as an irregular ordinal forma
 
 ## References
 
-1. Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English*. State University of New York Press. (Headwords *Dvaita*, p. 123; *Ekam-eva-advitīyam*, p. 124).
-2. Kale, M. R. (1903). *A higher Sanskrit grammar for the use of schools and colleges*. Gopal Narayen & Co. (§ 162, p. 117).
-3. Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green and Co. (Headword *dvitīya*, p. 128, col. 2).
-4. Monier-Williams, M. (1877). *A practical grammar of the Sanskrit language, arranged with reference to the classical languages of Europe* (4th ed.). Clarendon Press. (§ 208, p. 102).
-5. Nikhilananda, Swami (Trans.). (1952). *The Upanishads: A new translation* (Vol. 2: Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's Commentary). Harper & Brothers / Advaita Ashrama. (Māṇḍūkya Upaniṣad, Mantra 4, pp. 223–225; Āgama Prakaraṇa, pp. 19–20).
+- Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English*. State University of New York Press. (Headwords *Dvaita*, p. 123; *Ekam-eva-advitīyam*, p. 124).
+- Kale, M. R. (1903). *A higher Sanskrit grammar for the use of schools and colleges*. Gopal Narayen & Co. (§ 162, p. 117).
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green and Co. (Headword *dvitīya*, p. 128, col. 2).
+- Monier-Williams, M. (1877). *A practical grammar of the Sanskrit language, arranged with reference to the classical languages of Europe* (4th ed.). Clarendon Press. (§ 208, p. 102).
+- Nikhilananda, Swami (Trans.). (1952). *The Upanishads: A new translation* (Vol. 2: Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's Commentary). Harper & Brothers / Advaita Ashrama. (Māṇḍūkya Upaniṣad, Mantra 4, pp. 223–225; Āgama Prakaraṇa, pp. 19–20).

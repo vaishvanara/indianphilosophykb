@@ -38,7 +38,7 @@ The participial stem *bhū-ta* is formed by appending the primary past participi
 
 ## References
 
-1. Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English* (Rev. ed.). State University of New York Press. (Headword *bhūta*, p. 91).
-2. Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green, and Co. (Headwords *bhū*, p. 207, col. 3; *bhūta*, p. 208, col. 1).
-3. Monier-Williams, M. (1857). *A practical grammar of the Sanskrit language, arranged with reference to the classical languages of Europe, for the use of English students* (2nd ed.). Oxford University Press. (pp. 172, 177).
-4. Nikhilananda, S. (Trans.). (1949). *The Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary*. Advaita Ashrama. (Mantra 1, pp. 10–11).
+- Grimes, J. (1996). *A concise dictionary of Indian philosophy: Sanskrit terms defined in English* (Rev. ed.). State University of New York Press. (Headword *bhūta*, p. 91).
+- Macdonell, A. A. (1893). *A Sanskrit-English dictionary: Being a practical handbook with transliteration, accentuation, and etymological analysis throughout*. Longmans, Green, and Co. (Headwords *bhū*, p. 207, col. 3; *bhūta*, p. 208, col. 1).
+- Monier-Williams, M. (1857). *A practical grammar of the Sanskrit language, arranged with reference to the classical languages of Europe, for the use of English students* (2nd ed.). Oxford University Press. (pp. 172, 177).
+- Nikhilananda, S. (Trans.). (1949). *The Māṇḍūkya Upaniṣad with Gauḍapāda's Kārikā and Śaṅkara's commentary*. Advaita Ashrama. (Mantra 1, pp. 10–11).
